@@ -1,11 +1,77 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-28T08:05:23.490Z",
-  "pendingCount": 1013,
-  "readyCount": 1013,
+  "updatedAt": "2026-11-28T20:16:01.005Z",
+  "pendingCount": 1019,
+  "readyCount": 1019,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "48fb666a97d99da99908c84e090b98d1",
+      "title": "非动物源软骨素生物制造研究获进展",
+      "url": "https://www.cas.cn/syky/202611/t20261125_5125013.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-11-28T20:15:59.756Z",
+      "contentStatus": "ready",
+      "contentHash": "33f2288f531d1580c69f33fa89d92b71c15d7aa7fb749382e552c8a854aec94a",
+      "rawPath": "data/raw/48fb666a97d99da99908c84e090b98d1.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "b877353712f8af5724f62f8e4d596899",
+      "title": "科学家发现反离子限域传质新机制",
+      "url": "https://www.cas.cn/syky/202611/t20261127_5125168.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-11-28T20:15:59.378Z",
+      "contentStatus": "ready",
+      "contentHash": "081d3f70a5a6646c25d3c18125c19a8956b5db6f0ab180332164d00ce95287f1",
+      "rawPath": "data/raw/b877353712f8af5724f62f8e4d596899.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "678792e9fde96e366f083a1504b139d7",
+      "title": "研究揭示2023年至2024年全球地表水变化成因",
+      "url": "https://www.cas.cn/syky/202611/t20261127_5125196.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-11-28T20:15:58.825Z",
+      "contentStatus": "ready",
+      "contentHash": "f01f954613de0a51421442879851242f900fd788514912f86919581a037a0062",
+      "rawPath": "data/raw/678792e9fde96e366f083a1504b139d7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e718acda26223f5d63b23454b8da5397",
+      "title": "December 1: World AIDS Day",
+      "url": "https://www.rcsb.org/news/feature/6adf40244ec37840b7ddf634",
+      "publishedAt": null,
+      "crawledAt": "2026-11-28T20:15:54.411Z",
+      "contentStatus": "ready",
+      "contentHash": "c0d9ae5c89ce5c8adc71b314aa03ab61eb67a0ee696d368537a078f30e3325c2",
+      "rawPath": "data/raw/e718acda26223f5d63b23454b8da5397.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e04e52e93537511946d68ecdabb0f7f7",
+      "title": "我所发表单原子催化生物质转化研究综述文章",
+      "url": "https://www.dicp.ac.cn/xwdt/kyjz/202611/t20261125_8316494.html",
+      "publishedAt": null,
+      "crawledAt": "2026-11-28T20:15:49.566Z",
+      "contentStatus": "ready",
+      "contentHash": "774ccc3ea3985f2ff28e69e6a648ce9803b24692c15d5277f07ed0e6930964d7",
+      "rawPath": "data/raw/e04e52e93537511946d68ecdabb0f7f7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "64f3fc2515706e3016a7c7d9055f17b1",
+      "title": "我所提出协同配位交联策略构筑稳健的乙烯和乙烷分离膜",
+      "url": "https://www.dicp.ac.cn/xwdt/kyjz/202611/t20261127_8317069.html",
+      "publishedAt": null,
+      "crawledAt": "2026-11-28T20:15:49.117Z",
+      "contentStatus": "ready",
+      "contentHash": "026ec6ab25f20e687d5ce8518e6380709f69d36edbd3bd8ff8fdf30d7128aa55",
+      "rawPath": "data/raw/64f3fc2515706e3016a7c7d9055f17b1.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "3bd694581350749d0e662ad27b518582",
       "title": "关于开展2026-2027学年寰宇英才计划国际交流...",
