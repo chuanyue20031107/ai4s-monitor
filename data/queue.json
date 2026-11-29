@@ -1,11 +1,22 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-29T07:43:08.818Z",
-  "pendingCount": 1025,
-  "readyCount": 1025,
+  "updatedAt": "2026-11-29T20:44:13.172Z",
+  "pendingCount": 1026,
+  "readyCount": 1026,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "c424086e996417ac39724689d358f640",
+      "title": "MiniMax Research：重新思考软件保护的新范式",
+      "url": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
+      "publishedAt": null,
+      "crawledAt": "2026-11-29T20:40:44.249Z",
+      "contentStatus": "ready",
+      "contentHash": "d251f9eeae42d79f4dae7e1b344e168279424dc00a0cd34959bc6932dfd761df",
+      "rawPath": "data/raw/c424086e996417ac39724689d358f640.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "b65cb858eed55b7d3af18d95295d26ee",
       "title": "11-28 2026 关于中国人工智能学会长期开展科技成果评价（鉴定）服务的通知",

@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "c424086e996417ac39724689d358f640",
+      "title": "MiniMax Research：重新思考软件保护的新范式",
+      "sourceKey": "s03-10",
+      "sourceName": "MiniMax",
+      "sourceType": "通用模型厂商",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-11-29T20:40:44.249Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "1a10f1676d46fc01a909d8eab6d17033",
       "title": "Perplexity and Intelligence",
       "sourceKey": "s01-14",
@@ -24051,5 +24069,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-11-29T07:43:08.818Z"
+  "updatedAt": "2026-11-29T20:44:13.172Z"
 }
