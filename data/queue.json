@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-28T20:16:01.005Z",
-  "pendingCount": 1019,
-  "readyCount": 1019,
+  "updatedAt": "2026-11-29T07:43:08.818Z",
+  "pendingCount": 1025,
+  "readyCount": 1025,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "b65cb858eed55b7d3af18d95295d26ee",
+      "title": "11-28 2026 关于中国人工智能学会长期开展科技成果评价（鉴定）服务的通知",
+      "url": "https://www.caai.cn/site/content/11629.html",
+      "publishedAt": null,
+      "crawledAt": "2026-11-29T07:40:31.082Z",
+      "contentStatus": "ready",
+      "contentHash": "e2b199f0085794bc76002af40f937bc861f4fcc95571f352dc0dcd0e2ad30b69",
+      "rawPath": "data/raw/b65cb858eed55b7d3af18d95295d26ee.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "d2142980ba92fc8a4f53c1f6c19c2d54",
+      "title": "• 2026CAAI智能系统工程与创新应用学术年会在成都成功举办 2026-11-25",
+      "url": "https://www.caai.cn/site/content/11618.html",
+      "publishedAt": null,
+      "crawledAt": "2026-11-29T07:40:30.768Z",
+      "contentStatus": "ready",
+      "contentHash": "094ca343f1a434d2891ebfd69f087a6bab15df4b649a6ae37a66a69761ab75e4",
+      "rawPath": "data/raw/d2142980ba92fc8a4f53c1f6c19c2d54.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "d9a74f9f027a46980860124cdec7350c",
+      "title": "• 2026中国情感智能大会在北京举行 2026-11-26",
+      "url": "https://www.caai.cn/site/content/11616.html",
+      "publishedAt": null,
+      "crawledAt": "2026-11-29T07:40:30.454Z",
+      "contentStatus": "ready",
+      "contentHash": "fe949094794b94aec81165ede722ae1962e21238443c194cc1e72c12d9f652f1",
+      "rawPath": "data/raw/d9a74f9f027a46980860124cdec7350c.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "48fb666a97d99da99908c84e090b98d1",
       "title": "非动物源软骨素生物制造研究获进展",
@@ -469,6 +502,28 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "89a905d5eae9fa3ef5a8af6c1b3d6471",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "crawledAt": "2026-11-29T07:40:54.157Z",
+      "contentStatus": "ready",
+      "contentHash": "820284ce5108d68f501984bae2c5997facc8dfbe5e227a7ef154e1af2739baa9",
+      "rawPath": "data/raw/89a905d5eae9fa3ef5a8af6c1b3d6471.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "a3c9028eefd69cfd15ff27f48e025565",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "crawledAt": "2026-11-29T07:40:54.262Z",
+      "contentStatus": "ready",
+      "contentHash": "a3223b2d19169b056464d4db53b94180079da20688d718dde610d63e92a84a72",
+      "rawPath": "data/raw/a3c9028eefd69cfd15ff27f48e025565.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "b0689cf87ab570a441c88635b9101349",
       "title": "OpenAI and Cisco introduce Shirudo",
       "url": "https://openai.com/index/introducing-shirudo",
@@ -554,6 +609,17 @@
       "contentStatus": "ready",
       "contentHash": "712eb655f96611276d4f7c4be9fdae6134f85935af2874bf299d45ee3e8a8407",
       "rawPath": "data/raw/85198ed6568f71d4e613451595d9d7a2.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "1a10f1676d46fc01a909d8eab6d17033",
+      "title": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence",
+      "publishedAt": "2026-11-22T00:00:00.000Z",
+      "crawledAt": "2026-11-29T07:40:54.262Z",
+      "contentStatus": "ready",
+      "contentHash": "86f350cd5c50e9bd4ea9e583815a562c53f7d12bd242dc7787a1b14f90c6ff2f",
+      "rawPath": "data/raw/1a10f1676d46fc01a909d8eab6d17033.json",
       "lastAnalysisStatus": "pending"
     },
     {
