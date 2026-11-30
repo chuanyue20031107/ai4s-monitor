@@ -1,13 +1,13 @@
 {
   "stats": {
-    "runId": "bdb86ee8-80d4-4cce-bf7e-30a5f43a40ea",
+    "runId": "ffc64b8f-0153-46c7-b915-87564f135403",
     "status": "failed",
     "running": false,
     "total": 184,
-    "ok": 128,
-    "noContent": 36,
-    "failed": 20,
+    "ok": 122,
+    "noContent": 37,
+    "failed": 25,
     "failureByType": [],
-    "lastCheckAt": "2026-11-29T20:44:13.010Z"
+    "lastCheckAt": "2026-11-30T08:41:03.265Z"
   }
 }

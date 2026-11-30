@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "e95068c90fa0f820b9e30b7055e5eac5",
+      "title": "2026年中国药学会药用辅料专业委员会学术年会在江苏...",
+      "sourceKey": "s10-18",
+      "sourceName": "中国药学大会",
+      "sourceType": "全国学术会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-11-30T08:38:24.121Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cpa.org.cn/?do=info&cid=79211",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "c424086e996417ac39724689d358f640",
       "title": "MiniMax Research：重新思考软件保护的新范式",
       "sourceKey": "s03-10",
@@ -24069,5 +24087,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-11-29T20:44:13.172Z"
+  "updatedAt": "2026-11-30T08:41:03.422Z"
 }

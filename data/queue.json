@@ -1,11 +1,22 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-29T20:44:13.172Z",
-  "pendingCount": 1026,
-  "readyCount": 1026,
+  "updatedAt": "2026-11-30T08:41:03.422Z",
+  "pendingCount": 1027,
+  "readyCount": 1027,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "e95068c90fa0f820b9e30b7055e5eac5",
+      "title": "2026年中国药学会药用辅料专业委员会学术年会在江苏...",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79211",
+      "publishedAt": null,
+      "crawledAt": "2026-11-30T08:38:24.121Z",
+      "contentStatus": "ready",
+      "contentHash": "1c060b594175f3e30f8f1dbb8eae53feb33c3d2942833e4da256d18027a491f3",
+      "rawPath": "data/raw/e95068c90fa0f820b9e30b7055e5eac5.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "c424086e996417ac39724689d358f640",
       "title": "MiniMax Research：重新思考软件保护的新范式",
