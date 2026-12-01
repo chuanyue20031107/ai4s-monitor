@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-30T08:41:03.422Z",
-  "pendingCount": 1027,
-  "readyCount": 1027,
+  "updatedAt": "2026-12-01T02:32:53.667Z",
+  "pendingCount": 1030,
+  "readyCount": 1030,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "0e60566d8da614a2960e1a480b33e7f6",
+      "title": "学校召开2026年度国家重点研发计划项目申报动员会",
+      "url": "http://news.ustc.edu.cn/info/1055/97074.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-01T02:28:15.152Z",
+      "contentStatus": "ready",
+      "contentHash": "233e559a6eed5647ba77bb997a144d4d3c9ddccf96ed40b3c85225cc807d7505",
+      "rawPath": "data/raw/0e60566d8da614a2960e1a480b33e7f6.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "f1bbf9250ac27ec929cd0f8b61c76bd1",
+      "title": "学校召开2027年度国家基金人才类项目申报工作会",
+      "url": "http://news.ustc.edu.cn/info/1055/97078.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-01T02:28:14.905Z",
+      "contentStatus": "ready",
+      "contentHash": "c9f96da15fcd59e3e1deeef5b93d531784ec6223b971a5c49f625f1570bc3bb0",
+      "rawPath": "data/raw/f1bbf9250ac27ec929cd0f8b61c76bd1.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "6b9e10219b0b855ef249fa32573459a4",
+      "title": "科技商学院、管理学院联合中国管理科学学会发布《人工智能与管理变革》报告",
+      "url": "http://news.ustc.edu.cn/info/1055/97085.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-01T02:27:42.686Z",
+      "contentStatus": "ready",
+      "contentHash": "9ec2d471f0ed700b83a4c75af9dec6cd316cb550ed6d28ab5d36523b3496265f",
+      "rawPath": "data/raw/6b9e10219b0b855ef249fa32573459a4.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "e95068c90fa0f820b9e30b7055e5eac5",
       "title": "2026年中国药学会药用辅料专业委员会学术年会在江苏...",
