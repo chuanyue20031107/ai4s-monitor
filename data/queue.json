@@ -1,11 +1,121 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-02T03:02:03.034Z",
-  "pendingCount": 1039,
-  "readyCount": 1039,
+  "updatedAt": "2026-12-03T07:45:29.281Z",
+  "pendingCount": 1050,
+  "readyCount": 1050,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "b86d99c058fcc404040730b63d992174",
+      "title": "What Anthropic’s new research means for the security of post-quantum cryptography",
+      "url": "https://research.ibm.com/blog/anthropic-pqc-security",
+      "publishedAt": null,
+      "crawledAt": "2026-12-03T07:42:52.386Z",
+      "contentStatus": "ready",
+      "contentHash": "d7b104732fe50e6b2f670e82bc5d254ad3b7d1c8e28528cf4cbccfaa71e7a29d",
+      "rawPath": "data/raw/b86d99c058fcc404040730b63d992174.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "98b1913e845abe1342873c86899554cd",
+      "title": "First light brings High NA EUV research to Albany",
+      "url": "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany",
+      "publishedAt": null,
+      "crawledAt": "2026-12-03T07:42:51.558Z",
+      "contentStatus": "ready",
+      "contentHash": "33da768757ecac18aad491e2fd564bfcae7d1385167a627c6d184a26fdac46f3",
+      "rawPath": "data/raw/98b1913e845abe1342873c86899554cd.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "404d7afa1b3a20c20c261079b6d36831",
+      "title": "2026年第十九届药物制剂学术大会在广州成功召开",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79210",
+      "publishedAt": null,
+      "crawledAt": "2026-12-03T07:42:37.033Z",
+      "contentStatus": "ready",
+      "contentHash": "374ae53f298c6e2a12e9900a73952787d5fb56c61768f79abfbd746cb728a804",
+      "rawPath": "data/raw/404d7afa1b3a20c20c261079b6d36831.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "0268ab48584a5223753914098b32cc2f",
+      "title": "关于召开2026年中国药学会药物经济学专业委员会学术...",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79213",
+      "publishedAt": null,
+      "crawledAt": "2026-12-03T07:42:36.825Z",
+      "contentStatus": "ready",
+      "contentHash": "9d3a000afafff688db9066e71112b5e147951f515ee3bb3ec6663db427f0ffd3",
+      "rawPath": "data/raw/0268ab48584a5223753914098b32cc2f.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "29a02eb4931e89490d2e36d71b5a605e",
+      "title": "展馆布局图",
+      "url": "https://www.analyticachina.com.cn/cn/analytica-china-2027/Hall-plan",
+      "publishedAt": null,
+      "crawledAt": "2026-12-03T07:42:34.046Z",
+      "contentStatus": "ready",
+      "contentHash": "58fd2f86ae4d6ff95f2ed6da94fd53981b2397388f1973e817897486e1708fd2",
+      "rawPath": "data/raw/29a02eb4931e89490d2e36d71b5a605e.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "f48af8aebc26bdc5b774446b39047374",
+      "title": "• 习近平同巴基斯坦总统扎尔达里就中巴航天员执行联合飞行任务互致贺电 2026-11-25",
+      "url": "https://www.caai.cn/site/content/11613.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-03T07:42:30.526Z",
+      "contentStatus": "ready",
+      "contentHash": "44cfe072148c4a8cec700e65aa84498582860689ef36035186bb957095a32faf",
+      "rawPath": "data/raw/f48af8aebc26bdc5b774446b39047374.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "a00b8529003fae247759bf24a2a5b923",
+      "title": "习近平对党内法规工作作出重要指示 习近平对党内法规工作作出重要指示强调 坚持把依规治党当作管党治党基本方式 持续高质量推进党内法规制度建设 蔡奇出席全国党内法规工作会议并讲话 新华社北京11月25日电 中共中央总书记、国家主席、中央军委主席习近平近日对党内法规工作作出重要指示强调，五年来，党中央从全局和战",
+      "url": "https://www.caai.cn/site/content/11614.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-03T07:42:30.245Z",
+      "contentStatus": "ready",
+      "contentHash": "32323a5453b5674f73eda9eb02b088665727c36264949c3452ef21890ab0f047",
+      "rawPath": "data/raw/a00b8529003fae247759bf24a2a5b923.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "b29cd02dde08de0185ebe86362fc84a8",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "crawledAt": "2026-12-03T07:42:56.456Z",
+      "contentStatus": "ready",
+      "contentHash": "32d86dedafd17a52ba2336b0b3194fc9e8c6ff4698637666ddbfa8984b19d441",
+      "rawPath": "data/raw/b29cd02dde08de0185ebe86362fc84a8.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "cb268dfcb2ffdabc133d69ee29f2a7d3",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "crawledAt": "2026-12-03T07:42:56.456Z",
+      "contentStatus": "ready",
+      "contentHash": "3f5361340f7738466fc6fca1eeca9842e17d2760fc2cc1829f12bd9f693b5f96",
+      "rawPath": "data/raw/cb268dfcb2ffdabc133d69ee29f2a7d3.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "9fbe3aaab1656a7bc7a75c888158783a",
+      "title": "Writing quantum code with generative AI",
+      "url": "https://research.ibm.com/blog/ai-for-quantum-code",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "crawledAt": "2026-12-03T07:42:51.629Z",
+      "contentStatus": "ready",
+      "contentHash": "7281f1655f89468b53cbad34b1bce84091c5a52e9437d0bd19c1f6edba8ce325",
+      "rawPath": "data/raw/9fbe3aaab1656a7bc7a75c888158783a.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "9a1f6effe50b3cae205e6d4e005e918d",
       "title": "Drop-t解析高阶染色质互作并揭示增强子竞争与合作模式",
@@ -103,6 +213,17 @@
       "contentStatus": "ready",
       "contentHash": "fad3d9ea34948d1097c198a5a0b8c8ce1f4f5e882226714318220c1fef832d40",
       "rawPath": "data/raw/8797d967e07014faa553d8afccee9f90.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "1e64b36b869d8d72f4a236f7fb42e5a2",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "publishedAt": "2026-12-02T01:05:00.000Z",
+      "crawledAt": "2026-12-03T07:42:56.456Z",
+      "contentStatus": "ready",
+      "contentHash": "bee5564c66e1297c6e194f5b97b09abbe53f3061a811af0d456708c926d1bf45",
+      "rawPath": "data/raw/1e64b36b869d8d72f4a236f7fb42e5a2.json",
       "lastAnalysisStatus": "pending"
     },
     {

@@ -1,0 +1,18 @@
+{
+  "id": "b86d99c058fcc404040730b63d992174",
+  "title": "What Anthropic’s new research means for the security of post-quantum cryptography",
+  "url": "https://research.ibm.com/blog/anthropic-pqc-security",
+  "sourceKey": "s01-11",
+  "sourceName": "IBM Research",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": null,
+  "crawledAt": "2026-12-03T07:42:52.386Z",
+  "content": "Writing quantum code with generative AI Explainer Catherine Dundon, Steven Hergenrother, and Robert Davis 02 Dec 2026 AI Quantum Software",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-03T07:42:52.386Z",
+  "contentTruncated": true,
+  "contentError": "",
+  "contentHash": "d7b104732fe50e6b2f670e82bc5d254ad3b7d1c8e28528cf4cbccfaa71e7a29d"
+}

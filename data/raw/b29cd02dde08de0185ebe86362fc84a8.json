@@ -1,0 +1,18 @@
+{
+  "id": "b29cd02dde08de0185ebe86362fc84a8",
+  "title": "The demand for frontier intelligence",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-02T20:00:00.000Z",
+  "crawledAt": "2026-12-03T07:42:56.456Z",
+  "content": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-03T07:42:56.456Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "32d86dedafd17a52ba2336b0b3194fc9e8c6ff4698637666ddbfa8984b19d441"
+}
