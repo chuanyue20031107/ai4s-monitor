@@ -1,0 +1,18 @@
+{
+  "id": "9dcc5591b5ad842c389367c220529ca1",
+  "title": "Event Report: The 22nd Theorem Proving and Provers Meeting (TPP2026)",
+  "url": "https://aip.riken.jp/news/tpp2026-report/",
+  "sourceKey": "s01-22",
+  "sourceName": "RIKEN Center for Advanced Intelligence Project",
+  "sourceType": "国家研究机构",
+  "publishedAt": null,
+  "crawledAt": "2026-12-04T08:01:53.546Z",
+  "content": "The 22nd Theorem Proving and Provers Meeting (TPP2026) was held at the RIKEN Center for Advanced Intelligence Project (AIP) Nihonbashi Office on November 16-17, 2026. TPP is an annual workshop that has been organized since 2005, providing a forum for users and developers of theorem provers and proof assistants to exchange ideas and discuss recent advances in the field. In recent years, there has been growing interest in combining generative AI with theorem proving technologies such as Lean and Rocq to automate mathematical reasoning. Against this backdrop, TPP2026 brought together researchers and students working at the intersection of artificial intelligence, formal methods, and mathematics. The meeting attracted a total of 130 participants, including 85 onsite attendees and 45 online participants. With 32 presentations, the event was approximately twice the size of previous editions, reflecting the increasing attention being paid to AI-driven mathematical reasoning and the emerging research area of AI4Math. The workshop also featured invited talks by Mario Carneiro and Daisuke Bekki, followed by lively discussions with participants. These exchanges provided valuable opportunities to explore future directions and challenges in theorem proving and automated reasoning. For more information, please visit the official website: Nihonbashi 1-chome Mitsui Building, 15th floor, e-mail: aip-koho [at]riken.jp *Please replace \"[at]\" with \"@\".",
+  "contentStatus": "ready",
+  "extractionMethod": "paragraph-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-04T08:01:53.546Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "06e9075990a14ed67248d33fa3a558b2d271575d2445adf7742878926abe3882"
+}

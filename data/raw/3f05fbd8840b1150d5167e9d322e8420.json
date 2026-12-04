@@ -1,0 +1,18 @@
+{
+  "id": "3f05fbd8840b1150d5167e9d322e8420",
+  "title": "探索 H3 Family",
+  "url": "https://www.minimax.cn/h3-family",
+  "sourceKey": "s03-10",
+  "sourceName": "MiniMax",
+  "sourceType": "通用模型厂商",
+  "publishedAt": null,
+  "crawledAt": "2026-12-04T08:02:02.038Z",
+  "content": "开源高智，一个想法万般妙用 开始创作 探索 H3 系列 旗舰视频模型 画质优先，适配商用创作 2K / 768P 高品质影像 ¥0.50 /秒起 兼顾速度与画质，加速创意 768P / 480P 快速内容生产 ¥0.26 /秒起 更低成本，畅享创意 768P / 480P 创意探索 ¥0.16 /秒起 旗舰图片模型 开源高智，兼顾速度、质量与指令遵循 图片生成 / 编辑 ¥25 /百万输出tokens 极速生成，10s 内生成 4K 图片 图片生成 / 编辑 ¥50 /百万输出tokens 扩展模型 以下模型均基于 MiniMax H3 衍生，是目前口碑较好、在垂类场景表现突出的第三方与社区模型。 MiniMax 国际站可用模型 fal H3 Max 快速生成通用视频，强化提示词遵循和画面表现 480P / 768P 快速生成 去 MiniMax 国际站 → fal H3 Max Turbo H3 Max 的极速半价版 480P / 768P 快速生成 去 MiniMax 国际站 → MachGen MiniMax H3 加速托管原版权重，支持低延迟预览和自定义 LoRA 768P / 2K 快速生成 去 MiniMax 国际站 → Nunchux AI MiniMax-H3-Fast（Radical Speed） 适合快速预览、交互式创作和反复迭代 480P / 768P 快速生成 去 MiniMax 国际站 → RunningHub MiniMax H3 RH 面向短剧与漫剧，保持多镜头人物、商品和场景一致 480P 影视与动画 去 MiniMax 国际站 → 社区和生态模型 HeyGen HeyGen Video 1 同步生成画面、对白和音效，保持参考商品外观 480P / 768P / 2K 数字人与角色 Utopai Studios Utopai X 面向影视，强化物理、运镜与声画同步，集成在自家制片平台 影视与动画 Suno H3 Move 画面跟随歌曲结构与歌词，演唱口型同步，集成在 Suno 内 音乐 MV Creatify Boreal-H3 按广告需求生成视频，保持商品和人物一致 768P / 1088P / 2K 广告与展示 Pika Pika H3 Flex 6 步快速出片，可输出 5 轨分离音频 768P / 4K 快速生成 LightX2V / ModelTC MiniMax-H3 Turbo 用 4 或 8 步从文本、图像或参考素材生成视频 768P 快速生成 Akatz Labs Character Swap V1.5 替换视频角色时保持参考人物的身份、发型与服装 768P 数字人与角色 H3 实践案例 品牌大片与影视内容 电影预告片、TVC 广告片、品牌质感大片。 视觉创意与内容包装 创意短片、特效包装、审美 MV、视觉实验、热点内容及社媒素材。 AI 剧情内容创作 竖屏短剧、漫剧短片、角色演绎及 AI 配音。 产品与电商营销 产品展示、卖点视频、品牌及投流素材。 数字体验与游戏创意 游戏 UI、网页 UI、产品界面、交互演示、功能展示及体验动效。 动画与风格化影像 游戏 CG、角色 PV、动漫 PV、风格化动画、二次元视觉及 IP 内容。 相关研究 研究博客 H3 的全模态生成架构 介绍 H3 如何统一文本、图像、视频和音频，并利用原始上下文重生成 2K 视频。 阅读文章 研究博客 H3-Image 的 4K 生图与编辑 从后训练和采样步数压缩入手，解释如何加快 4K 出图，并支持多图参考和精细编辑。 阅读文章 合作招募 携手 MiniMax，基于 H3 共建面向多元场景的定制模型。 加入共创",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-04T08:02:02.038Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "1c9291e88ac78efc1e38b033f17010f066241bab94ecb0d9ef7ddf7ff7b6e52b"
+}

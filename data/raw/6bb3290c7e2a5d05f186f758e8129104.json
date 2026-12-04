@@ -1,0 +1,18 @@
+{
+  "id": "6bb3290c7e2a5d05f186f758e8129104",
+  "title": "Researchers from the Music Information Intelligence Team Receive the 10th Hagura Award Excellence Award",
+  "url": "https://aip.riken.jp/news/the-10th-hagura-awards-2026/",
+  "sourceKey": "s01-22",
+  "sourceName": "RIKEN Center for Advanced Intelligence Project",
+  "sourceType": "国家研究机构",
+  "publishedAt": null,
+  "crawledAt": "2026-12-04T08:01:53.135Z",
+  "content": "Researchers from the Music Information Intelligence Team at RIKEN AIP have received the Excellence Award at the 10th Hagura Awards, presented by the Association for the Promotion of Advanced Expression Technology Utilization, for their project“AI-Connected Participatory School Song Creation.” The award ceremony was held on November 20, 2026. The award-winning project explored a novel approach to school song creation by actively involving students in the creative process through the use of an AI-assisted composition support system. Approximately 150 students participated in melody creation, while AI technology was used to reconstruct and evaluate the melodies selected by the students, ultimately supporting the professional composition of a new school song. Based on 40 melodies created by students, four candidate school songs were generated, from which the final song was selected. The Hagura Awards recognize outstanding achievements that contribute to society through the application of cutting-edge expression technologies. The award highlights the project’s innovative integration of artificial intelligence and collaborative music creation in an educational setting. Award-Winning Project : AI-Connected Participatory School Song Creation Award Recipients: Masatoshi Hamanaka, Hiroya Miura, Shintaro Seki, Eita Nakamura, Hitomi Kaneko, and Tetsuya Komuro. Related Links Hagura Awards (Association for the Promotion of Advanced Expression Technology Utilization): https://soatassoc.org/hagura Award-winning Project Introduction Video (YouTube): https://youtu.be/snkPTGQ5oPc Nihonbashi 1-chome Mitsui Building, 15th floor, e-mail: aip-koho [at]riken.jp *Please replace \"[at]\" with \"@\".",
+  "contentStatus": "ready",
+  "extractionMethod": "paragraph-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-04T08:01:53.135Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "8454dbf147b071b939b4023f7139c717ebd45171e49b5e78a134db05e4cf6318"
+}
