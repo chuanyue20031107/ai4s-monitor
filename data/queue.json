@@ -1,11 +1,77 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-05T08:02:37.768Z",
-  "pendingCount": 1084,
-  "readyCount": 1084,
+  "updatedAt": "2026-12-05T20:39:42.808Z",
+  "pendingCount": 1090,
+  "readyCount": 1090,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "35ea345976c9b55c18ff56f0fb707794",
+      "title": "Molecular Origami: Green and Red Fluorescent Proteins",
+      "url": "https://www.rcsb.org/news/6b109feb6bee099700f7464d",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T20:39:38.253Z",
+      "contentStatus": "ready",
+      "contentHash": "0020d5942e3982e448f35a88c861d90f7c46ba3c0b6f0a18aadc5ea45168b259",
+      "rawPath": "data/raw/35ea345976c9b55c18ff56f0fb707794.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e5ac8bbb466f5b8333e8f4c5d47004e7",
+      "title": "2026-12-03 维新宇航与宁德时代达成战略合作 了解更多",
+      "url": "https://www.catl.com/news/10398.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T20:39:31.782Z",
+      "contentStatus": "ready",
+      "contentHash": "e2b95dfa2d26a6e1eb6efc97ebb9112eabd27419b8c9b07855546337e9266c8b",
+      "rawPath": "data/raw/e5ac8bbb466f5b8333e8f4c5d47004e7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "6170f78d7435004c706a102759cd1f6c",
+      "title": "2026-12-04 10GWh！荷兰Return集团与宁德时代签约 了解更多",
+      "url": "https://www.catl.com/news/10399.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T20:39:31.719Z",
+      "contentStatus": "ready",
+      "contentHash": "d24bc3859259d6c6a68c4bf0839261224371329311ff78900ea738a9f510e276",
+      "rawPath": "data/raw/6170f78d7435004c706a102759cd1f6c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "4ec41c9e507b850fcd42c3c706f4120b",
+      "title": "我所开发出百千瓦级化学热泵蒸汽系统工程样机",
+      "url": "https://www.dicp.ac.cn/xwdt/kyjz/202612/t20261202_8319334.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T20:39:31.657Z",
+      "contentStatus": "ready",
+      "contentHash": "be1a75dc396c2061775eeaee43083f5c4d8d20f208ebf3ebca92818c154ef588",
+      "rawPath": "data/raw/4ec41c9e507b850fcd42c3c706f4120b.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "aed5c19ca043eb8c2e91ab6629d2e2cd",
+      "title": "潘秀莲荣获2026年度何梁何利基金科学与技术进步奖化学奖",
+      "url": "https://www.dicp.ac.cn/xwdt/ttxw/202612/t20261203_8319994.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T20:39:31.211Z",
+      "contentStatus": "ready",
+      "contentHash": "dbf51e59116c05ec36a36a5fa219100421049c8d99633497410b86e7446a4be9",
+      "rawPath": "data/raw/aed5c19ca043eb8c2e91ab6629d2e2cd.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "d3d72a5557a5bfcc9a13b7246579007f",
+      "title": "松山湖材料实验室2026年部分固定资产报废处置项目竞价公告",
+      "url": "https://www.sslab.org.cn/news/noticedetail?id=26120314183252217E2FBB7E0",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T20:39:26.415Z",
+      "contentStatus": "ready",
+      "contentHash": "a93a38124cd2da74840de5e70eb7b91f117be9a178ab072ab2421569b3a3b9c6",
+      "rawPath": "data/raw/d3d72a5557a5bfcc9a13b7246579007f.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "84a3a677ccb2ad7b33668ac8364dd984",
       "title": "天津工生所在嗜热真菌木质素利用分子途径解析方面取得新进展",
