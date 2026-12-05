@@ -1,11 +1,99 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-04T20:59:06.928Z",
-  "pendingCount": 1072,
-  "readyCount": 1072,
+  "updatedAt": "2026-12-05T08:02:37.768Z",
+  "pendingCount": 1084,
+  "readyCount": 1084,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "84a3a677ccb2ad7b33668ac8364dd984",
+      "title": "天津工生所在嗜热真菌木质素利用分子途径解析方面取得新进展",
+      "url": "https://tib.cas.cn/xwdt/kyjz/202611/t20261112_8308423.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T08:00:13.764Z",
+      "contentStatus": "ready",
+      "contentHash": "41ef8944988a74a216feb35ff30a6d1a8365e2c058c201594e99f217fdecf298",
+      "rawPath": "data/raw/84a3a677ccb2ad7b33668ac8364dd984.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "6b8e5d24211594d80e5be475c7715f26",
+      "title": "关于开展2027年度中国青年五四奖章推荐工作...",
+      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1363&wbnewsid=26216",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T08:00:09.457Z",
+      "contentStatus": "ready",
+      "contentHash": "79d292916d6d0672139134828e207ad648abca0db16c93ed7870af21c8272bc0",
+      "rawPath": "data/raw/6b8e5d24211594d80e5be475c7715f26.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "4916e436f39bf6682ff4ef7eee181b87",
+      "title": "我校“高保真物理AI数据平台”项目荣获2026年安徽省创新创业大赛一等奖",
+      "url": "http://news.ustc.edu.cn/info/1055/97171.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T08:00:09.222Z",
+      "contentStatus": "ready",
+      "contentHash": "4cde1b1dcc0d033ecb59c7d6123e8485b3eae90307f423cc85b8064483b185d1",
+      "rawPath": "data/raw/4916e436f39bf6682ff4ef7eee181b87.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c54ea3439b0caa39675aa14bf5a795d0",
+      "title": "我校2位教师荣获2026年度何梁何利基金科学与技术进步奖",
+      "url": "http://news.ustc.edu.cn/info/1055/97162.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T08:00:07.173Z",
+      "contentStatus": "ready",
+      "contentHash": "21b9e52e9d2a0918fb1d4016615516ae4eb993bfbd35d78bde03b050df74183e",
+      "rawPath": "data/raw/c54ea3439b0caa39675aa14bf5a795d0.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "2f984553ef8e15e734acdff6dfc4a9b0",
+      "title": "创材深造入选2026中国科学智能领域最具商业潜力榜 12月1日，在甲子光年举办的年度盛典上，创材深造（Deep Material）凭借在“AI+高端金属材料”领域的突出表现，成功入选“2026中国科学智能领域最具商业潜力榜”。 2026.12.02",
+      "url": "https://www.deep-material.com/qiyexinwen/100",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T08:00:04.616Z",
+      "contentStatus": "ready",
+      "contentHash": "0416b10064639523dcb83b5d06c11ccc21a6750870254851c75200aeabf84a60",
+      "rawPath": "data/raw/2f984553ef8e15e734acdff6dfc4a9b0.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "6c457a33a47b9dc22139b281bfde91a7",
+      "title": "View all →",
+      "url": "https://www.lila.ai/blog",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T07:59:52.719Z",
+      "contentStatus": "ready",
+      "contentHash": "c59247afa26d0f756a2e4e766becca96d5088bde8d87d8c6d9cff3a70ed13a90",
+      "rawPath": "data/raw/6c457a33a47b9dc22139b281bfde91a7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "1345d24e8d57d96865536dedf53e5962",
+      "title": "September 10, 2026 People stories What’s a science startup doing with an open-endedness team? Matthew Hutson",
+      "url": "https://www.lila.ai/people-stories/whats-a-science-startup-doing-with-an-open-endedness-team",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T07:59:52.691Z",
+      "contentStatus": "ready",
+      "contentHash": "8b5d7d8619a2301aaaa86cc95341abdc080ff6fc0b7bcfa328584f041ceabfab",
+      "rawPath": "data/raw/1345d24e8d57d96865536dedf53e5962.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c229a8a0736e51edddb7a7cc76f59420",
+      "title": "December 4, 2026 People stories Meet the team training AI to run its own experiments Lila Sciences’ AI team has developed a scientific reasoning agent that can decide on the next best experiment. Jackie Snow",
+      "url": "https://www.lila.ai/people-stories/meet-the-team-training-ai-to-run-its-own-experiments",
+      "publishedAt": null,
+      "crawledAt": "2026-12-05T07:59:52.667Z",
+      "contentStatus": "ready",
+      "contentHash": "f47e320c2b2f2376fc58b643f5b04d8ea43893deb2d72e50fa8cf87c5dbb49ac",
+      "rawPath": "data/raw/c229a8a0736e51edddb7a7cc76f59420.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "40616869aa6fd6401442ecd75e82b63d",
       "title": "从战略合作到75%控股：安图生物收购希肯生物，补齐凝血最后一块拼图",
@@ -293,6 +381,17 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "d6f4eb63c5961edccbf711c09386738d",
+      "title": "晶泰科技自研创新药KQTD-126提交中国IND申请",
+      "url": "https://www.xtalpi.com/%e6%99%b6%e6%b3%b0%e7%a7%91%e6%8a%80%e8%87%aa%e7%a0%94%e5%88%9b%e6%96%b0%e8%8d%afkqtd-126%e6%8f%90%e4%ba%a4%e4%b8%ad%e5%9b%bdind%e7%94%b3%e8%af%b7/",
+      "publishedAt": "2026-12-03T02:04:50.000Z",
+      "crawledAt": "2026-12-05T08:00:04.269Z",
+      "contentStatus": "ready",
+      "contentHash": "f7b9141631a3b66039ebba6620e0ffb193f2e2da4d1f91eb4e4d3d378b430504",
+      "rawPath": "data/raw/d6f4eb63c5961edccbf711c09386738d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "b29cd02dde08de0185ebe86362fc84a8",
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -323,6 +422,17 @@
       "contentStatus": "ready",
       "contentHash": "f92268fccdee73e6bb6548c7451ab1504684239249dd5f5636167d876e850336",
       "rawPath": "data/raw/ddd9a28f73dea28c90950e06256a3c03.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "78811699134061dd2ffb9f10d55c7b99",
+      "title": "再次提速：7个月拿下 siRNA 候选 晶泰 Kodexia™打造可复制的新药研发能力",
+      "url": "https://www.xtalpi.com/7%e4%b8%aa%e6%9c%88%e6%8b%bf%e4%b8%8b-sirna-%e5%80%99%e9%80%89-%e6%99%b6%e6%b3%b0-kodexia%e6%89%93%e9%80%a0%e5%8f%af%e5%a4%8d%e5%88%b6%e7%9a%84%e6%96%b0%e8%8d%af%e7%a0%94%e5%8f%91%e8%83%bd/",
+      "publishedAt": "2026-12-02T06:10:46.000Z",
+      "crawledAt": "2026-12-05T08:00:04.269Z",
+      "contentStatus": "ready",
+      "contentHash": "cf9dc2cfe5b3095e05208b494a5cea4d0ffec609a9a764c0c8d8973090ce5adf",
+      "rawPath": "data/raw/78811699134061dd2ffb9f10d55c7b99.json",
       "lastAnalysisStatus": "pending"
     },
     {
@@ -444,6 +554,17 @@
       "contentStatus": "ready",
       "contentHash": "bee5564c66e1297c6e194f5b97b09abbe53f3061a811af0d456708c926d1bf45",
       "rawPath": "data/raw/1e64b36b869d8d72f4a236f7fb42e5a2.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "09765fcaaca5c15e7116d47408455ab2",
+      "title": "生物制造“十五五”来了！ 万亿赛道即将翻倍",
+      "url": "https://www.xtalpi.com/%e7%94%9f%e7%89%a9%e5%88%b6%e9%80%a0%e5%8d%81%e4%ba%94%e4%ba%94%e6%9d%a5%e4%ba%86%ef%bc%81-%e4%b8%87%e4%ba%bf%e8%b5%9b%e9%81%93%e5%8d%b3%e5%b0%86%e7%bf%bb%e5%80%8d/",
+      "publishedAt": "2026-12-01T07:05:49.000Z",
+      "crawledAt": "2026-12-05T08:00:04.269Z",
+      "contentStatus": "ready",
+      "contentHash": "1489523a26bd00206e7403ad305a88398cfeaa3be107cfe4519f8355a2f277a9",
+      "rawPath": "data/raw/09765fcaaca5c15e7116d47408455ab2.json",
       "lastAnalysisStatus": "pending"
     },
     {
@@ -11796,6 +11917,17 @@
       "contentStatus": "ready",
       "contentHash": "198e6689bf581ad1867436e6dcdf60750bf46a53931db95618cf0759c2611887",
       "rawPath": "data/raw/a6a4f3e42fa0a22a752f5b37cebe3b44.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "1460c9b38d38a617560ad3b6fd7a61df",
+      "title": "Webinar: How AI is transforming drug discovery - Drug Discovery World (DDW)",
+      "url": "https://generatebiomedicines.com/media-highlights/drug-discovery-news-webinar-how-ai-is-transforming-drug-discovery/",
+      "publishedAt": "2023-09-26T11:00:29.000Z",
+      "crawledAt": "2026-12-05T07:59:51.809Z",
+      "contentStatus": "ready",
+      "contentHash": "4164d097acdae43e3698d26aef5cf36e93dcb0d189f10c67553fc8cbc1e3a722",
+      "rawPath": "data/raw/1460c9b38d38a617560ad3b6fd7a61df.json",
       "lastAnalysisStatus": "pending"
     }
   ]

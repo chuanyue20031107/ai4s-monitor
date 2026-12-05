@@ -1,0 +1,18 @@
+{
+  "id": "6c457a33a47b9dc22139b281bfde91a7",
+  "title": "View all →",
+  "url": "https://www.lila.ai/blog",
+  "sourceKey": "s02-09",
+  "sourceName": "Lila Sciences",
+  "sourceType": "自主科学实验公司",
+  "publishedAt": null,
+  "crawledAt": "2026-12-05T07:59:52.719Z",
+  "content": "Solutions News Team About Careers Contact News / Blog Blog 11/20/2026 Seeing molecules from any direction In a new NeurIPS paper, Lila scientists premiere a new method for bridging measurable spectra and molecular structures across four scientific data modalities. Katharine Gammon 12/01/2026 Amazon taps Lila's autonomous labs for nine of its hardest problems Lila Editorial Team 11/10/2026 A new synthesis for the field of open-endedness In a new four-part framework, Lila's open-endedness team argues that scaling alone won’t make AI creative, and presents new research on what it takes for AI to generate, judge and build on its own ideas. Kenneth Stanley, PhD 09/25/2026 How an AI-run lab cracked open green hydrogen's catalyst problem In three months, Lila Sciences’ AI-directed lab proposed, synthesized and screened 2,942 catalysts for green hydrogen, identifying 6 high-performing material families. Megan Scudellari 08/28/2026 From prompt to CAR-T: Inside Lila's RNA discovery engine Lila's autonomous science platform first discovered ultra-stable mRNA. Then it outperformed the leading CAR-T therapy in non-human primates. Lila Editorial Team 07/22/2026 Powering American science: Lila to join DOE's Genesis Mission Lila joins DOE's Genesis Mission, earning Phase I awards for three AI-driven science projects with Caltech, LBNL, Northwestern, Argonne, and NLR. Lila Editorial Team 06/22/2026 Building the agent-driven era of science with NVIDIA BioNeMo agent toolkit The next era of AI-for-science belongs to agents that can reason across domains and test their own hypotheses in a physical lab. Ben Kompa, PhD 03/20/2026 AI is not going to solve all the problems in the energy sector. But it might fix this one. Shell's Pearl GTL plant took 40 years and $19 billion to deliver ROI — a timeline oil and gas can no longer afford. This piece explores how Lila Sciences' technology is compressing R&D cycles from decades to months through autonomous, lab-based experimentation. Lila Editorial Team 10/10/2025 Announcing Lila’s $350M Series A and Incredible Partners on Our Mission Lila Sciences closed a $350M Series A, bringing total funding to $550M, to scale its AI Science Factories and deploy its scientific superintelligence platform to partners tackling the world’s most complex challenges. Geoffrey von Maltzahn, PhD 10/03/2025 Join Our Mission Lila Sciences is introducing the world’s first scientific superintelligence platform for life, chemical, and materials sciences. Geoffrey von Maltzahn, PhD 09/15/2025 Welcoming New Partners in Our Mission to Build Scientific Superintelligence Lila Sciences announced a major Series A milestone, raising $235M to advance its mission of building scientific superintelligence. Geoffrey von Maltzahn, PhD Load More Explore what we’re working on All news Media Mentions See what others are saying about our work. Videos Watch our ideas and research come to life. Publications Dive into the science behind our platform. People Stories Meet the people behind our work. Scientific Superintelligence for your hardest problems. Get in Touch",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-05T07:59:52.719Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "c59247afa26d0f756a2e4e766becca96d5088bde8d87d8c6d9cff3a70ed13a90"
+}
