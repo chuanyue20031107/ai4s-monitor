@@ -1,0 +1,18 @@
+{
+  "id": "4f74d0be62886077cb1d859622bdec2c",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-05T09:00:00.000Z",
+  "crawledAt": "2026-12-06T20:40:44.358Z",
+  "content": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-06T20:40:44.358Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "ba6a979b165b9c1605c1d7b14b5532c9e5aeafb8a1a17cb6df65c4539e91d142"
+}

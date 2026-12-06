@@ -1,11 +1,55 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-06T07:48:53.799Z",
-  "pendingCount": 1099,
-  "readyCount": 1099,
+  "updatedAt": "2026-12-06T20:43:32.858Z",
+  "pendingCount": 1106,
+  "readyCount": 1106,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "370e3da99293715966e6ffbfb526f977",
+      "title": "Forge V2.0：支撑MiniMax M4的万卡Agent RL系统与算法",
+      "url": "https://www.minimax.cn/blog/forge-v2",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T20:40:59.885Z",
+      "contentStatus": "ready",
+      "contentHash": "10eee05dc802d043e940d32a2dbfd41a4c4b1adc7c758eb800010d8b655b1deb",
+      "rawPath": "data/raw/370e3da99293715966e6ffbfb526f977.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "b7580f6a75b2a50319d7c8822eea775d",
+      "title": "MiniMax Research：Finance Last Exam —— 当金融 AI 面对真实的 MD 终审",
+      "url": "https://www.minimax.cn/blog/finance-last-exam",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T20:40:59.368Z",
+      "contentStatus": "ready",
+      "contentHash": "7ec49d71a8ed5fbababfe7b0d7c3cccb90b073ad37f184935c04306315aa5df2",
+      "rawPath": "data/raw/b7580f6a75b2a50319d7c8822eea775d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e91eb3178a115f58a6749adc11e787d0",
+      "title": "Major Cryptographic Attacks: What to Do This Week | SandboxAQ",
+      "url": "https://www.sandboxaq.com/post/major-cryptographic-attacks-address-immediately-to-safeguard-your-company",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T20:40:50.632Z",
+      "contentStatus": "ready",
+      "contentHash": "3850bafdf9a5a4cf5ea63bda99de6ea3ef73664efd0d8496c47d1f9a694e66b8",
+      "rawPath": "data/raw/e91eb3178a115f58a6749adc11e787d0.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e5981d680914b41774e6cccec435fcfa",
+      "title": "AI4S seminar December",
+      "url": "https://aip.riken.jp/events/event_200778/",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T20:40:48.633Z",
+      "contentStatus": "ready",
+      "contentHash": "1fe1eefdb4c079dfad862b7e124711d7022ad388e86f5a9314ef4d795ea7c090",
+      "rawPath": "data/raw/e5981d680914b41774e6cccec435fcfa.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "1c659fa854b810e20c55b7648fe8695a",
       "title": "Trustworthy AI",
@@ -172,6 +216,17 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "4f74d0be62886077cb1d859622bdec2c",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "crawledAt": "2026-12-06T20:40:44.358Z",
+      "contentStatus": "ready",
+      "contentHash": "ba6a979b165b9c1605c1d7b14b5532c9e5aeafb8a1a17cb6df65c4539e91d142",
+      "rawPath": "data/raw/4f74d0be62886077cb1d859622bdec2c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "84a3a677ccb2ad7b33668ac8364dd984",
       "title": "天津工生所在嗜热真菌木质素利用分子途径解析方面取得新进展",
       "url": "https://tib.cas.cn/xwdt/kyjz/202611/t20261112_8308423.html",
@@ -290,6 +345,17 @@
       "contentStatus": "ready",
       "contentHash": "8f54980859acdb31fcac742e2a5f66d4401ff66058a20e126076b3e5a1472ffc",
       "rawPath": "data/raw/a49e679028da865c66766b55a9885765.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "7dd96501f27b5a89d487bc23625d8032",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "crawledAt": "2026-12-06T20:40:44.359Z",
+      "contentStatus": "ready",
+      "contentHash": "27890fe0d2926ff9d0a3e6c5ddf876fcabd5c713dc19910ca5e0a0d8cb8d3810",
+      "rawPath": "data/raw/7dd96501f27b5a89d487bc23625d8032.json",
       "lastAnalysisStatus": "pending"
     },
     {
@@ -455,6 +521,17 @@
       "contentStatus": "ready",
       "contentHash": "8454dbf147b071b939b4023f7139c717ebd45171e49b5e78a134db05e4cf6318",
       "rawPath": "data/raw/6bb3290c7e2a5d05f186f758e8129104.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "d5586bff1aad9fb6a4c5d0d16e50023b",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "crawledAt": "2026-12-06T20:40:44.359Z",
+      "contentStatus": "ready",
+      "contentHash": "4b3b4a7cd63c051449992eb79e545fa32f8028776ba00cf8fd2b33e4f8c3aaf3",
+      "rawPath": "data/raw/d5586bff1aad9fb6a4c5d0d16e50023b.json",
       "lastAnalysisStatus": "pending"
     },
     {

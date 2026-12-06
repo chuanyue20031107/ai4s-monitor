@@ -1,0 +1,18 @@
+{
+  "id": "e5981d680914b41774e6cccec435fcfa",
+  "title": "AI4S seminar December",
+  "url": "https://aip.riken.jp/events/event_200778/",
+  "sourceKey": "s01-22",
+  "sourceName": "RIKEN Center for Advanced Intelligence Project",
+  "sourceType": "国家研究机构",
+  "publishedAt": null,
+  "crawledAt": "2026-12-06T20:40:48.633Z",
+  "content": "Title: Adapting Large Language Models for Scientific Research Abstract: This talk will discuss the development, adaptation, and evaluation of large language models for scientific research, drawing on our experiences with llm-jp, medical language models, and scientific benchmarks. I will highlight practical considerations in model training and evaluation, and discuss how benchmarks can help us understand the capabilities and limitations of these models. These experiences will illustrate the opportunities and challenges in using LLMs to help researchers find, understand, and use scientific knowledge, with brief reflections on differences across domains. Nihonbashi 1-chome Mitsui Building, 15th floor, e-mail: aip-koho [at]riken.jp *Please replace \"[at]\" with \"@\".",
+  "contentStatus": "ready",
+  "extractionMethod": "paragraph-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-06T20:40:48.633Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "1fe1eefdb4c079dfad862b7e124711d7022ad388e86f5a9314ef4d795ea7c090"
+}
