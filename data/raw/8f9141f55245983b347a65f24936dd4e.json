@@ -1,0 +1,18 @@
+{
+  "id": "8f9141f55245983b347a65f24936dd4e",
+  "title": "A lightweight way to steer AI models carries a hidden safety cost",
+  "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost",
+  "sourceKey": "s01-11",
+  "sourceName": "IBM Research",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": null,
+  "crawledAt": "2026-12-06T07:48:42.246Z",
+  "content": "IBM is open sourcing CoFrNets Technical note Amit Dhurandhar and Karthikeyan Natesan Ramamurthy 04 Dec 2026 AI Generative AI",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-06T07:48:42.246Z",
+  "contentTruncated": true,
+  "contentError": "",
+  "contentHash": "b2214920a103c2e257690b016166c629b44673b750673929f6010b4c563c0f43"
+}

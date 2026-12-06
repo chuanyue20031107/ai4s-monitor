@@ -1,11 +1,110 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-05T20:39:42.808Z",
-  "pendingCount": 1090,
-  "readyCount": 1090,
+  "updatedAt": "2026-12-06T07:48:53.799Z",
+  "pendingCount": 1099,
+  "readyCount": 1099,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "1c659fa854b810e20c55b7648fe8695a",
+      "title": "Trustworthy AI",
+      "url": "https://research.ibm.com/blog?tag=trustworthy-ai",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T07:48:42.582Z",
+      "contentStatus": "ready",
+      "contentHash": "9c9abfd0181a46a523b781da3294eee2f4103b3c296094ce38b9f155dc64438d",
+      "rawPath": "data/raw/1c659fa854b810e20c55b7648fe8695a.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "440ed9986afded147707eff6859e326c",
+      "title": "AI Transparency",
+      "url": "https://research.ibm.com/blog?tag=ai-transparency",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T07:48:42.262Z",
+      "contentStatus": "ready",
+      "contentHash": "9c9abfd0181a46a523b781da3294eee2f4103b3c296094ce38b9f155dc64438d",
+      "rawPath": "data/raw/440ed9986afded147707eff6859e326c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "8f9141f55245983b347a65f24936dd4e",
+      "title": "A lightweight way to steer AI models carries a hidden safety cost",
+      "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T07:48:42.246Z",
+      "contentStatus": "ready",
+      "contentHash": "b2214920a103c2e257690b016166c629b44673b750673929f6010b4c563c0f43",
+      "rawPath": "data/raw/8f9141f55245983b347a65f24936dd4e.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "eb5a81783da3d4dde624dcb1666eeec2",
+      "title": "• 习近平和彭丽媛同金正恩夫妇茶叙 2026-12-02",
+      "url": "https://www.caai.cn/site/content/11640.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T07:46:07.242Z",
+      "contentStatus": "ready",
+      "contentHash": "3e5ca5bd9a6c86452540b893d24dc6879c65599d5a2d01666c0fe88ed896eead",
+      "rawPath": "data/raw/eb5a81783da3d4dde624dcb1666eeec2.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "083779bc9751a1d703514e559c130d9a",
+      "title": "习近平复信“读懂中国之友” 新华社北京12月2日电 近日，国家主席习近平复信“读懂中国之友”，鼓励他们继续积极参与和支持“读懂中国”事业，为推动构建人类命运共同体多作贡献。 习近平指出，当前，世界之变、时代之变、历史之变正以前所未有的方式展开，世界又一次站在历史的十字路口。如何读懂世界、读懂中国，越来越成",
+      "url": "https://www.caai.cn/site/content/11643.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T07:46:06.930Z",
+      "contentStatus": "ready",
+      "contentHash": "46c0df8d67ebf53f2b079c39024af43a10501c4e3f302b915d494e7667b123ca",
+      "rawPath": "data/raw/083779bc9751a1d703514e559c130d9a.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "7cea6799e834ac66a1b6002ce773c1dd",
+      "title": "• 中国人工智能学会第九期清源论坛在东北石油大学成功举办 2026-11-26",
+      "url": "https://www.caai.cn/site/content/11617.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T07:46:06.622Z",
+      "contentStatus": "ready",
+      "contentHash": "37dc6c957891f0d9677373411c5513cb4b38bd53c2669341d4dc528342cbfd88",
+      "rawPath": "data/raw/7cea6799e834ac66a1b6002ce773c1dd.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "856d8e74c9d825807873fa08e244529a",
+      "title": "研究揭示断层愈合控制再活化机制",
+      "url": "https://www.cas.cn/syky/202612/t20261201_5125370.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T07:46:05.908Z",
+      "contentStatus": "ready",
+      "contentHash": "8b9b58e7813bb129555638db8bd37d43a7bd7c94578f0729a7fbc698382bf9f7",
+      "rawPath": "data/raw/856d8e74c9d825807873fa08e244529a.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "f18f547c1b199e4d41f695629f3b0952",
+      "title": "高碱煤清洁高效燃烧利用研究取得进展",
+      "url": "https://www.cas.cn/syky/202612/t20261202_5125466.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T07:46:05.551Z",
+      "contentStatus": "ready",
+      "contentHash": "d87b62d6073035127a91dee2b83525180f4a2c67bc6ac5eaae790ad4101f3c67",
+      "rawPath": "data/raw/f18f547c1b199e4d41f695629f3b0952.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "090ad4c05fa972b8259b5076dbfcc018",
+      "title": "研究提出云粒子类型识别新方法",
+      "url": "https://www.cas.cn/syky/202612/t20261203_5125598.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-06T07:46:04.798Z",
+      "contentStatus": "ready",
+      "contentHash": "e296b33c1dc1f9c2a608e78376b4bb136d902195e22e99bea5852a91ab4e7419",
+      "rawPath": "data/raw/090ad4c05fa972b8259b5076dbfcc018.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "35ea345976c9b55c18ff56f0fb707794",
       "title": "Molecular Origami: Green and Red Fluorescent Proteins",
