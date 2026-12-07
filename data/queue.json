@@ -1,11 +1,33 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-06T20:43:32.858Z",
-  "pendingCount": 1106,
-  "readyCount": 1106,
+  "updatedAt": "2026-12-07T08:34:18.513Z",
+  "pendingCount": 1110,
+  "readyCount": 1110,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "4b315aadd479cbae37dce63ba700b497",
+      "title": "RE+ 2026 | 国轩高科钠电储能系统全球首发 2026-11-23 2026-11-23",
+      "url": "https://www.gotion.com.cn/newsInfo/1010",
+      "publishedAt": null,
+      "crawledAt": "2026-12-07T08:28:53.228Z",
+      "contentStatus": "ready",
+      "contentHash": "3c4e054fc4626ea2241714651a1d8eb87b78b37a4590ff324cf5c05927017c35",
+      "rawPath": "data/raw/4b315aadd479cbae37dce63ba700b497.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "4bbd9ab83b1546597c8c58499588471f",
+      "title": "国轩高科庐江绣溪200MWh乾元智储电网侧项目并网投运 2026-12-04 2026-12-04",
+      "url": "https://www.gotion.com.cn/newsInfo/1012",
+      "publishedAt": null,
+      "crawledAt": "2026-12-07T08:28:52.939Z",
+      "contentStatus": "ready",
+      "contentHash": "b773995618306a721d44c24fb0b89d56126996a71e59d3da9057a3fdafeb56c5",
+      "rawPath": "data/raw/4bbd9ab83b1546597c8c58499588471f.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "370e3da99293715966e6ffbfb526f977",
       "title": "Forge V2.0：支撑MiniMax M4的万卡Agent RL系统与算法",
@@ -348,6 +370,17 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "a2f7793f2d26facb371065327b1cda2c",
+      "title": "Meet Process Engineer Abhijeet Jadhav",
+      "url": "https://www.aiche.org/meet-process-engineer-abhijeet-jadhav",
+      "publishedAt": "2026-12-04T18:03:12.000Z",
+      "crawledAt": "2026-12-07T08:31:38.012Z",
+      "contentStatus": "ready",
+      "contentHash": "7b884697b20aaf7fddc1f6f2d46869e0bca3ce515f1451d9b0aff5e929af8e36",
+      "rawPath": "data/raw/a2f7793f2d26facb371065327b1cda2c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "7dd96501f27b5a89d487bc23625d8032",
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -664,6 +697,17 @@
       "contentStatus": "ready",
       "contentHash": "f92268fccdee73e6bb6548c7451ab1504684239249dd5f5636167d876e850336",
       "rawPath": "data/raw/ddd9a28f73dea28c90950e06256a3c03.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "27e8d771b65df81b0ed192b2252f6563",
+      "title": "NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "crawledAt": "2026-12-07T08:31:50.495Z",
+      "contentStatus": "ready",
+      "contentHash": "590d8fa226d9806728984cb44d2fcc2f1ad5a9023f33096a4732038e51213269",
+      "rawPath": "data/raw/27e8d771b65df81b0ed192b2252f6563.json",
       "lastAnalysisStatus": "pending"
     },
     {

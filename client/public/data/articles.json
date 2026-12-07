@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "27e8d771b65df81b0ed192b2252f6563",
+      "title": "NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones",
+      "sourceKey": "s01-08",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceType": "国家计量标准机构",
+      "category": "",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "crawledAt": "2026-12-07T08:31:50.495Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "a2f7793f2d26facb371065327b1cda2c",
+      "title": "Meet Process Engineer Abhijeet Jadhav",
+      "sourceKey": "s11-17",
+      "sourceName": "AIChE Annual Meeting",
+      "sourceType": "国际学术会议",
+      "category": "",
+      "publishedAt": "2026-12-04T18:03:12.000Z",
+      "crawledAt": "2026-12-07T08:31:38.012Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.aiche.org/meet-process-engineer-abhijeet-jadhav",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "4b315aadd479cbae37dce63ba700b497",
+      "title": "RE+ 2026 | 国轩高科钠电储能系统全球首发 2026-11-23 2026-11-23",
+      "sourceKey": "s06-10",
+      "sourceName": "国轩高科",
+      "sourceType": "研发型企业",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-07T08:28:53.228Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.gotion.com.cn/newsInfo/1010",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "4bbd9ab83b1546597c8c58499588471f",
+      "title": "国轩高科庐江绣溪200MWh乾元智储电网侧项目并网投运 2026-12-04 2026-12-04",
+      "sourceKey": "s06-10",
+      "sourceName": "国轩高科",
+      "sourceType": "研发型企业",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-07T08:28:52.939Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.gotion.com.cn/newsInfo/1012",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "370e3da99293715966e6ffbfb526f977",
       "title": "Forge V2.0：支撑MiniMax M4的万卡Agent RL系统与算法",
       "sourceKey": "s03-10",
@@ -25509,5 +25581,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-06T20:43:32.858Z"
+  "updatedAt": "2026-12-07T08:34:18.513Z"
 }

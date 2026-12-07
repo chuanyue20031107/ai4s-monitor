@@ -1,0 +1,18 @@
+{
+  "id": "27e8d771b65df81b0ed192b2252f6563",
+  "title": "NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones",
+  "url": "https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger",
+  "sourceKey": "s01-08",
+  "sourceName": "National Institute of Standards and Technology",
+  "sourceType": "国家计量标准机构",
+  "publishedAt": "2026-12-02T12:00:00.000Z",
+  "crawledAt": "2026-12-07T08:31:50.495Z",
+  "content": "An official website of the United States government Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger A smartphone screen that doesn’t shatter after being dropped. Body armor that protects the wearer against bullets. A satellite that doesn’t get damaged when a micrometeorite slams into it. Manufacturers are constantly improving materials that protect against impacts. However, testing new impact-resistant materials can be expensive and time-consuming. Conducting large-scale ballistic tests on body armor, for example, can cost a company around $5,000 per shot and take half a day. Now, researchers at the National Institute of Standards and Technology (NIST), in a joint study with the U.S. Army Engineer Research and Development Center ( ERDC ), have come up with a solution: They have created computer simulations of sound waves traveling through materials to quickly gain information about their mechanical properties. These simulations could potentially help reduce the number of real-world tests that manufacturers need to understand the properties of their impact-resistant materials. In these simulations, a nanometer-scale projectile travels into a thin polymer material at various speeds, producing sound waves on impact. Researchers analyzed the deformation of the polymer as the sound waves rippled through the material. Their observations provided molecular-level insights into the materials’ mechanical properties, such as toughness and impact resistance. Then, they compared the simulations to experiments on an impact-resistant polymer material. The simulations accurately predicted the material’s performance in the experiments and helped researchers link the material’s molecule-level properties with its larger-scale behavior. Using this approach, industrial engineers could run multiple simulated experiments and fewer real-world ones, apply their findings across a broad range of materials, and save time and money while designing stronger materials. The researchers’ findings were published in the journal Soft Matter . Paper: Andrew L. Bowman, Katherine M. Evans, Jonathan G. Raybin, Michael R. Rothberg, Andrew J. Gayle, Sebastian Engmann, Marcos A. Reyes-Martinez, Travis L. Thornell, John K. Newman and Edwin P. Chan. Linking acoustic waves and polymer deformation to reveal energy transmission pathways. Soft Matter. Published online Sept. 14, 2026. DOI: 10.1039/d6sm00689b",
+  "contentStatus": "ready",
+  "extractionMethod": "paragraph-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-07T08:31:50.495Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "590d8fa226d9806728984cb44d2fcc2f1ad5a9023f33096a4732038e51213269"
+}

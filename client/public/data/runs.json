@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "4dbe7b6d-1f12-4fa0-8cb6-fc7ac30e869f",
+      "taskType": "来源抓取",
+      "status": "failed",
+      "processed": 36,
+      "succeeded": 29,
+      "failed": 7,
+      "inserted": 4,
+      "enriched": 0,
+      "detail": "来源 36：成功 29，失败 7；新增 4，补正文 0；未进行 AI 分析",
+      "failureReason": "部分来源失败，已保留其他成功结果",
+      "startedAt": "2026-12-07T08:28:49.504Z",
+      "finishedAt": "2026-12-07T08:34:18.325Z"
+    },
+    {
       "id": "986ef673-306c-445b-8cd7-79ef89bfa98c",
       "taskType": "来源抓取",
       "status": "failed",
@@ -4101,5 +4115,5 @@
       "finishedAt": "2026-09-16T05:12:19.802Z"
     }
   ],
-  "updatedAt": "2026-12-06T20:43:32.858Z"
+  "updatedAt": "2026-12-07T08:34:18.513Z"
 }
