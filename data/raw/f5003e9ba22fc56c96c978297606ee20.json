@@ -1,0 +1,18 @@
+{
+  "id": "f5003e9ba22fc56c96c978297606ee20",
+  "title": "多榜 SOTA！PaddleOCR-VL 1.8 正式上线 12月3日至12月31日期间，登陆百度智能云 49.9元 解锁文档解析（PaddleOCR-VL 1.8）万页解析资源包 查看详情",
+  "url": "https://ai.baidu.com/support/news?action=detail&id=3293",
+  "sourceKey": "s03-04",
+  "sourceName": "百度",
+  "sourceType": "科技大厂",
+  "publishedAt": null,
+  "crawledAt": "2026-12-08T02:15:26.311Z",
+  "content": "过去一年，PaddleOCR 推出了 PaddleOCR-VL 系列模型， 服务了全球 193 个国家和地区的开发者 ，成为 AI Agent 应用落地与大模型训练数据生产中广泛使用的文档解析工具。在持续吸收社区真实 Case 反馈的同时，我们也在推进下一代模型的研发。 今天，我们正式发布 PaddleOCR-VL-1.8。百度千帆、PaddleOCR官网、开源社区同步上线！ 2、百度智能云： https://console.bce.baidu.com/textmind/application/textParser/create 3、源代码： https://github.com/PaddlePaddle/PaddleOCR 4、Hugging Face模型仓库： https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8 5、ModelScope模型仓库： https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.8 百度智能云官网上线了文档解析 PaddleOCR-VL 1.8 的限时优惠活动。12月3日至12月31日期间，49.9元可购买原价440元的万页解析资源包，每账号限购1次。 了解详情及入口见： PaddleOCR-VL 1.8 限时特惠购 过去一年，PaddleOCR 推出了 PaddleOCR-VL 系列模型， 服务了全球 193 个国家和地区的开发者 ，成为 AI Agent 应用落地与大模型训练数据生产中广泛使用的文档解析工具。在持续吸收社区真实 Case 反馈的同时，我们也在推进下一代模型的研发。 今天，我们正式发布 PaddleOCR-VL-1.8。百度千帆、PaddleOCR官网、开源社区同步上线！ 2、百度智能云： https://console.bce.baidu.com/textmind/application/textParser/create 3、源代码： https://github.com/PaddlePaddle/PaddleOCR 4、Hugging Face模型仓库： https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8 5、ModelScope模型仓库： https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.8 百度智能云官网上线了文档解析 PaddleOCR-VL 1.8 的限时优惠活动。12月3日至12月31日期间，49.9元可购买原价440元的万页解析资源包，每账号限购1次。 了解详情及入口见： PaddleOCR-VL 1.8 限时特惠购",
+  "contentStatus": "ready",
+  "extractionMethod": "paragraph-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-08T02:15:26.311Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "bc0ef0349cf1e27de0b664f0226ce26722c7040fb48fde57f2c002871895c38b"
+}

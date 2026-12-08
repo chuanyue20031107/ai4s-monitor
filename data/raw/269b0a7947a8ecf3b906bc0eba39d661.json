@@ -1,0 +1,18 @@
+{
+  "id": "269b0a7947a8ecf3b906bc0eba39d661",
+  "title": "12/01/2026 Blog Amazon taps Lila's autonomous labs for nine of its hardest problems Lila Editorial Team",
+  "url": "https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems",
+  "sourceKey": "s02-09",
+  "sourceName": "Lila Sciences",
+  "sourceType": "自主科学实验公司",
+  "publishedAt": null,
+  "crawledAt": "2026-12-08T02:15:19.932Z",
+  "content": "Every server rack, shipping box and quantum chip depends on materials someone had to discover first. The next generation of materials, from computing to energy to infrastructure, will depend on science happening right now, yet most of that science still moves slowly. Researchers test a handful of candidates, wait for results and repeat. A single R&D cycle can take years. Today at AWS re:Invent, Amazon announced Amazon Discovery Labs, a new effort to speed R&D across the company. It’s built on Lila Sciences' AI platform and autonomous labs and backed by a commitment of up to $100 million. Amazon's own scientists and engineers will pick the problems and set the targets, then Lila's platform designs and runs physical experiments against those targets, testing large batches of candidates in parallel. Results are fed back into Lila’s platform, so that each result, including the failures, helps decide what to test next. In other words, every experiment compounds into increased scientific intelligence. Nine research programs across Amazon business units are first in line. Among them: AWS and Lila are also building the secure environment to run it all, and designing it so other AWS customers, from drugmakers to chemical companies, can use the same setup. “Lila is doing pioneering work in autonomous scientific discovery, and AWS is where they build and scale,” said Jason Bennett, VP and Global Head of Startups and Venture Capital at AWS. Amazon and Lila plan to add programs as the work matures.",
+  "contentStatus": "ready",
+  "extractionMethod": "paragraph-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-08T02:15:19.932Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "b26920d284f83388f04ce800f13ca67b323d524224c7082a4bd65408379f964b"
+}

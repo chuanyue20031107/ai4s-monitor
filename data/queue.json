@@ -1,11 +1,88 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T08:34:18.513Z",
-  "pendingCount": 1110,
-  "readyCount": 1110,
+  "updatedAt": "2026-12-08T02:18:17.749Z",
+  "pendingCount": 1119,
+  "readyCount": 1119,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "537b45d7108788e5223fdbbbc8737fdc",
+      "title": "关于举办2026年度科研财务管理业务培训交流...",
+      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1363&wbnewsid=26226",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T02:15:45.227Z",
+      "contentStatus": "ready",
+      "contentHash": "ad8fc18a5165e5e9552476a245e4630b2897b38c9ed3ddb4c8e2bfdcc9dfad78",
+      "rawPath": "data/raw/537b45d7108788e5223fdbbbc8737fdc.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c5e2ee23db5bdd64a02553f296a5af5f",
+      "title": "学校召开2026年度科研平台管理人员培训交流会",
+      "url": "http://news.ustc.edu.cn/info/1055/97174.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T02:15:43.187Z",
+      "contentStatus": "ready",
+      "contentHash": "bd72598a1d15867679881eea8c9543f1b5c9dd53b86a1aec8f243463279d9d5f",
+      "rawPath": "data/raw/c5e2ee23db5bdd64a02553f296a5af5f.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "443d3ae74ef9bcfd9a1ca93d14ee4e3f",
+      "title": "ASR语音识别大模型 正式上线！ 全面覆盖44种方言&外语！价格低至0.56元/小时 查看详情",
+      "url": "https://ai.baidu.com/support/news?action=detail&id=3292",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T02:15:29.973Z",
+      "contentStatus": "ready",
+      "contentHash": "cbad58f73dd59ff53e371b8803d65cf8fe13abb7e1edc58921b64bd5d7676c8c",
+      "rawPath": "data/raw/443d3ae74ef9bcfd9a1ca93d14ee4e3f.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "f5003e9ba22fc56c96c978297606ee20",
+      "title": "多榜 SOTA！PaddleOCR-VL 1.8 正式上线 12月3日至12月31日期间，登陆百度智能云 49.9元 解锁文档解析（PaddleOCR-VL 1.8）万页解析资源包 查看详情",
+      "url": "https://ai.baidu.com/support/news?action=detail&id=3293",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T02:15:26.311Z",
+      "contentStatus": "ready",
+      "contentHash": "bc0ef0349cf1e27de0b664f0226ce26722c7040fb48fde57f2c002871895c38b",
+      "rawPath": "data/raw/f5003e9ba22fc56c96c978297606ee20.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "bf6d26edf3a9bd80e6c5dd0dcaaf5712",
+      "title": "View all →",
+      "url": "https://www.lila.ai/publications",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T02:15:19.999Z",
+      "contentStatus": "ready",
+      "contentHash": "eb43a1b684616f2247e364da779d79b588c724c7094dec2fafde65a63d5af276",
+      "rawPath": "data/raw/bf6d26edf3a9bd80e6c5dd0dcaaf5712.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c12dfa1bfbbb5ff87f0c11a7cd3f413d",
+      "title": "View all →",
+      "url": "https://www.lila.ai/media-mentions",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T02:15:19.963Z",
+      "contentStatus": "ready",
+      "contentHash": "10b0a205c3e7e8ca9ca3de2a8783bf677aa7f9e70d4e0b1a15b7c1c52abdf92b",
+      "rawPath": "data/raw/c12dfa1bfbbb5ff87f0c11a7cd3f413d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "269b0a7947a8ecf3b906bc0eba39d661",
+      "title": "12/01/2026 Blog Amazon taps Lila's autonomous labs for nine of its hardest problems Lila Editorial Team",
+      "url": "https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T02:15:19.932Z",
+      "contentStatus": "ready",
+      "contentHash": "b26920d284f83388f04ce800f13ca67b323d524224c7082a4bd65408379f964b",
+      "rawPath": "data/raw/269b0a7947a8ecf3b906bc0eba39d661.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "4b315aadd479cbae37dce63ba700b497",
       "title": "RE+ 2026 | 国轩高科钠电储能系统全球首发 2026-11-23 2026-11-23",
@@ -854,6 +931,17 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "bbac4f04ca17eb7c8e0c5f721ccc154f",
+      "title": "人民日报：中国正成为全球医药创新合作的重要策源地",
+      "url": "https://www.xtalpi.com/%e4%ba%ba%e6%b0%91%e6%97%a5%e6%8a%a5%ef%bc%9a%e4%b8%ad%e5%9b%bd%e6%ad%a3%e6%88%90%e4%b8%ba%e5%85%a8%e7%90%83%e5%8c%bb%e8%8d%af%e5%88%9b%e6%96%b0%e5%90%88%e4%bd%9c%e7%9a%84%e9%87%8d%e8%a6%81%e7%ad%96/",
+      "publishedAt": "2026-12-01T07:01:52.000Z",
+      "crawledAt": "2026-12-08T02:15:40.913Z",
+      "contentStatus": "ready",
+      "contentHash": "b6dd55cbb1b32f5488819da3f83d2e817d591e533bb9fa0bc3b160ccd09b4fec",
+      "rawPath": "data/raw/bbac4f04ca17eb7c8e0c5f721ccc154f.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "0e60566d8da614a2960e1a480b33e7f6",
       "title": "学校召开2026年度国家重点研发计划项目申报动员会",
       "url": "http://news.ustc.edu.cn/info/1055/97074.htm",
@@ -906,6 +994,17 @@
       "contentStatus": "ready",
       "contentHash": "1c060b594175f3e30f8f1dbb8eae53feb33c3d2942833e4da256d18027a491f3",
       "rawPath": "data/raw/e95068c90fa0f820b9e30b7055e5eac5.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "96f567ed9410d87a85ce540117a5aa98",
+      "title": "AI科研如何实现递归自我改进？晶泰科技对RSI的思考与探索",
+      "url": "https://www.xtalpi.com/%e6%99%b6%e6%b3%b0%e7%a7%91%e6%8a%80%e5%af%b9rsi%e7%9a%84%e6%80%9d%e8%80%83%e4%b8%8e%e6%8e%a2%e7%b4%a2/",
+      "publishedAt": "2026-11-30T07:54:00.000Z",
+      "crawledAt": "2026-12-08T02:15:40.913Z",
+      "contentStatus": "ready",
+      "contentHash": "41f2cd5d07577cdc280d45bef4acb7c3ac0250bc31ccccb3b2ef89e7d278e062",
+      "rawPath": "data/raw/96f567ed9410d87a85ce540117a5aa98.json",
       "lastAnalysisStatus": "pending"
     },
     {
