@@ -1,11 +1,88 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T02:18:17.749Z",
-  "pendingCount": 1119,
-  "readyCount": 1119,
+  "updatedAt": "2026-12-08T18:50:55.261Z",
+  "pendingCount": 1126,
+  "readyCount": 1126,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "cf1d25f2fa96e1be89af65284174b5c5",
+      "title": "Structural Biology and Nobel Prizes",
+      "url": "https://www.rcsb.org/news/6adf58ab4ec37840b7ddf637",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T18:47:56.348Z",
+      "contentStatus": "ready",
+      "contentHash": "a88e160297142ed96f905ce78fa38847e2c76739c85d94a12fe3b64166c3dc24",
+      "rawPath": "data/raw/cf1d25f2fa96e1be89af65284174b5c5.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "0bc5ac42c3497c4df6d5eada2acc1201",
+      "title": "Watch the Webinar: AI-Powered 3D Structure Similarity Search",
+      "url": "https://www.rcsb.org/news/training/6b047a201968c1dfea9f08a6",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T18:47:56.147Z",
+      "contentStatus": "ready",
+      "contentHash": "1934d32bb17452331d04ebf74b790af4b24cac325709bc54497703ececf6dcaa",
+      "rawPath": "data/raw/0bc5ac42c3497c4df6d5eada2acc1201.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "1018f2e054229c66e658236a26496ad6",
+      "title": "Watch the Office Hour on Visualization",
+      "url": "https://www.rcsb.org/news/training/6b0de3221968c1dfea9f08a9",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T18:47:55.941Z",
+      "contentStatus": "ready",
+      "contentHash": "3344221052b4b2c038cf2129b5ca7559f80684005ce976c0f6951232ce3040c0",
+      "rawPath": "data/raw/1018f2e054229c66e658236a26496ad6.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "9793fe1424b796866c5625a2991194d0",
+      "title": "我所开发新型镍基催化剂与钯膜反应器集成系统在450 °C下实现氨的近完全分解",
+      "url": "https://www.dicp.ac.cn/xwdt/kyjz/202612/t20261207_8321888.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T18:44:49.276Z",
+      "contentStatus": "ready",
+      "contentHash": "fe8b114d9f31a2352b9f4086d329254fc444042aacd567b9ede5d34395eadf98",
+      "rawPath": "data/raw/9793fe1424b796866c5625a2991194d0.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "56d2d091273a0079aeac83bfd931a78f",
+      "title": "科研能力建设部 RCD",
+      "url": "https://www.gusulab.ac.cn/?content/578",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T18:42:27.260Z",
+      "contentStatus": "ready",
+      "contentHash": "977f376a35b50202510f49066257c38cf4b59514045479a5efdfbdc0afb2050a",
+      "rawPath": "data/raw/56d2d091273a0079aeac83bfd931a78f.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "691e8737331805fb9050b25efed50bf7",
+      "title": "集成项目部 IPD",
+      "url": "https://www.gusulab.ac.cn/?content/579",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T18:42:25.971Z",
+      "contentStatus": "ready",
+      "contentHash": "977f376a35b50202510f49066257c38cf4b59514045479a5efdfbdc0afb2050a",
+      "rawPath": "data/raw/691e8737331805fb9050b25efed50bf7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "5bbef6295870769fb78b1cd029c85e5d",
+      "title": "战略规划部 SPD",
+      "url": "https://www.gusulab.ac.cn/?content/584",
+      "publishedAt": null,
+      "crawledAt": "2026-12-08T18:42:24.597Z",
+      "contentStatus": "ready",
+      "contentHash": "977f376a35b50202510f49066257c38cf4b59514045479a5efdfbdc0afb2050a",
+      "rawPath": "data/raw/5bbef6295870769fb78b1cd029c85e5d.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "537b45d7108788e5223fdbbbc8737fdc",
       "title": "关于举办2026年度科研财务管理业务培训交流...",
