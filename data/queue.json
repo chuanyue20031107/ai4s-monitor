@@ -1,11 +1,55 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T18:50:55.261Z",
-  "pendingCount": 1126,
-  "readyCount": 1126,
+  "updatedAt": "2026-12-09T11:44:01.952Z",
+  "pendingCount": 1130,
+  "readyCount": 1130,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "53c1f5bcf9cbfefed0887a48ce0a0a3c",
+      "title": "12-07 2026 关于《中国人工智能学会推荐国际学术会议和国际/国内期刊目录（2026版）》的公示",
+      "url": "https://www.caai.cn/site/content/11659.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-09T11:41:02.580Z",
+      "contentStatus": "ready",
+      "contentHash": "40d4413bc505c0cddabe776c4e71d8db3be23164922d4573d5a2d60ef33e9fa1",
+      "rawPath": "data/raw/53c1f5bcf9cbfefed0887a48ce0a0a3c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "39f95e3b2b1262a3c84a524e41373de9",
+      "title": "上转换发光探针超灵敏检测HIV抗原研究获进展",
+      "url": "https://www.cas.cn/syky/202612/t20261204_5125649.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-09T11:40:59.694Z",
+      "contentStatus": "ready",
+      "contentHash": "6e61668322ed5ad88b09b59b0b107ffdc4d8eda9148b882dd76c9922cad61df4",
+      "rawPath": "data/raw/39f95e3b2b1262a3c84a524e41373de9.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "420728aaab3a91949187d580349f8963",
+      "title": "研究揭示新太古代海洋重钼之谜",
+      "url": "https://www.cas.cn/syky/202612/t20261203_5125595.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-09T11:40:59.285Z",
+      "contentStatus": "ready",
+      "contentHash": "278566d83577007e9a20dfceca1cfbaf79cb53db43b689513709ab20103f7ab0",
+      "rawPath": "data/raw/420728aaab3a91949187d580349f8963.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e368af274d3bb8bdb2699b9398484928",
+      "title": "科研人员开发多刺激响应紫精超分子材料",
+      "url": "https://www.cas.cn/syky/202612/t20261208_5125884.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-09T11:40:58.782Z",
+      "contentStatus": "ready",
+      "contentHash": "13103a5c027a411dd8de91c0aea790d89207dd9c97167d7f4872997e72d7558b",
+      "rawPath": "data/raw/e368af274d3bb8bdb2699b9398484928.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "cf1d25f2fa96e1be89af65284174b5c5",
       "title": "Structural Biology and Nobel Prizes",

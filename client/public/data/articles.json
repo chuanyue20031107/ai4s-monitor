@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "53c1f5bcf9cbfefed0887a48ce0a0a3c",
+      "title": "12-07 2026 关于《中国人工智能学会推荐国际学术会议和国际/国内期刊目录（2026版）》的公示",
+      "sourceKey": "s10-05",
+      "sourceName": "中国人工智能大会 CCAI",
+      "sourceType": "全国学术大会",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-09T11:41:02.580Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.caai.cn/site/content/11659.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "39f95e3b2b1262a3c84a524e41373de9",
+      "title": "上转换发光探针超灵敏检测HIV抗原研究获进展",
+      "sourceKey": "s08-06",
+      "sourceName": "中国科学院",
+      "sourceType": "国家科研机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-09T11:40:59.694Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cas.cn/syky/202612/t20261204_5125649.shtml",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "420728aaab3a91949187d580349f8963",
+      "title": "研究揭示新太古代海洋重钼之谜",
+      "sourceKey": "s08-06",
+      "sourceName": "中国科学院",
+      "sourceType": "国家科研机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-09T11:40:59.285Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cas.cn/syky/202612/t20261203_5125595.shtml",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "e368af274d3bb8bdb2699b9398484928",
+      "title": "科研人员开发多刺激响应紫精超分子材料",
+      "sourceKey": "s08-06",
+      "sourceName": "中国科学院",
+      "sourceType": "国家科研机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-09T11:40:58.782Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cas.cn/syky/202612/t20261208_5125884.shtml",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "cf1d25f2fa96e1be89af65284174b5c5",
       "title": "Structural Biology and Nobel Prizes",
       "sourceKey": "s07-13",
@@ -25869,5 +25941,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-08T18:50:55.261Z"
+  "updatedAt": "2026-12-09T11:44:01.952Z"
 }
