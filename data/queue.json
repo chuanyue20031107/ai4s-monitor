@@ -1,11 +1,143 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T11:44:01.952Z",
-  "pendingCount": 1130,
-  "readyCount": 1130,
+  "updatedAt": "2026-12-10T03:16:13.888Z",
+  "pendingCount": 1143,
+  "readyCount": 1143,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "6f541f55878ffc9fbdd1c63fe4265e1c",
+      "title": "从场景落地到标准共建，聚光科技黑灯实验室再进一步 2026-12-10",
+      "url": "https://www.fpi-inc.com/news_cont_48444.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T03:16:08.227Z",
+      "contentStatus": "ready",
+      "contentHash": "6261b6f1286e0041b48f721870e3905426a207d47d489905e3662da4abd2ed3e",
+      "rawPath": "data/raw/6f541f55878ffc9fbdd1c63fe4265e1c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "f952fa8b3b3b3ca053412fc0339d768b",
+      "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%",
+      "url": "https://www.minimax.cn/blog/mflashkv-open",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T03:16:08.106Z",
+      "contentStatus": "ready",
+      "contentHash": "1115a1e9005b5902052cd8a3f4b6ec93ecc718eaaebcb4ee95795795c5bf7a5b",
+      "rawPath": "data/raw/f952fa8b3b3b3ca053412fc0339d768b.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "9d89d743e8549dc6650211e3492391ce",
+      "title": "Helmholtz funds six new spin-offs",
+      "url": "https://www.helmholtz.de/en/newsroom/2026/helmholtz-funds-six-new-spin-offs/",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T03:16:00.329Z",
+      "contentStatus": "ready",
+      "contentHash": "73547f8e60cea57c368787b9b703445daf910a52240d729a0692e3ba82cb2f4d",
+      "rawPath": "data/raw/9d89d743e8549dc6650211e3492391ce.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "bf9513e0493082958217fad7b1fdbb29",
+      "title": "Read more",
+      "url": "https://www.sanger.ac.uk/news_item/the-sanger-institute-welcomes-three-new-genomics-and-ai-fellows/",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T03:15:54.871Z",
+      "contentStatus": "ready",
+      "contentHash": "77d76205c282a4f4ebbae487ec81a4f7f453a693d9854c4d9f570ddce0171269",
+      "rawPath": "data/raw/bf9513e0493082958217fad7b1fdbb29.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "bcb614984584bc0f08dd9eddcc1eb4b1",
+      "title": "Quantum Community",
+      "url": "https://research.ibm.com/blog?tag=quantum-community",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T03:15:52.429Z",
+      "contentStatus": "ready",
+      "contentHash": "0e44454b71cf6e19d2dec84f6a1de86dfdccb4c8747e875ed88071bdbe074565",
+      "rawPath": "data/raw/bcb614984584bc0f08dd9eddcc1eb4b1.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "822659b4c393223af976c858fa0431da",
+      "title": "Quantum Algorithms",
+      "url": "https://research.ibm.com/blog?tag=quantum-algorithms",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T03:15:52.049Z",
+      "contentStatus": "ready",
+      "contentHash": "0e44454b71cf6e19d2dec84f6a1de86dfdccb4c8747e875ed88071bdbe074565",
+      "rawPath": "data/raw/822659b4c393223af976c858fa0431da.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "69dd717b9d375adc3fa3b1dcfb0cf45d",
+      "title": "Automated reasoning AWS Greenlight keeps agents within bounds and on task",
+      "url": "https://aws.amazon.com/greenlight/?nc2=h_dsc_ex_s4",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T03:15:51.246Z",
+      "contentStatus": "ready",
+      "contentHash": "2e2b4f9e27dcaf479122c205d88852d8efc3a6d51a632e2ddc718e9a3a537c3e",
+      "rawPath": "data/raw/69dd717b9d375adc3fa3b1dcfb0cf45d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "8edb8f951bdecccb2e724d3fd4c83697",
+      "title": "Best of AWS re:Invent Register free for 60+ top sessions and live Q&A on December 15",
+      "url": "https://aws.amazon.com/best-of-reinvent/?nc2=h_dsc_ex_s3",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T03:15:51.177Z",
+      "contentStatus": "ready",
+      "contentHash": "4c84ac969676692f55a4366930626755eed331af3ea3e437855f94b103f3cba5",
+      "rawPath": "data/raw/8edb8f951bdecccb2e724d3fd4c83697.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "18f9ddb18bbfb4f368961a3e12975b11",
+      "title": "Build with Amazon Ergo Fast, low cost frontier open weight model for agentic work",
+      "url": "https://aws.amazon.com/products/ergo/?nc2=h_dsc_ex_s2",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T03:15:51.095Z",
+      "contentStatus": "ready",
+      "contentHash": "84c6064e6224b9368678545f8cbbe75b9df4fcfca851854285c85a911f90a62d",
+      "rawPath": "data/raw/18f9ddb18bbfb4f368961a3e12975b11.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "9aaa3714ce73d7126d38cbb6fd035722",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "crawledAt": "2026-12-10T03:15:51.462Z",
+      "contentStatus": "ready",
+      "contentHash": "62c7221dcc1c4de2cbc55751251b81d4275416056e1260a3a8270346823e7360",
+      "rawPath": "data/raw/9aaa3714ce73d7126d38cbb6fd035722.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "8e6b1c07d0ac437b58100fdee9843adc",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "crawledAt": "2026-12-10T03:15:51.462Z",
+      "contentStatus": "ready",
+      "contentHash": "1eae5514da3bc0fe047ebd1d3d0e5bcfd13fb190d65ed358c197e0131ed1caa9",
+      "rawPath": "data/raw/8e6b1c07d0ac437b58100fdee9843adc.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "2ef917620c7400c03e687680c2b05cc7",
+      "title": "IBM is supporting research into using quantum computers to predict drug metabolism",
+      "url": "https://research.ibm.com/blog/q4bio-2-0",
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "crawledAt": "2026-12-10T03:15:51.217Z",
+      "contentStatus": "ready",
+      "contentHash": "c292a6bceb3868b3abcfa9d368ae12c215ccbcc83231b3d2f91530e428d9c4ad",
+      "rawPath": "data/raw/2ef917620c7400c03e687680c2b05cc7.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "53c1f5bcf9cbfefed0887a48ce0a0a3c",
       "title": "12-07 2026 关于《中国人工智能学会推荐国际学术会议和国际/国内期刊目录（2026版）》的公示",
@@ -48,6 +180,17 @@
       "contentStatus": "ready",
       "contentHash": "13103a5c027a411dd8de91c0aea790d89207dd9c97167d7f4872997e72d7558b",
       "rawPath": "data/raw/e368af274d3bb8bdb2699b9398484928.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "d07834eb3d561c9210d3e3314faa5df7",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "crawledAt": "2026-12-10T03:15:51.462Z",
+      "contentStatus": "ready",
+      "contentHash": "686f503ae2d2fbef5ed4cb8cb799958c644923260e51b4f2f45f94d75fa22faf",
+      "rawPath": "data/raw/d07834eb3d561c9210d3e3314faa5df7.json",
       "lastAnalysisStatus": "pending"
     },
     {

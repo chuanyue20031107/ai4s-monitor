@@ -1,0 +1,18 @@
+{
+  "id": "f952fa8b3b3b3ca053412fc0339d768b",
+  "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%",
+  "url": "https://www.minimax.cn/blog/mflashkv-open",
+  "sourceKey": "s03-10",
+  "sourceName": "MiniMax",
+  "sourceType": "通用模型厂商",
+  "publishedAt": null,
+  "crawledAt": "2026-12-10T03:16:08.106Z",
+  "content": "今天，我们正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。 稀疏注意力机制是目前大模型常见的加速方式，它让 KVCache 有了冷热之分，而 MFlashKV 作为完整的生产级解决方案，在 PD 分离架构的基础上实现了 Decoding 侧基于 SSD 的动态 KV 加载， 既增大了总 KV 缓存容量 ， 也大幅减少了每个请求的平均 HBM 占用量。 在高并发的 Agentic 对话场景中，通过更大的运行时请求容量上限， 将 Decoding 节点的输出 Token 吞吐上限推至更高。 我们开源 MFlashKV 方案中为长上下文推理开发的远端 NVMe SSD 读写引擎。MFlashKV 利用 MSA2 提前两层选出的 KV 块， 在模型继续计算的同时，由加速器从 SSD 池中批量取回所需数据 。 在 MiniMax M4 的实验中，SSD 方案和全显存方案的每输出 token 耗时等性能已实现一致。 全国产 SSD 的方案可以降低约 99.4% 的成本，大大降低行业对 HBM 以及 DRAM 的依赖。 （*单价以2026年11月均价计算） MFlashKV 已适配华为昇腾 950DT，开源实现支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe SSD 批量读写。 附开源项目和论文链接： MFlashKV: https://github.com/MiniMax-AI/MFlashKV 《MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving》: https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf 我们相信，更高的智能并不意味着必须依赖更多、更昂贵的硬件资源。模型架构与基础设施的协同创新，仍有巨大的探索空间。希望此次开源能够为社区在高效训练、长上下文推理及多元硬件生态的探索提供新的基础。 Intelligence with Everyone.",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-10T03:16:08.106Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "1115a1e9005b5902052cd8a3f4b6ec93ecc718eaaebcb4ee95795795c5bf7a5b"
+}

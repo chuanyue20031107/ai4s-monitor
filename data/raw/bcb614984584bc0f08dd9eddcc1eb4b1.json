@@ -1,0 +1,18 @@
+{
+  "id": "bcb614984584bc0f08dd9eddcc1eb4b1",
+  "title": "Quantum Community",
+  "url": "https://research.ibm.com/blog?tag=quantum-community",
+  "sourceKey": "s01-11",
+  "sourceName": "IBM Research",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": null,
+  "crawledAt": "2026-12-10T03:15:52.429Z",
+  "content": "What Anthropic’s new research means for the security of post-quantum cryptography Explainer 01 Dec 2026 Vadim Lyubashevsky AI Quantum Safe Cryptography",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-10T03:15:52.429Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "0e44454b71cf6e19d2dec84f6a1de86dfdccb4c8747e875ed88071bdbe074565"
+}
