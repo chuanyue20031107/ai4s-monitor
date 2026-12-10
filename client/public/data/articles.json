@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "07fc3d8af474aaf947bd02796793f1cc",
+      "title": "Dr. Alon McCormick Awarded AIChE's Institute Award for Service to Society",
+      "sourceKey": "s11-17",
+      "sourceName": "AIChE Annual Meeting",
+      "sourceType": "国际学术会议",
+      "category": "",
+      "publishedAt": "2026-12-07T16:03:13.000Z",
+      "crawledAt": "2026-12-10T23:00:11.357Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.aiche.org/dr-alon-mccormick-awarded-aiches-institute-award-service-society",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "455c6774979aa27439e316bf7a28e378",
+      "title": "2026 Gift Guide for Chemical Engineers",
+      "sourceKey": "s11-17",
+      "sourceName": "AIChE Annual Meeting",
+      "sourceType": "国际学术会议",
+      "category": "",
+      "publishedAt": "2026-12-10T03:03:12.000Z",
+      "crawledAt": "2026-12-10T23:00:11.356Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.aiche.org/2026-gift-guide-chemical-engineers",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "0998a91469c1abd566c7218be358f69b",
+      "title": "国轩高科CDP评级获评B级，并获安永2026杰出企业 2026-12-03 2026-12-03",
+      "sourceKey": "s06-10",
+      "sourceName": "国轩高科",
+      "sourceType": "研发型企业",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T23:00:02.387Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.gotion.com.cn/newsInfo/1013",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "16f92ffca26cf0ac6309919898dd8f5f",
+      "title": "国轩高科入选首届潮生大会“中国科创价值 50”榜单 2026-12-10 2026-12-10",
+      "sourceKey": "s06-10",
+      "sourceName": "国轩高科",
+      "sourceType": "研发型企业",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T23:00:02.179Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.gotion.com.cn/newsInfo/1014",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "6f541f55878ffc9fbdd1c63fe4265e1c",
       "title": "从场景落地到标准共建，聚光科技黑灯实验室再进一步 2026-12-10",
       "sourceKey": "s04-09",
@@ -26175,5 +26247,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-10T03:16:13.888Z"
+  "updatedAt": "2026-12-10T23:03:39.793Z"
 }

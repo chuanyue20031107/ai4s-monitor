@@ -1,11 +1,33 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10T03:16:13.888Z",
-  "pendingCount": 1143,
-  "readyCount": 1143,
+  "updatedAt": "2026-12-10T23:03:39.793Z",
+  "pendingCount": 1147,
+  "readyCount": 1147,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "0998a91469c1abd566c7218be358f69b",
+      "title": "国轩高科CDP评级获评B级，并获安永2026杰出企业 2026-12-03 2026-12-03",
+      "url": "https://www.gotion.com.cn/newsInfo/1013",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T23:00:02.387Z",
+      "contentStatus": "ready",
+      "contentHash": "3a1ebaf22f4b0b6c2cc540c4afe4b6805c4ca7ad689d32cb1f8cff695866ba34",
+      "rawPath": "data/raw/0998a91469c1abd566c7218be358f69b.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "16f92ffca26cf0ac6309919898dd8f5f",
+      "title": "国轩高科入选首届潮生大会“中国科创价值 50”榜单 2026-12-10 2026-12-10",
+      "url": "https://www.gotion.com.cn/newsInfo/1014",
+      "publishedAt": null,
+      "crawledAt": "2026-12-10T23:00:02.179Z",
+      "contentStatus": "ready",
+      "contentHash": "f4e4a1be7761043157e94976e2097e344d4fc24ecf04846ac1b826f9d75697fd",
+      "rawPath": "data/raw/16f92ffca26cf0ac6309919898dd8f5f.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "6f541f55878ffc9fbdd1c63fe4265e1c",
       "title": "从场景落地到标准共建，聚光科技黑灯实验室再进一步 2026-12-10",
@@ -103,6 +125,17 @@
       "contentStatus": "ready",
       "contentHash": "84c6064e6224b9368678545f8cbbe75b9df4fcfca851854285c85a911f90a62d",
       "rawPath": "data/raw/18f9ddb18bbfb4f368961a3e12975b11.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "455c6774979aa27439e316bf7a28e378",
+      "title": "2026 Gift Guide for Chemical Engineers",
+      "url": "https://www.aiche.org/2026-gift-guide-chemical-engineers",
+      "publishedAt": "2026-12-10T03:03:12.000Z",
+      "crawledAt": "2026-12-10T23:00:11.356Z",
+      "contentStatus": "ready",
+      "contentHash": "fdc14d54c4da8eae9c0b992909d2f7134bb717a34c40ebb6952acaa1204a592a",
+      "rawPath": "data/raw/455c6774979aa27439e316bf7a28e378.json",
       "lastAnalysisStatus": "pending"
     },
     {
@@ -345,6 +378,17 @@
       "contentStatus": "ready",
       "contentHash": "b26920d284f83388f04ce800f13ca67b323d524224c7082a4bd65408379f964b",
       "rawPath": "data/raw/269b0a7947a8ecf3b906bc0eba39d661.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "07fc3d8af474aaf947bd02796793f1cc",
+      "title": "Dr. Alon McCormick Awarded AIChE's Institute Award for Service to Society",
+      "url": "https://www.aiche.org/dr-alon-mccormick-awarded-aiches-institute-award-service-society",
+      "publishedAt": "2026-12-07T16:03:13.000Z",
+      "crawledAt": "2026-12-10T23:00:11.357Z",
+      "contentStatus": "ready",
+      "contentHash": "857ba87a2987340339712d35b32be64fe71ec0c323c3552c93b732e4aa4ffcc7",
+      "rawPath": "data/raw/07fc3d8af474aaf947bd02796793f1cc.json",
       "lastAnalysisStatus": "pending"
     },
     {
