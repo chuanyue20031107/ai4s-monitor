@@ -1,11 +1,33 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10T23:03:39.793Z",
-  "pendingCount": 1147,
-  "readyCount": 1147,
+  "updatedAt": "2026-12-11T15:23:16.866Z",
+  "pendingCount": 1154,
+  "readyCount": 1154,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "465cc5acd814d8667362c24ef9195e57",
+      "title": "View all →",
+      "url": "https://www.lila.ai/videos",
+      "publishedAt": null,
+      "crawledAt": "2026-12-11T15:19:41.547Z",
+      "contentStatus": "ready",
+      "contentHash": "58b660a90b386087d68089bcb8dd8c46f2d50b25144c9a3f4618ec22cfbd7e51",
+      "rawPath": "data/raw/465cc5acd814d8667362c24ef9195e57.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "43f9b10abd6df85ddf33dfc5176e3c40",
+      "title": "December 8, 2026 Media coverage roundup for Amazon Discovery Labs https://www.lila.ai/news/media-coverage-roundup-for-amazon-discovery-labs",
+      "url": "https://www.lila.ai/news/media-coverage-roundup-for-amazon-discovery-labs",
+      "publishedAt": null,
+      "crawledAt": "2026-12-11T15:19:41.513Z",
+      "contentStatus": "ready",
+      "contentHash": "1e122093072ffdab41c98fd2083568d1ad835a6917be2bba2832f8abfb7b3793",
+      "rawPath": "data/raw/43f9b10abd6df85ddf33dfc5176e3c40.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "0998a91469c1abd566c7218be358f69b",
       "title": "国轩高科CDP评级获评B级，并获安永2026杰出企业 2026-12-03 2026-12-03",
@@ -139,6 +161,28 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "dbc1e1580a4daa427270ea4af8c024ab",
+      "title": "像打游戏一样做分子，晶泰训练方法入选AI顶会AAAI",
+      "url": "https://www.xtalpi.com/%e5%83%8f%e6%89%93%e6%b8%b8%e6%88%8f%e4%b8%80%e6%a0%b7%e5%81%9a%e5%88%86%e5%ad%90%ef%bc%8c%e6%99%b6%e6%b3%b0%e8%ae%ad%e7%bb%83%e6%96%b9%e6%b3%95%e5%85%a5%e9%80%89ai%e9%a1%b6%e4%bc%9aaaai/",
+      "publishedAt": "2026-12-10T02:15:35.000Z",
+      "crawledAt": "2026-12-11T15:19:59.186Z",
+      "contentStatus": "ready",
+      "contentHash": "b43aae4030375bf6c37a74747bd193deffaa00ca9adefcddc99d4175e292d1a8",
+      "rawPath": "data/raw/dbc1e1580a4daa427270ea4af8c024ab.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "077872d016c3bc7a7ded81a117989af3",
+      "title": "News 12.09.2026",
+      "url": "https://www.broadinstitute.org/news/blocking-gene-pair-may-boost-cancer-immunotherapy-responses",
+      "publishedAt": "2026-12-10T01:56:15.000Z",
+      "crawledAt": "2026-12-11T15:19:39.516Z",
+      "contentStatus": "ready",
+      "contentHash": "219e035c6ee67fdbf298f83b1d36d5ee119d833ed46acb4ef116b7e1fdfd0c9f",
+      "rawPath": "data/raw/077872d016c3bc7a7ded81a117989af3.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "9aaa3714ce73d7126d38cbb6fd035722",
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
@@ -169,6 +213,28 @@
       "contentStatus": "ready",
       "contentHash": "c292a6bceb3868b3abcfa9d368ae12c215ccbcc83231b3d2f91530e428d9c4ad",
       "rawPath": "data/raw/2ef917620c7400c03e687680c2b05cc7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "2ea4d57270d1796224acb436be33152d",
+      "title": "From the World Cup to NIST: How Virtual Reality in Soccer Can Help First Responders",
+      "url": "https://www.nist.gov/blogs/taking-measure/world-cup-nist-how-virtual-reality-soccer-can-help-first-responders",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "crawledAt": "2026-12-11T15:19:39.135Z",
+      "contentStatus": "ready",
+      "contentHash": "af9636078f6895e7102b725c7b05c5d243a6ba370c55ab3b7ed89af654f85e33",
+      "rawPath": "data/raw/2ea4d57270d1796224acb436be33152d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "f4299c4c8ccd85bf137c8e99f9508b20",
+      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "crawledAt": "2026-12-11T15:19:39.081Z",
+      "contentStatus": "ready",
+      "contentHash": "4b8d9fb25cb6f7e010a6493a8db03b90184cc84e90c29c769b1154fa1a953add",
+      "rawPath": "data/raw/f4299c4c8ccd85bf137c8e99f9508b20.json",
       "lastAnalysisStatus": "pending"
     },
     {
@@ -224,6 +290,17 @@
       "contentStatus": "ready",
       "contentHash": "686f503ae2d2fbef5ed4cb8cb799958c644923260e51b4f2f45f94d75fa22faf",
       "rawPath": "data/raw/d07834eb3d561c9210d3e3314faa5df7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "759afc0627077984cfe296b94a924594",
+      "title": "默达生物完成超8000万元A2轮融资，核心管线MP-5342将推进IND申报与临床启动",
+      "url": "https://www.xtalpi.com/%e9%bb%98%e8%be%be%e7%94%9f%e7%89%a9%e5%ae%8c%e6%88%90%e8%b6%858000%e4%b8%87%e5%85%83a2%e8%bd%ae%e8%9e%8d%e8%b5%84/",
+      "publishedAt": "2026-12-09T02:31:49.000Z",
+      "crawledAt": "2026-12-11T15:19:59.186Z",
+      "contentStatus": "ready",
+      "contentHash": "ae1c061aadaa00a15ef704277bb2b17cf049ba5953cb03847f51dd01f1faa959",
+      "rawPath": "data/raw/759afc0627077984cfe296b94a924594.json",
       "lastAnalysisStatus": "pending"
     },
     {

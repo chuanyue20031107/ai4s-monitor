@@ -1,0 +1,18 @@
+{
+  "id": "43f9b10abd6df85ddf33dfc5176e3c40",
+  "title": "December 8, 2026 Media coverage roundup for Amazon Discovery Labs https://www.lila.ai/news/media-coverage-roundup-for-amazon-discovery-labs",
+  "url": "https://www.lila.ai/news/media-coverage-roundup-for-amazon-discovery-labs",
+  "sourceKey": "s02-09",
+  "sourceName": "Lila Sciences",
+  "sourceType": "自主科学实验公司",
+  "publishedAt": null,
+  "crawledAt": "2026-12-11T15:19:41.513Z",
+  "content": "Last week at AWS re:Invent, Amazon announced Amazon Discovery Labs , a program committing up to $100 million to find better coolants, lower-emission fuels, and recyclable packaging, and give other companies a way to speed up their own research. Amazon research teams will use Lila's AI and robotic labs to take on some of the company's hardest science problems. \"Few companies operate at Amazon's scale. The materials we use need to prove themselves in data centers, fulfillment centers and packaging lines that serve customers in more than 200 countries and territories,\" said Kommy Weldemariam, chief scientist at Amazon Sustainability. Read our announcement for more details on the research, and check out the articles below for more coverage: - Reuters , Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal - Interesting Engineering , Amazon taps robotic labs to discover new materials for data centers, cleaner fuels - Chain Store Age , Amazon committing up to $100M to AI-enabled faster research program - HPCwire , Amazon launches Discovery Labs to find new materials faster - Tech in Asia , Amazon taps US AI startup Lila for materials research - Supply Chain Digital , How Amazon's AI materials R&D helps logistics sustainability - Chemical Weekly , Amazon commits up to $100-mn to AI-driven materials research - Techfinitive , Amazon commits $100m to accelerate materials research using AI and robotics",
+  "contentStatus": "ready",
+  "extractionMethod": "paragraph-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-11T15:19:41.513Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "1e122093072ffdab41c98fd2083568d1ad835a6917be2bba2832f8abfb7b3793"
+}
