@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "f9159213-ac3a-4310-971e-3867b41705fb",
+      "taskType": "来源抓取",
+      "status": "failed",
+      "processed": 36,
+      "succeeded": 31,
+      "failed": 5,
+      "inserted": 10,
+      "enriched": 0,
+      "detail": "来源 36：成功 31，失败 5；新增 10，补正文 0；未进行 AI 分析",
+      "failureReason": "部分来源失败，已保留其他成功结果",
+      "startedAt": "2026-12-13T21:52:51.773Z",
+      "finishedAt": "2026-12-13T21:53:49.335Z"
+    },
+    {
       "id": "971e4993-68af-481f-812d-6ae2e789315f",
       "taskType": "来源抓取",
       "status": "failed",
@@ -4109,21 +4123,7 @@
       "failureReason": "部分来源失败，已保留其他成功结果",
       "startedAt": "2026-09-16T17:06:57.856Z",
       "finishedAt": "2026-09-16T17:07:36.414Z"
-    },
-    {
-      "id": "source-command:acceptance-source-health-20260917-7bca6b8c",
-      "taskType": "来源健康检查",
-      "status": "success",
-      "processed": 1,
-      "succeeded": 1,
-      "failed": 0,
-      "inserted": 0,
-      "enriched": 0,
-      "startedAt": "2026-09-16T17:03:17.465Z",
-      "finishedAt": "2026-09-16T17:03:18.335Z",
-      "detail": "检查 1 个来源：成功 1，失败 0；未抓取正文。",
-      "failureReason": ""
     }
   ],
-  "updatedAt": "2026-12-13T04:41:00.417Z"
+  "updatedAt": "2026-12-13T21:53:49.537Z"
 }
