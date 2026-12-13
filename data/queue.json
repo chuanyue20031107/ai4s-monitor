@@ -1,11 +1,88 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T09:48:05.928Z",
-  "pendingCount": 1164,
-  "readyCount": 1164,
+  "updatedAt": "2026-12-13T04:41:00.417Z",
+  "pendingCount": 1171,
+  "readyCount": 1171,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "de8dc329ffc5c081685f6caa1dc034b3",
+      "title": "2026年中国药学会药物经济学专业委员会学术年会暨第...",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79231",
+      "publishedAt": null,
+      "crawledAt": "2026-12-13T04:40:32.527Z",
+      "contentStatus": "ready",
+      "contentHash": "7a50961067c2095a375b23534850fb7a6c818940890deb2c9b75e159e2f2568e",
+      "rawPath": "data/raw/de8dc329ffc5c081685f6caa1dc034b3.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e0cb407c0e8ded2b38cfbb9c72f0edc7",
+      "title": "高性能二维p型晶体管研究取得进展",
+      "url": "https://www.cas.cn/syky/202612/t20261207_5125768.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-13T04:38:20.933Z",
+      "contentStatus": "ready",
+      "contentHash": "f5bf22ae72eddabd1eb03c801aa98568be58446699abcaa74a82c786fdf9b556",
+      "rawPath": "data/raw/e0cb407c0e8ded2b38cfbb9c72f0edc7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "358636ba27f04eb470fda7861cd2e470",
+      "title": "科研人员开发出可用于睡眠呼吸暂停预筛查柔性呼吸监测平台",
+      "url": "https://www.cas.cn/syky/202612/t20261210_5126093.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-13T04:38:20.627Z",
+      "contentStatus": "ready",
+      "contentHash": "7bca010e1c9439b4b5175a610c3035845e29f8166d2ac95dcf5641af3eda6194",
+      "rawPath": "data/raw/358636ba27f04eb470fda7861cd2e470.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "1136ca07bc11c0c214627f3023f6f233",
+      "title": "科研团队基于LAMOST重构银河系三维尘埃图景",
+      "url": "https://www.cas.cn/syky/202612/t20261211_5126308.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-13T04:38:20.240Z",
+      "contentStatus": "ready",
+      "contentHash": "945e0f45b1031d8e2cf11f9def248dd82e04824e14445be50c11ca64d0145f36",
+      "rawPath": "data/raw/1136ca07bc11c0c214627f3023f6f233.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "133ba0d71dcecb366b9c2a3a474e1b8b",
+      "title": "• 2026中国人工智能大会暨全国人工智能学院院长（系主任）年会圆满举办 2026-12-06",
+      "url": "https://www.caai.cn/site/content/11683.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-13T04:37:54.095Z",
+      "contentStatus": "ready",
+      "contentHash": "cb4578a55618e0f8ccc29922d3b3f0b8a7f20404c852e5c2ce252b2d7c9e2069",
+      "rawPath": "data/raw/133ba0d71dcecb366b9c2a3a474e1b8b.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "42102beae4be08f0a5e4c66de364ac24",
+      "title": "• 中国人工智能学会第十一期清源论坛在中原工学院成功举办 2026-12-07",
+      "url": "https://www.caai.cn/site/content/11674.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-13T04:37:53.790Z",
+      "contentStatus": "ready",
+      "contentHash": "8f2cea4add62fc202543d2aa28353831db10f0808674b77ddfb637e334ffe863",
+      "rawPath": "data/raw/42102beae4be08f0a5e4c66de364ac24.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "793cfc1ba8a0dd1d870a715ab3f2e8ec",
+      "title": "• 2026中国人工智能大会暨全国人工智能学院院长（系主任）年会精彩瞬间 2026-12-08",
+      "url": "https://www.caai.cn/site/content/11684.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-13T04:37:53.487Z",
+      "contentStatus": "ready",
+      "contentHash": "73a2400e6d9c3e726a5e03c11e0b3a32beafb85d0ce3070d7beb9f256e10d2a1",
+      "rawPath": "data/raw/793cfc1ba8a0dd1d870a715ab3f2e8ec.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "6cb41b8a7c248bb5229c1a2604e06092",
       "title": "2026-12-07 柳钢集团与宁德时代签约 了解更多",
