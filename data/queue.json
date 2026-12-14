@@ -1,11 +1,66 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T21:53:49.537Z",
-  "pendingCount": 1181,
-  "readyCount": 1181,
+  "updatedAt": "2026-12-14T14:30:17.613Z",
+  "pendingCount": 1188,
+  "readyCount": 1188,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "c21c11341aa55934cb74564eb4d98758",
+      "title": "山东第一医科大学附属肿瘤医院智能采血流水线、全自动凝血分析仪等设备采购项目公开招标招标公告",
+      "url": "https://www.caclp.com/article/?detail_14457.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-14T14:26:49.572Z",
+      "contentStatus": "ready",
+      "contentHash": "0120b91d3d35b36149e38082ee96dbe9618841834215738482e3d25c6e03e5a5",
+      "rawPath": "data/raw/c21c11341aa55934cb74564eb4d98758.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "6f14c4a0b82086137dded436208e9673",
+      "title": "长春中医药大学附属第三临床医院新型冠状病毒核糖核酸非定值质控品等试剂采购项目公开招标公告",
+      "url": "https://www.caclp.com/article/?detail_14458.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-14T14:26:48.597Z",
+      "contentStatus": "ready",
+      "contentHash": "9043c2fc42df27b1159d8dd94a4ce59c63aec385ca451d95b3f712d4f8abb3b5",
+      "rawPath": "data/raw/6f14c4a0b82086137dded436208e9673.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "6a5af6b875f12f506dee62948a43650c",
+      "title": "共创汽车生态圈！国轩高科联合捷途汽车举办技术开放日 2026-12-10 2026-12-10",
+      "url": "https://www.gotion.com.cn/newsInfo/1015",
+      "publishedAt": null,
+      "crawledAt": "2026-12-14T14:26:17.587Z",
+      "contentStatus": "ready",
+      "contentHash": "0c149d83b8692749b2c15b2eeb5540f4ad0bb4d9193857c21a3faf1e5a7bd63d",
+      "rawPath": "data/raw/6a5af6b875f12f506dee62948a43650c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "539ad711292d069e10728729d31febe1",
+      "title": "新污染物监测：水样走进实验室，质谱走向钱塘江 2026-12-11",
+      "url": "https://www.fpi-inc.com/news_cont_48445.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-14T14:26:01.042Z",
+      "contentStatus": "ready",
+      "contentHash": "c03219b9105b98f8e0240742aef1468555a39928cf4f4a776a8abc490383e4e7",
+      "rawPath": "data/raw/539ad711292d069e10728729d31febe1.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c6f6533316fe18f5c52befbcd95ed75d",
+      "title": "国产仪器进高校，从技术突破到科研应用多点开花 2026-12-14",
+      "url": "https://www.fpi-inc.com/news_cont_48450.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-14T14:25:55.941Z",
+      "contentStatus": "ready",
+      "contentHash": "41cb951b802667a2a47072009da6c55b4ed29094d51fc2bb321c65dd66e5b5e8",
+      "rawPath": "data/raw/c6f6533316fe18f5c52befbcd95ed75d.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "8405cb2f6a1068fab8ba047388c145e8",
       "title": "AbbVie and Latent Labs Announce AI Partnership to Advance Design of Novel Therapeutics - Latent Labs",
@@ -282,6 +337,17 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "80b50867091b191958fb2a0e5feba2be",
+      "title": "AIChE’s 2026 Honors Ceremony Celebrates Excellence in Chemical Engineering",
+      "url": "https://www.aiche.org/aiches-2026-honors-ceremony-celebrates-excellence-chemical-engineering",
+      "publishedAt": "2026-12-11T17:03:10.000Z",
+      "crawledAt": "2026-12-14T14:27:08.900Z",
+      "contentStatus": "ready",
+      "contentHash": "071952fa3483fa70d8622a5927aa9754bcaec9c8bbf6901bad6c362298094414",
+      "rawPath": "data/raw/80b50867091b191958fb2a0e5feba2be.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "465cc5acd814d8667362c24ef9195e57",
       "title": "View all →",
       "url": "https://www.lila.ai/videos",
@@ -301,6 +367,17 @@
       "contentStatus": "ready",
       "contentHash": "1e122093072ffdab41c98fd2083568d1ad835a6917be2bba2832f8abfb7b3793",
       "rawPath": "data/raw/43f9b10abd6df85ddf33dfc5176e3c40.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "9a919f145d0d38aec607f609d65c031e",
+      "title": "Prolific Machines’ Maximilian Hoerner on Advancing Biologics Manufacturing with Light",
+      "url": "https://www.aiche.org/prolific-machines-maximilian-hoerner-on-advancing-biologics-manufacturing-light",
+      "publishedAt": "2026-12-11T04:03:09.000Z",
+      "crawledAt": "2026-12-14T14:27:08.900Z",
+      "contentStatus": "ready",
+      "contentHash": "48bd3f3337461ba6ab16531db80bfcaab5827792d0bae917b007c064005a072f",
+      "rawPath": "data/raw/9a919f145d0d38aec607f609d65c031e.json",
       "lastAnalysisStatus": "pending"
     },
     {
