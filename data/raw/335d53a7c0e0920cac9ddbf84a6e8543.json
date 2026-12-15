@@ -1,0 +1,18 @@
+{
+  "id": "335d53a7c0e0920cac9ddbf84a6e8543",
+  "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
+  "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+  "sourceKey": "s01-08",
+  "sourceName": "National Institute of Standards and Technology",
+  "sourceType": "国家计量标准机构",
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "crawledAt": "2026-12-15T14:05:09.489Z",
+  "content": "An official website of the United States government Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11 The National Institute of Standards and Technology (NIST) has finalized its update to the NIST Privacy Framework (PF), a voluntary tool designed to help organizations navigate the privacy risks associated with personal data moving through complex information technology systems. The newly finalized 1.1 version will facilitate use of the PF for organizations alongside the agency’s Cybersecurity Framework ( CSF 2.0 ), which received its own update in February 2024. In addition to increased alignment between the PF and CSF, the update includes an informative new section on enabling innovation through privacy risk management and a relocation of the PF’s use guideline section and Appendices D and E to the web. NIST released an initial draft of the PF update last year and requested feedback from the community, which NIST engaged with extensively during the revision process. A majority of the feedback received requested additional supplemental materials to support understanding and implementation of the PF, and the authors are developing these materials for future release. The forthcoming supplemental materials will include PF implementation guidance, an updated small business quick-start guide, and a mapping of the CSF 2.0 to the PF 1.1. To learn more about these and other materials, see the PF 1.1 Roadmap . For more information about the PF 1.1, see our 2025 news release .",
+  "contentStatus": "ready",
+  "extractionMethod": "paragraph-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-15T14:05:09.489Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "df1f9d9c1686c37bac079be932d2ebda549af5e25c359536722f4708d54a5088"
+}

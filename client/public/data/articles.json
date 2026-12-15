@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "id": "289eaaa56b94bb30f782c26308e4d856",
+      "title": "DeepSeek V4.1 Flash 现已更新至 V4.1-Flash-1214 版本，Agent 能力全面提升，强化长程复杂任务执行能力，欢迎测试和反馈",
+      "sourceKey": "s03-01",
+      "sourceName": "DeepSeek",
+      "sourceType": "通用模型厂商",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-15T14:05:15.088Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "d6a7e1368a9ac9a3d644265df8da2c86",
+      "title": "Recursion Reports Grant of Inducement Awards as Permitted by the Nasdaq Listing Rules",
+      "sourceKey": "s02-02",
+      "sourceName": "Recursion",
+      "sourceType": "AI药物/自动化实验公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-15T14:05:12.056Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://ir.recursion.com/news-releases/news-release-details/recursion-reports-grant-inducement-awards-permitted-nasdaq-2",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "335d53a7c0e0920cac9ddbf84a6e8543",
+      "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
+      "sourceKey": "s01-08",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceType": "国家计量标准机构",
+      "category": "",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "crawledAt": "2026-12-15T14:05:09.489Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "596762f30636b0c9b6e0acead0cb1438",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "sourceKey": "s01-02",
+      "sourceName": "Microsoft Research AI for Science",
+      "sourceType": "科技大厂研究机构",
+      "category": "",
+      "publishedAt": "2026-12-11T02:00:19.000Z",
+      "crawledAt": "2026-12-15T14:05:09.112Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "a70ebebad4f48ceb6c7e2f5612091c5f",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "sourceKey": "s01-02",
+      "sourceName": "Microsoft Research AI for Science",
+      "sourceType": "科技大厂研究机构",
+      "category": "",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "crawledAt": "2026-12-15T14:05:09.112Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "80b50867091b191958fb2a0e5feba2be",
       "title": "AIChE’s 2026 Honors Ceremony Celebrates Excellence in Chemical Engineering",
       "sourceKey": "s11-17",
@@ -26985,5 +27075,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-14T14:30:17.613Z"
+  "updatedAt": "2026-12-15T14:07:56.458Z"
 }

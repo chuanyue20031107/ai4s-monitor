@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14T14:30:17.613Z",
-  "pendingCount": 1188,
-  "readyCount": 1188,
+  "updatedAt": "2026-12-15T14:07:56.458Z",
+  "pendingCount": 1193,
+  "readyCount": 1193,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "289eaaa56b94bb30f782c26308e4d856",
+      "title": "DeepSeek V4.1 Flash 现已更新至 V4.1-Flash-1214 版本，Agent 能力全面提升，强化长程复杂任务执行能力，欢迎测试和反馈",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "publishedAt": null,
+      "crawledAt": "2026-12-15T14:05:15.088Z",
+      "contentStatus": "ready",
+      "contentHash": "d36a7c72c9076b9eb02f94404484426938c114fc0c651c052aa7f018201e3347",
+      "rawPath": "data/raw/289eaaa56b94bb30f782c26308e4d856.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "d6a7e1368a9ac9a3d644265df8da2c86",
+      "title": "Recursion Reports Grant of Inducement Awards as Permitted by the Nasdaq Listing Rules",
+      "url": "https://ir.recursion.com/news-releases/news-release-details/recursion-reports-grant-inducement-awards-permitted-nasdaq-2",
+      "publishedAt": null,
+      "crawledAt": "2026-12-15T14:05:12.056Z",
+      "contentStatus": "ready",
+      "contentHash": "8d89f944c15bf92e19424f2a1dcd3bdb7f4a0aede0ab48049bb079f95b91ac3b",
+      "rawPath": "data/raw/d6a7e1368a9ac9a3d644265df8da2c86.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "a70ebebad4f48ceb6c7e2f5612091c5f",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "crawledAt": "2026-12-15T14:05:09.112Z",
+      "contentStatus": "ready",
+      "contentHash": "e042314bc0aacc64e57d697f3ce9ffea7c2e9dddbc67c4bab3c0269dc6a6a8f9",
+      "rawPath": "data/raw/a70ebebad4f48ceb6c7e2f5612091c5f.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "c21c11341aa55934cb74564eb4d98758",
       "title": "山东第一医科大学附属肿瘤医院智能采血流水线、全自动凝血分析仪等设备采购项目公开招标招标公告",
@@ -381,6 +414,17 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "596762f30636b0c9b6e0acead0cb1438",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "publishedAt": "2026-12-11T02:00:19.000Z",
+      "crawledAt": "2026-12-15T14:05:09.112Z",
+      "contentStatus": "ready",
+      "contentHash": "d84976d0641df6e145163c8a99be6b61baf673c7582c88ad7a142250f5b1aa22",
+      "rawPath": "data/raw/596762f30636b0c9b6e0acead0cb1438.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "e81222d1930030d56abfa0c16857c0f4",
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
@@ -752,6 +796,17 @@
       "contentStatus": "ready",
       "contentHash": "977f376a35b50202510f49066257c38cf4b59514045479a5efdfbdc0afb2050a",
       "rawPath": "data/raw/5bbef6295870769fb78b1cd029c85e5d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "335d53a7c0e0920cac9ddbf84a6e8543",
+      "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "crawledAt": "2026-12-15T14:05:09.489Z",
+      "contentStatus": "ready",
+      "contentHash": "df1f9d9c1686c37bac079be932d2ebda549af5e25c359536722f4708d54a5088",
+      "rawPath": "data/raw/335d53a7c0e0920cac9ddbf84a6e8543.json",
       "lastAnalysisStatus": "pending"
     },
     {

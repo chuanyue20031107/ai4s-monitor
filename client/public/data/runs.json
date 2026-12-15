@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "232fd0f8-fff3-43cb-a9bf-dbb22e097d4c",
+      "taskType": "来源抓取",
+      "status": "failed",
+      "processed": 36,
+      "succeeded": 31,
+      "failed": 5,
+      "inserted": 5,
+      "enriched": 0,
+      "detail": "来源 36：成功 31，失败 5；新增 5，补正文 0；未进行 AI 分析",
+      "failureReason": "部分来源失败，已保留其他成功结果",
+      "startedAt": "2026-12-15T14:05:08.600Z",
+      "finishedAt": "2026-12-15T14:07:56.263Z"
+    },
+    {
       "id": "8850ecb1-5bd7-4c6a-bbf0-0b3a142395ec",
       "taskType": "来源抓取",
       "status": "failed",
@@ -4109,21 +4123,7 @@
       "failureReason": "",
       "startedAt": "2026-09-17T00:25:23Z",
       "finishedAt": "2026-09-17T00:25:23Z"
-    },
-    {
-      "id": "bccc8bd2-e618-4e44-8779-ab35787696cf",
-      "taskType": "来源抓取",
-      "status": "failed",
-      "processed": 36,
-      "succeeded": 17,
-      "failed": 19,
-      "inserted": 8,
-      "enriched": 31,
-      "detail": "来源 36：成功 17，失败 19；新增 8，补正文 31；未进行 AI 分析",
-      "failureReason": "部分来源失败，已保留其他成功结果",
-      "startedAt": "2026-09-16T21:24:42.781Z",
-      "finishedAt": "2026-09-16T21:25:23.241Z"
     }
   ],
-  "updatedAt": "2026-12-14T14:30:17.613Z"
+  "updatedAt": "2026-12-15T14:07:56.458Z"
 }
