@@ -1,11 +1,77 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T14:07:56.458Z",
-  "pendingCount": 1193,
-  "readyCount": 1193,
+  "updatedAt": "2026-12-16T08:49:45.580Z",
+  "pendingCount": 1199,
+  "readyCount": 1199,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "9bb617a24274e2ded14bf9c6f00fc82b",
+      "title": "松山湖材料实验室东莞光子芯片中试平台关于等离子体ICP刻蚀设备采购项目（50-100万）征求意见公示",
+      "url": "https://www.sslab.org.cn/news/noticedetail?id=26121018060083258BF5A0DBB",
+      "publishedAt": null,
+      "crawledAt": "2026-12-16T08:42:54.370Z",
+      "contentStatus": "ready",
+      "contentHash": "a005d2f721d9510641c9ffb091c54f5b107dd0427f9fe594f61e376df954cd34",
+      "rawPath": "data/raw/9bb617a24274e2ded14bf9c6f00fc82b.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "f0f01eabc7ec4fd8f7fbc11a0b1ac729",
+      "title": "深圳湾实验室获光明科学城建设卓越贡献奖 会上，参会领导为获得光明科学城建设卓越贡献奖的10家先进集体、30位先进个人进行颁奖。深圳湾实验室获先进集体，实验室特聘研究员张雷获先进个人。 2023 . 10 . 19 科研进展 阅读全文",
+      "url": "https://www.szbl.ac.cn/info/1016/10714.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-16T08:42:43.146Z",
+      "contentStatus": "ready",
+      "contentHash": "d403ea624b0efa7df1e0e408122324861c61d9ffdf234c1b9d0945692c4fa1f7",
+      "rawPath": "data/raw/f0f01eabc7ec4fd8f7fbc11a0b1ac729.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "b1d25a35006ae465efe0fd3bbafb38b7",
+      "title": "天津工生所在细菌生物被膜主动空间防御机制及抗生物被膜治疗策略方面取得新进展",
+      "url": "https://tib.cas.cn/xwdt/kyjz/202612/t20261208_8322752.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-16T08:42:08.377Z",
+      "contentStatus": "ready",
+      "contentHash": "829c3b79a5b8e12b25b84dcb5557c4954cb5eb2c152f848c67431ddf202c5c21",
+      "rawPath": "data/raw/b1d25a35006ae465efe0fd3bbafb38b7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e5cd076595ab98a23c066db4d8ada00c",
+      "title": "2026年度学校科研财务管理业务培训交流会顺利举办",
+      "url": "http://news.ustc.edu.cn/info/1055/97286.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-16T08:42:03.901Z",
+      "contentStatus": "ready",
+      "contentHash": "01e4afd55298b8f3acc1d8ec6b2ef3d812389336a7b3a3d8c43f7ff35bf491fb",
+      "rawPath": "data/raw/e5cd076595ab98a23c066db4d8ada00c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "6a5e425319ef35856026a63c33c113a8",
+      "title": "我国学者固态钍核光钟研究成果入选2026年国际物理学重大进展",
+      "url": "http://news.ustc.edu.cn/info/1055/97288.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-16T08:42:02.952Z",
+      "contentStatus": "ready",
+      "contentHash": "0a608a5ffe74bb907ea95a722474f44ee90d8f4321f159a405c745fd3edcb59e",
+      "rawPath": "data/raw/6a5e425319ef35856026a63c33c113a8.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "81c452cedbf2b390ca40a2785dc4cbe9",
+      "title": "晶泰科技与韩国头部药企 JW 达成战略合作，加速 AI 自主实验室全球商业化",
+      "url": "https://www.xtalpi.com/xtalpi-jwholdings-strategic-cooperation-202612/",
+      "publishedAt": "2026-12-16T02:30:20.000Z",
+      "crawledAt": "2026-12-16T08:42:02.294Z",
+      "contentStatus": "ready",
+      "contentHash": "16ec2830ee2aabbdd12ec0938887e82c4a57f517f0ee05fa8ac2a658d4ed8d5d",
+      "rawPath": "data/raw/81c452cedbf2b390ca40a2785dc4cbe9.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "289eaaa56b94bb30f782c26308e4d856",
       "title": "DeepSeek V4.1 Flash 现已更新至 V4.1-Flash-1214 版本，Agent 能力全面提升，强化长程复杂任务执行能力，欢迎测试和反馈",
