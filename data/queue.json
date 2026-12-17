@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T13:22:03.365Z",
-  "pendingCount": 1215,
-  "readyCount": 1215,
+  "updatedAt": "2026-12-17T22:18:04.659Z",
+  "pendingCount": 1223,
+  "readyCount": 1223,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "0ea8e0938ea0580123156a9fcc1ea675",
+      "title": "MiniMax-M4 的 RL 与 MOPD 背后：3T 规模下大道至简的算法配方",
+      "url": "https://www.minimax.cn/blog/m4-rl-mopd",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T22:15:07.344Z",
+      "contentStatus": "ready",
+      "contentHash": "5b28d61cd49de5f6d2824f62664ae9c0534b7a7072adc6580e49d7321781f168",
+      "rawPath": "data/raw/0ea8e0938ea0580123156a9fcc1ea675.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "17be864682cb47375d96209fe7200393",
+      "title": "约旦代表到访聚光科技，聚焦颗粒物源解析与黑碳监测 2026-12-17",
+      "url": "https://www.fpi-inc.com/news_cont_48456.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T22:15:06.415Z",
+      "contentStatus": "ready",
+      "contentHash": "c5a9997125cf5c8e15cb72ba13c80fd89b8765f8eb1dedf22350f1472a87e201",
+      "rawPath": "data/raw/17be864682cb47375d96209fe7200393.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "3f9f187a28d9f4ead5861dd1eae8dd19",
+      "title": "让每个想法都能落地。 MiniMax M4",
+      "url": "https://code.minimax.cn/",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T22:15:05.002Z",
+      "contentStatus": "ready",
+      "contentHash": "16a46163874ac363d7b9118db71a0551ce3ec6951d600b520ebc8cf852be313a",
+      "rawPath": "data/raw/3f9f187a28d9f4ead5861dd1eae8dd19.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "e36eec74567caa342a47edaf2792dbe3",
       "title": "Dresden's Other Dynamo",
@@ -48,6 +81,28 @@
       "contentStatus": "ready",
       "contentHash": "0e44454b71cf6e19d2dec84f6a1de86dfdccb4c8747e875ed88071bdbe074565",
       "rawPath": "data/raw/2257a52589a25d13f678225dc6170d15.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "3883aa2ab78076ddf5b696c8655aa667",
+      "title": "中国中药进越南，先弄清这四件事！",
+      "url": "https://www.cphi-china.cn/industrynews/nexindustrynews/100637/",
+      "publishedAt": "2026-12-17T08:30:31.000Z",
+      "crawledAt": "2026-12-17T22:15:17.840Z",
+      "contentStatus": "ready",
+      "contentHash": "3cc781fc1cef82882bc5f551979ac33c0e0b3c18f83b4d50ce5394b67c3ffb3d",
+      "rawPath": "data/raw/3883aa2ab78076ddf5b696c8655aa667.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "4e01a230785247f6f1e4ba6a6c8f518c",
+      "title": "2027中药饮片行业趋势：集采复盘、省标跨省落地，行业走向优质优价",
+      "url": "https://www.cphi-china.cn/industrynews/nexindustrynews/100631/",
+      "publishedAt": "2026-12-17T08:22:07.000Z",
+      "crawledAt": "2026-12-17T22:15:18.290Z",
+      "contentStatus": "ready",
+      "contentHash": "b992d3868c7496d211c8136371204c3ac01c3d0d0cf9b5d1e6341ee41f3cb7e5",
+      "rawPath": "data/raw/4e01a230785247f6f1e4ba6a6c8f518c.json",
       "lastAnalysisStatus": "pending"
     },
     {
@@ -150,6 +205,17 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "b2d9f7b8776d81983aecc1d65ac3c9d8",
+      "title": "CPHI China 2027天然产物展区重磅启幕，引领全球天然产业价值跃迁",
+      "url": "https://www.cphi-china.cn/updates/nexupdates/100423/",
+      "publishedAt": "2026-12-17T01:29:49.000Z",
+      "crawledAt": "2026-12-17T22:15:18.590Z",
+      "contentStatus": "ready",
+      "contentHash": "a31f47af6618f4dfaa107efe59142db51b6d68abf7da2439957c3396daabd5c3",
+      "rawPath": "data/raw/b2d9f7b8776d81983aecc1d65ac3c9d8.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "a9e79e8ade0e86345d99eb7803b195db",
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
@@ -158,6 +224,17 @@
       "contentStatus": "ready",
       "contentHash": "c22651d3a349ab331fb0aad6a34474bb31cfe8c1c3913570195773d69b1d24ad",
       "rawPath": "data/raw/a9e79e8ade0e86345d99eb7803b195db.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "2924c9e72e6b22c20dd1852e3f5ce34a",
+      "title": "Norma Alcantar Is AIChE’s 2026 Margaret H. Rousseau Pioneer Award Recipient",
+      "url": "https://www.aiche.org/norma-alcantar-aiches-2026-margaret-h-rousseau-pioneer-award-recipient",
+      "publishedAt": "2026-12-16T18:05:29.000Z",
+      "crawledAt": "2026-12-17T22:15:20.918Z",
+      "contentStatus": "ready",
+      "contentHash": "dfbea49cc8f0d567b2aebd5aceb0c455898a073e7fe204a8dd8474ffbad78100",
+      "rawPath": "data/raw/2924c9e72e6b22c20dd1852e3f5ce34a.json",
       "lastAnalysisStatus": "pending"
     },
     {
@@ -334,6 +411,17 @@
       "contentStatus": "ready",
       "contentHash": "41cb951b802667a2a47072009da6c55b4ed29094d51fc2bb321c65dd66e5b5e8",
       "rawPath": "data/raw/c6f6533316fe18f5c52befbcd95ed75d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "86e745e985e15ec431e0eb2be339d4ae",
+      "title": "Meet CHS Hydrogen Safety Panel Member Tom Drube",
+      "url": "https://www.aiche.org/meet-chs-hydrogen-safety-panel-member-tom-drube",
+      "publishedAt": "2026-12-14T05:03:04.000Z",
+      "crawledAt": "2026-12-17T22:15:20.918Z",
+      "contentStatus": "ready",
+      "contentHash": "f6539a414d8d2d0f9fac6519d2d822a086aac91906f671c87ddbd9a8a9ed00c4",
+      "rawPath": "data/raw/86e745e985e15ec431e0eb2be339d4ae.json",
       "lastAnalysisStatus": "pending"
     },
     {
