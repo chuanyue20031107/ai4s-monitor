@@ -1,11 +1,110 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T08:49:45.580Z",
-  "pendingCount": 1199,
-  "readyCount": 1199,
+  "updatedAt": "2026-12-17T06:06:52.574Z",
+  "pendingCount": 1208,
+  "readyCount": 1208,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "f7f40a7b0574b8fab9bd3c555e7a55f2",
+      "title": "TAB Elections",
+      "url": "https://www.rd-alliance.org/tab-elections-2026-candidates/",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T06:06:29.296Z",
+      "contentStatus": "ready",
+      "contentHash": "779aaea98bab5093761bc8b39fc07489305c0e6927697fe11277d109cb81cf59",
+      "rawPath": "data/raw/f7f40a7b0574b8fab9bd3c555e7a55f2.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "3ea155881b399c6111da00488bd11d18",
+      "title": "中国药学会关于2026年度公开招聘编外 聘用人员（第...",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79234",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T06:06:26.237Z",
+      "contentStatus": "ready",
+      "contentHash": "6b127d0a0259477a620d174655faf7f44ef1a41c367fd6a42c8c1230a9e02d80",
+      "rawPath": "data/raw/3ea155881b399c6111da00488bd11d18.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "9264fd34b5d262b1e6f5b8aebeeb2a91",
+      "title": "12-15 2026 2026年度吴文俊人工智能科学技术奖形式审查结果公示 置顶",
+      "url": "https://www.caai.cn/site/content/11704.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T06:03:53.113Z",
+      "contentStatus": "ready",
+      "contentHash": "f296a021f27858720013dced6f085a94bf3fe01e0eb85ae87ea736aad4827816",
+      "rawPath": "data/raw/9264fd34b5d262b1e6f5b8aebeeb2a91.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "9643da60809180dc17e47ae44aa38814",
+      "title": "• 中国人工智能学会第十二期清源论坛在重庆邮电大学成功举办 2026-12-08",
+      "url": "https://www.caai.cn/site/content/11673.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T06:03:52.852Z",
+      "contentStatus": "ready",
+      "contentHash": "ccd2c4f728d66bf2ed55881245cb5186bfb40c687d678e8f3512b56579283016",
+      "rawPath": "data/raw/9643da60809180dc17e47ae44aa38814.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "a4269835dbf25c2021d00fe87cd39a60",
+      "title": "• 2026全国人工智能与机器人青年学者论坛暨首届超图计算青年研讨会在京举行 2026-12-10",
+      "url": "https://www.caai.cn/site/content/11694.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T06:03:52.588Z",
+      "contentStatus": "ready",
+      "contentHash": "ae123d4dd9b61e996be114ba847e09eb9fcb541b36e6b5b033024cbeef064234",
+      "rawPath": "data/raw/a4269835dbf25c2021d00fe87cd39a60.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "4a63bd9850185b249e273785e3e04a39",
+      "title": "气候变暖驱动土壤有机碳组分重组机制研究取得进展",
+      "url": "https://www.cas.cn/syky/202612/t20261207_5125761.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T06:03:46.877Z",
+      "contentStatus": "ready",
+      "contentHash": "51282bc0f6df12273d859663c15047e11e6d56216f0ec0ebf5b8c0ec7216d83f",
+      "rawPath": "data/raw/4a63bd9850185b249e273785e3e04a39.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "ca0ba5aafd0b9edd45c5c00e6c843c71",
+      "title": "混合整数规划求解研究获进展",
+      "url": "https://www.cas.cn/syky/202612/t20261215_5126523.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T06:03:46.518Z",
+      "contentStatus": "ready",
+      "contentHash": "adc40d9c976f9352077ee0c94120215bb874ac974e2622cffbb3da6cd792be90",
+      "rawPath": "data/raw/ca0ba5aafd0b9edd45c5c00e6c843c71.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "919b1dfbcd3c94790187b922e6c663c1",
+      "title": "研究揭示辣椒疫霉菌抑制植物免疫策略",
+      "url": "https://www.cas.cn/syky/202612/t20261210_5126081.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T06:03:45.856Z",
+      "contentStatus": "ready",
+      "contentHash": "41fbdffe1afe5e00773257d0c3d312ed53add8a47ba2058e3f33efbe7dc77bae",
+      "rawPath": "data/raw/919b1dfbcd3c94790187b922e6c663c1.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "eabaef42448961568333fb52791eac65",
+      "title": "PDB-101 Focus: Biotechnology",
+      "url": "https://www.rcsb.org/news/6945489fbcb807eabf14c69a",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T06:03:38.806Z",
+      "contentStatus": "ready",
+      "contentHash": "e626e5c2e6899064bf82d30e169ab426b2433b774756d797e0092f3e9e95896c",
+      "rawPath": "data/raw/eabaef42448961568333fb52791eac65.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "9bb617a24274e2ded14bf9c6f00fc82b",
       "title": "松山湖材料实验室东莞光子芯片中试平台关于等离子体ICP刻蚀设备采购项目（50-100万）征求意见公示",
