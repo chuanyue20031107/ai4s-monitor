@@ -1,0 +1,18 @@
+{
+  "id": "620dd4cd8a62a45fc01006286f8cbbdf",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-16T00:00:00.000Z",
+  "crawledAt": "2026-12-17T13:21:51.236Z",
+  "content": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-17T13:21:51.236Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "74c2bc7a8dd9479c811411edc44f4a9e6a305c1c887dea023278e3a3b30d1ad1"
+}

@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "d888c449-bb34-43b0-b47d-efa71a5f7717",
+      "taskType": "来源抓取",
+      "status": "failed",
+      "processed": 36,
+      "succeeded": 34,
+      "failed": 2,
+      "inserted": 7,
+      "enriched": 0,
+      "detail": "来源 36：成功 34，失败 2；新增 7，补正文 0；未进行 AI 分析",
+      "failureReason": "部分来源失败，已保留其他成功结果",
+      "startedAt": "2026-12-17T13:21:48.779Z",
+      "finishedAt": "2026-12-17T13:22:03.175Z"
+    },
+    {
       "id": "42d57929-b6d4-4645-b9c9-189c68d0b326",
       "taskType": "来源抓取",
       "status": "failed",
@@ -4111,21 +4125,7 @@
       "finishedAt": "2026-09-17T02:29:54.521Z",
       "detail": "抓取 1 个来源：成功 1，失败 0；新增 3，补正文 0；未进行 AI 分析。",
       "failureReason": ""
-    },
-    {
-      "id": "source-command:3b47e0e9-3ea7-4006-8d71-55bbc3819663",
-      "taskType": "失败来源重试",
-      "status": "failed",
-      "processed": 65,
-      "succeeded": 1,
-      "failed": 64,
-      "inserted": 3,
-      "enriched": 0,
-      "startedAt": "2026-09-17T01:27:10.197Z",
-      "finishedAt": "2026-09-17T01:28:30.001Z",
-      "detail": "抓取 65 个来源：成功 1，失败 64；新增 3，补正文 0；未进行 AI 分析。",
-      "failureReason": "部分来源失败；成功结果保留，可在来源详情查看诊断后重试。"
     }
   ],
-  "updatedAt": "2026-12-17T06:06:52.574Z"
+  "updatedAt": "2026-12-17T13:22:03.365Z"
 }

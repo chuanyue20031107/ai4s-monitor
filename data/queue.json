@@ -1,11 +1,55 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T06:06:52.574Z",
-  "pendingCount": 1208,
-  "readyCount": 1208,
+  "updatedAt": "2026-12-17T13:22:03.365Z",
+  "pendingCount": 1215,
+  "readyCount": 1215,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "e36eec74567caa342a47edaf2792dbe3",
+      "title": "Dresden's Other Dynamo",
+      "url": "https://www.helmholtz.de/en/newsroom/article/dresdens-other-dynamo/",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T13:21:59.358Z",
+      "contentStatus": "ready",
+      "contentHash": "25549b4f3e20567d7aaf7f4291a867237b4130f88863261fda0cd61fc211a8a8",
+      "rawPath": "data/raw/e36eec74567caa342a47edaf2792dbe3.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "49e7ad5f06017139cc3293ade774d530",
+      "title": "When Labs Learn from Each Other",
+      "url": "https://www.helmholtz.de/en/newsroom/article/when-labs-learn-from-each-other/",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T13:21:57.316Z",
+      "contentStatus": "ready",
+      "contentHash": "68ba0a5210e13889bdec78dedca5e223027b2a45bb61560f69011f68834ac824",
+      "rawPath": "data/raw/49e7ad5f06017139cc3293ade774d530.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "499acf8ba71620d3de3617a3f4c3a22e",
+      "title": "Case studies · Dec 15, 2026 Improving yield 2× and affinity 10× on a highly therapeutically-relevant scFv with a model below the usual threshold Read more →",
+      "url": "https://www.cradle.bio/blog/twist-optimization-campaign",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T13:21:54.610Z",
+      "contentStatus": "ready",
+      "contentHash": "7f2a9c498232779785b5d31f6d8fc4edd0d0af2303c672020dfe78d04bdf1a50",
+      "rawPath": "data/raw/499acf8ba71620d3de3617a3f4c3a22e.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "2257a52589a25d13f678225dc6170d15",
+      "title": "Manufacturing",
+      "url": "https://research.ibm.com/blog?tag=manufacturing",
+      "publishedAt": null,
+      "crawledAt": "2026-12-17T13:21:50.663Z",
+      "contentStatus": "ready",
+      "contentHash": "0e44454b71cf6e19d2dec84f6a1de86dfdccb4c8747e875ed88071bdbe074565",
+      "rawPath": "data/raw/2257a52589a25d13f678225dc6170d15.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "f7f40a7b0574b8fab9bd3c555e7a55f2",
       "title": "TAB Elections",
@@ -106,6 +150,17 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "a9e79e8ade0e86345d99eb7803b195db",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "crawledAt": "2026-12-17T13:21:51.235Z",
+      "contentStatus": "ready",
+      "contentHash": "c22651d3a349ab331fb0aad6a34474bb31cfe8c1c3913570195773d69b1d24ad",
+      "rawPath": "data/raw/a9e79e8ade0e86345d99eb7803b195db.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "9bb617a24274e2ded14bf9c6f00fc82b",
       "title": "松山湖材料实验室东莞光子芯片中试平台关于等离子体ICP刻蚀设备采购项目（50-100万）征求意见公示",
       "url": "https://www.sslab.org.cn/news/noticedetail?id=26121018060083258BF5A0DBB",
@@ -169,6 +224,28 @@
       "contentStatus": "ready",
       "contentHash": "16ec2830ee2aabbdd12ec0938887e82c4a57f517f0ee05fa8ac2a658d4ed8d5d",
       "rawPath": "data/raw/81c452cedbf2b390ca40a2785dc4cbe9.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "620dd4cd8a62a45fc01006286f8cbbdf",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "crawledAt": "2026-12-17T13:21:51.236Z",
+      "contentStatus": "ready",
+      "contentHash": "74c2bc7a8dd9479c811411edc44f4a9e6a305c1c887dea023278e3a3b30d1ad1",
+      "rawPath": "data/raw/620dd4cd8a62a45fc01006286f8cbbdf.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "b9e09e746230010f2793a56022ca4a67",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "crawledAt": "2026-12-17T13:21:51.236Z",
+      "contentStatus": "ready",
+      "contentHash": "a6bb58cfba32ac945c469bc8e782ea2c6f526ea54bf714a5f12e91ebef204f60",
+      "rawPath": "data/raw/b9e09e746230010f2793a56022ca4a67.json",
       "lastAnalysisStatus": "pending"
     },
     {
