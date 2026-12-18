@@ -1,11 +1,66 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18T13:00:34.451Z",
-  "pendingCount": 1241,
-  "readyCount": 1241,
+  "updatedAt": "2026-12-18T22:12:36.463Z",
+  "pendingCount": 1246,
+  "readyCount": 1246,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "24648b8d7d1cf09d1ef2eb8b5d7a19ba",
+      "title": "关于召开2026年中国药学会民族药专业委员会学术会议...",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79235",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T22:09:49.873Z",
+      "contentStatus": "ready",
+      "contentHash": "f3e70c9062a565d83030e62bfe1126d5f07b66d84f99416bacb6a10b159f935d",
+      "rawPath": "data/raw/24648b8d7d1cf09d1ef2eb8b5d7a19ba.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "19197a5baa7bf69f1ae6f7710053eb4d",
+      "title": "关于举办2026年中国药学会医药知识产权研究专业委员...",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79236",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T22:09:49.476Z",
+      "contentStatus": "ready",
+      "contentHash": "d3f8363a21edbfbd3d384b3c879085b8e9950ee75bdb2a89adb060ec876a3be6",
+      "rawPath": "data/raw/19197a5baa7bf69f1ae6f7710053eb4d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "20aa212f29dc1a9a9cda058883c43e12",
+      "title": "\" target=\"_blank\" ignoreapd=\"1\" >二氧化碳加氢制多碳醇研究获进展",
+      "url": "https://www.cas.cn/syky/202612/t20261218_5126686.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T22:09:45.574Z",
+      "contentStatus": "ready",
+      "contentHash": "1fdad3b63b4feafd3b072cf615c9a7401dadaa9b022fa8ec014b6f9ca5a6f4cc",
+      "rawPath": "data/raw/20aa212f29dc1a9a9cda058883c43e12.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "5f8d1da2f26602b6e5519f9138ab45c5",
+      "title": "超导单光子探测取得突破",
+      "url": "https://www.cas.cn/syky/202612/t20261217_5126638.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T22:09:45.334Z",
+      "contentStatus": "ready",
+      "contentHash": "20e7c3756a9ae28dbca6e4fb484384f5ee3d69c9d63133a635def7c8a09047c8",
+      "rawPath": "data/raw/5f8d1da2f26602b6e5519f9138ab45c5.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "80a5e749a2e57fd009167a8e3b24b580",
+      "title": "研究揭示光合能量溢出模块的结构与组装机制",
+      "url": "https://www.cas.cn/syky/202612/t20261217_5126640.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T22:09:44.805Z",
+      "contentStatus": "ready",
+      "contentHash": "f66b2a0df5c84b1a7a63424fe4309d89d7c1cbe8ef972a6d948424e55ce3834b",
+      "rawPath": "data/raw/80a5e749a2e57fd009167a8e3b24b580.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "a6bffdb694eb6fd1dbc819f47925a4ec",
       "title": "2026-12-11 又一百万级换电合作！长安汽车与宁德时代签约 了解更多",

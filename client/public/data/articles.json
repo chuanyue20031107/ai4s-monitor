@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "id": "24648b8d7d1cf09d1ef2eb8b5d7a19ba",
+      "title": "关于召开2026年中国药学会民族药专业委员会学术会议...",
+      "sourceKey": "s10-13",
+      "sourceName": "全国药物化学学术会议",
+      "sourceType": "专题学术会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T22:09:49.873Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cpa.org.cn/?do=info&cid=79235",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "19197a5baa7bf69f1ae6f7710053eb4d",
+      "title": "关于举办2026年中国药学会医药知识产权研究专业委员...",
+      "sourceKey": "s10-13",
+      "sourceName": "全国药物化学学术会议",
+      "sourceType": "专题学术会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T22:09:49.476Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cpa.org.cn/?do=info&cid=79236",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "20aa212f29dc1a9a9cda058883c43e12",
+      "title": "\" target=\"_blank\" ignoreapd=\"1\" >二氧化碳加氢制多碳醇研究获进展",
+      "sourceKey": "s08-06",
+      "sourceName": "中国科学院",
+      "sourceType": "国家科研机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T22:09:45.574Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cas.cn/syky/202612/t20261218_5126686.shtml",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "5f8d1da2f26602b6e5519f9138ab45c5",
+      "title": "超导单光子探测取得突破",
+      "sourceKey": "s08-06",
+      "sourceName": "中国科学院",
+      "sourceType": "国家科研机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T22:09:45.334Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cas.cn/syky/202612/t20261217_5126638.shtml",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "80a5e749a2e57fd009167a8e3b24b580",
+      "title": "研究揭示光合能量溢出模块的结构与组装机制",
+      "sourceKey": "s08-06",
+      "sourceName": "中国科学院",
+      "sourceType": "国家科研机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T22:09:44.805Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cas.cn/syky/202612/t20261217_5126640.shtml",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "a6bffdb694eb6fd1dbc819f47925a4ec",
       "title": "2026-12-11 又一百万级换电合作！长安汽车与宁德时代签约 了解更多",
       "sourceKey": "s06-05",
@@ -27939,5 +28029,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-18T13:00:34.451Z"
+  "updatedAt": "2026-12-18T22:12:36.463Z"
 }
