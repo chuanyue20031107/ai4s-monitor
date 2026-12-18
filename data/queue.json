@@ -1,11 +1,22 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T22:18:04.659Z",
-  "pendingCount": 1223,
-  "readyCount": 1223,
+  "updatedAt": "2026-12-18T05:37:08.222Z",
+  "pendingCount": 1227,
+  "readyCount": 1227,
   "awaitingContentCount": 0,
   "excludedContentCount": 53,
   "items": [
+    {
+      "id": "ea0abe69b0ff6c8e63572c279373638b",
+      "title": "December 15, 2026 People stories Dynamic by design: Engineering Lila's autonomous labs In the quest for scientific superintelligence, Lila Sciences is automating processes with flexibility rather than rigidity.",
+      "url": "https://www.lila.ai/people-stories/dynamic-by-design-engineering-lilas-autonomous-labs",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T05:33:49.400Z",
+      "contentStatus": "ready",
+      "contentHash": "a20ed7e45eedaf5a868c19bddb1d421e1ad5002ff63cd27bb905178d6356eed8",
+      "rawPath": "data/raw/ea0abe69b0ff6c8e63572c279373638b.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "0ea8e0938ea0580123156a9fcc1ea675",
       "title": "MiniMax-M4 的 RL 与 MOPD 背后：3T 规模下大道至简的算法配方",
@@ -81,6 +92,17 @@
       "contentStatus": "ready",
       "contentHash": "0e44454b71cf6e19d2dec84f6a1de86dfdccb4c8747e875ed88071bdbe074565",
       "rawPath": "data/raw/2257a52589a25d13f678225dc6170d15.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "479f335b146c7a7fa49ed92fbd9ad955",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "crawledAt": "2026-12-18T05:33:45.497Z",
+      "contentStatus": "ready",
+      "contentHash": "4ae826172449db8fb1b3fd20450f66a036671d5d9de3e1615db977ec6949511e",
+      "rawPath": "data/raw/479f335b146c7a7fa49ed92fbd9ad955.json",
       "lastAnalysisStatus": "pending"
     },
     {
@@ -235,6 +257,28 @@
       "contentStatus": "ready",
       "contentHash": "dfbea49cc8f0d567b2aebd5aceb0c455898a073e7fe204a8dd8474ffbad78100",
       "rawPath": "data/raw/2924c9e72e6b22c20dd1852e3f5ce34a.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "a5b33b0e5f80214c71cead9fa65dc41a",
+      "title": "News 12.16.2026",
+      "url": "https://www.broadinstitute.org/news/single-cell-multi-omic-method-reveals-how-brain-cells-change-age",
+      "publishedAt": "2026-12-16T16:00:24.000Z",
+      "crawledAt": "2026-12-18T05:33:45.073Z",
+      "contentStatus": "ready",
+      "contentHash": "50ab189a44e9b856675ae29eae76b3497bc652effdaa5a5067be5de3cdc16743",
+      "rawPath": "data/raw/a5b33b0e5f80214c71cead9fa65dc41a.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "1545ae9de520c65670bb6ee3b09f99e8",
+      "title": "News 12.16.2026",
+      "url": "https://www.broadinstitute.org/news/new-consortium-builds-next-generation-ai-models-virtual-tissues",
+      "publishedAt": "2026-12-16T14:07:06.000Z",
+      "crawledAt": "2026-12-18T05:33:44.775Z",
+      "contentStatus": "ready",
+      "contentHash": "405b301046d5e08ceaec52c1f4e81979e646de23decbee2d6a4ccfb007157171",
+      "rawPath": "data/raw/1545ae9de520c65670bb6ee3b09f99e8.json",
       "lastAnalysisStatus": "pending"
     },
     {

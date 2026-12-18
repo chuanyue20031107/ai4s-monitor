@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "ea0abe69b0ff6c8e63572c279373638b",
+      "title": "December 15, 2026 People stories Dynamic by design: Engineering Lila's autonomous labs In the quest for scientific superintelligence, Lila Sciences is automating processes with flexibility rather than rigidity.",
+      "sourceKey": "s02-09",
+      "sourceName": "Lila Sciences",
+      "sourceType": "自主科学实验公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-18T05:33:49.400Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.lila.ai/people-stories/dynamic-by-design-engineering-lilas-autonomous-labs",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "479f335b146c7a7fa49ed92fbd9ad955",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "sourceKey": "s01-08",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceType": "国家计量标准机构",
+      "category": "",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "crawledAt": "2026-12-18T05:33:45.497Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "a5b33b0e5f80214c71cead9fa65dc41a",
+      "title": "News 12.16.2026",
+      "sourceKey": "s01-06",
+      "sourceName": "Broad Institute",
+      "sourceType": "非营利研究机构",
+      "category": "",
+      "publishedAt": "2026-12-16T16:00:24.000Z",
+      "crawledAt": "2026-12-18T05:33:45.073Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.broadinstitute.org/news/single-cell-multi-omic-method-reveals-how-brain-cells-change-age",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "1545ae9de520c65670bb6ee3b09f99e8",
+      "title": "News 12.16.2026",
+      "sourceKey": "s01-06",
+      "sourceName": "Broad Institute",
+      "sourceType": "非营利研究机构",
+      "category": "",
+      "publishedAt": "2026-12-16T14:07:06.000Z",
+      "crawledAt": "2026-12-18T05:33:44.775Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.broadinstitute.org/news/new-consortium-builds-next-generation-ai-models-virtual-tissues",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "2924c9e72e6b22c20dd1852e3f5ce34a",
       "title": "Norma Alcantar Is AIChE’s 2026 Margaret H. Rousseau Pioneer Award Recipient",
       "sourceKey": "s11-17",
@@ -27615,5 +27687,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-17T22:18:04.659Z"
+  "updatedAt": "2026-12-18T05:37:08.222Z"
 }

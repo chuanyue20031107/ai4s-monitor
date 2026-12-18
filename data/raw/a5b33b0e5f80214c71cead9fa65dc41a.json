@@ -1,0 +1,18 @@
+{
+  "id": "a5b33b0e5f80214c71cead9fa65dc41a",
+  "title": "News 12.16.2026",
+  "url": "https://www.broadinstitute.org/news/single-cell-multi-omic-method-reveals-how-brain-cells-change-age",
+  "sourceKey": "s01-06",
+  "sourceName": "Broad Institute",
+  "sourceType": "非营利研究机构",
+  "publishedAt": "2026-12-16T16:00:24.000Z",
+  "crawledAt": "2026-12-18T05:33:45.073Z",
+  "content": "Single-cell, multi-omic method reveals how brain cells change with age A spatially resolved technique, qRIBOmap measures both messenger RNAs and how actively they are being translated into protein in the same cells, which could potentially uncover new disease mechanisms. By Sarah C.P. Williams December 16, 2026 Credit: Jiakun Tian and Jennifer A. Lo Researchers used qRIBOmap to generate these images that highlight the activity of two genes in human skin samples.",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-18T05:33:45.073Z",
+  "contentTruncated": true,
+  "contentError": "",
+  "contentHash": "50ab189a44e9b856675ae29eae76b3497bc652effdaa5a5067be5de3cdc16743"
+}

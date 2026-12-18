@@ -1,0 +1,18 @@
+{
+  "id": "1545ae9de520c65670bb6ee3b09f99e8",
+  "title": "News 12.16.2026",
+  "url": "https://www.broadinstitute.org/news/new-consortium-builds-next-generation-ai-models-virtual-tissues",
+  "sourceKey": "s01-06",
+  "sourceName": "Broad Institute",
+  "sourceType": "非营利研究机构",
+  "publishedAt": "2026-12-16T14:07:06.000Z",
+  "crawledAt": "2026-12-18T05:33:44.775Z",
+  "content": "New consortium builds next-generation AI models for “virtual tissues” Researchers at the Eric and Wendy Schmidt Center at the Broad Institute are developing causal foundation models for spatial biology to help predict what’s causing disease. By Broad Communications December 16, 2026",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-18T05:33:44.775Z",
+  "contentTruncated": true,
+  "contentError": "",
+  "contentHash": "405b301046d5e08ceaec52c1f4e81979e646de23decbee2d6a4ccfb007157171"
+}
