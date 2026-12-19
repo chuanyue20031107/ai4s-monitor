@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T05:28:36.018Z",
-  "pendingCount": 1255,
-  "readyCount": 1255,
+  "updatedAt": "2026-12-19T12:31:37.237Z",
+  "pendingCount": 1260,
+  "readyCount": 1260,
   "awaitingContentCount": 0,
   "excludedContentCount": 50,
   "items": [
+    {
+      "id": "309d952d903bd6a83c50d982ed371396",
+      "title": "RWPQC 2025 Brings Together Industry Leaders to Advance Cybersecurity and Quantum Innovation | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/rwpqc-2025-brings-together-industry-leaders-to-advance-cybersecurity-and-quantum-innovation",
+      "publishedAt": null,
+      "crawledAt": "2026-12-19T12:25:47.160Z",
+      "contentStatus": "ready",
+      "contentHash": "d7f4212fd9bbb8616b42c6b343c470fc8114fc506db4484a13fa0aba6cc3c89d",
+      "rawPath": "data/raw/309d952d903bd6a83c50d982ed371396.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "77a6aa22cb909fa6b3a435dd0e7a7b95",
+      "title": "NIST Adds SandboxAQ’s HQC Algorithm to its List of Post-Quantum Cryptography Standards | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/nist-adds-sandboxaqs-hqc-algorithm-to-its-list-of-post-quantum-cryptography-standards",
+      "publishedAt": null,
+      "crawledAt": "2026-12-19T12:25:47.136Z",
+      "contentStatus": "ready",
+      "contentHash": "571c8b2b9de5e4f8d04cb902e374d71993ab0f448855840293cf01e01dfc33dc",
+      "rawPath": "data/raw/77a6aa22cb909fa6b3a435dd0e7a7b95.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "5787d83c07c9604a2133270b584668bd",
+      "title": "More than 1 Billion AI Agents Spawn a Vast New Cyber Attack Surface: SandboxAQ Launches New Platform to Address the Threat | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/more-than-1-billion-ai-agents-spawn-a-vast-new-cyber-attack-surface-sandboxaq-launches-new-platform-to-address-the-threat",
+      "publishedAt": null,
+      "crawledAt": "2026-12-19T12:25:47.105Z",
+      "contentStatus": "ready",
+      "contentHash": "d02e837efbc6e21192f6f665819dc6b270c217d0db832ea728aebbe2450bfa7e",
+      "rawPath": "data/raw/5787d83c07c9604a2133270b584668bd.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "2e4bba9d1398ad0d4ebf8ac898a26e57",
       "title": "Our Year 2026",
@@ -642,6 +675,28 @@
       "contentStatus": "ready",
       "contentHash": "0a608a5ffe74bb907ea95a722474f44ee90d8f4321f159a405c745fd3edcb59e",
       "rawPath": "data/raw/6a5e425319ef35856026a63c33c113a8.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "3e41541eecbec3e3812a692d80029060",
+      "title": "中式养生奶茶三年：商场退场，医院进场",
+      "url": "https://www.cphi-china.cn/industrynews/nexindustrynews/100480/",
+      "publishedAt": "2026-12-16T06:00:58.000Z",
+      "crawledAt": "2026-12-19T12:29:18.954Z",
+      "contentStatus": "ready",
+      "contentHash": "6d728240dbad18ea1c652f1d38feabb8bc8f79b79ba3b621ae4c938331c71e40",
+      "rawPath": "data/raw/3e41541eecbec3e3812a692d80029060.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "1f8b52c399c41f42d6740e02c7ff41ee",
+      "title": "能量营养进入细胞时代：人参制品（人参外泌体）开启活力干预新路径",
+      "url": "https://www.cphi-china.cn/industrynews/nexindustrynews/100470/",
+      "publishedAt": "2026-12-16T05:48:51.000Z",
+      "crawledAt": "2026-12-19T12:29:22.301Z",
+      "contentStatus": "ready",
+      "contentHash": "0c781f4997f3a4ad7619c523ce70ac0a9cb54ef83695366d73d17d4cd054ec7b",
+      "rawPath": "data/raw/1f8b52c399c41f42d6740e02c7ff41ee.json",
       "lastAnalysisStatus": "pending"
     },
     {
