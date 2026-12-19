@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T12:31:37.237Z",
-  "pendingCount": 1260,
-  "readyCount": 1260,
+  "updatedAt": "2026-12-19T21:30:55.321Z",
+  "pendingCount": 1262,
+  "readyCount": 1262,
   "awaitingContentCount": 0,
   "excludedContentCount": 50,
   "items": [
@@ -147,6 +147,17 @@
       "contentStatus": "ready",
       "contentHash": "f66b2a0df5c84b1a7a63424fe4309d89d7c1cbe8ef972a6d948424e55ce3834b",
       "rawPath": "data/raw/80a5e749a2e57fd009167a8e3b24b580.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e7405c36fd6f8df0dfb27970d4a697aa",
+      "title": "Dr. Richard Flagan Is AIChE's L.-S. Fan Award Recipient",
+      "url": "https://www.aiche.org/dr-richard-flagan-aiches-l-s-fan-award-recipient",
+      "publishedAt": "2026-12-18T17:03:21.000Z",
+      "crawledAt": "2026-12-19T21:28:21.646Z",
+      "contentStatus": "ready",
+      "contentHash": "0ae047f98ccf29a8b01bd348917a20277c9de952001d07b7ad2c6317ac7ecade",
+      "rawPath": "data/raw/e7405c36fd6f8df0dfb27970d4a697aa.json",
       "lastAnalysisStatus": "pending"
     },
     {
@@ -301,6 +312,17 @@
       "contentStatus": "ready",
       "contentHash": "553ccc006ebcd8db9aee4a1d59ba656d80723aa5c72cf4d68ce32204a5751bc1",
       "rawPath": "data/raw/50081946b5a947022b53db0ac361f495.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "955634cd4a03d65f8594f0262ac114c0",
+      "title": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "crawledAt": "2026-12-19T21:28:25.183Z",
+      "contentStatus": "ready",
+      "contentHash": "17632a9f44e4b9efe3db305a8fbea9b407a400329ddebfeb6d364b0270ac3f5a",
+      "rawPath": "data/raw/955634cd4a03d65f8594f0262ac114c0.json",
       "lastAnalysisStatus": "pending"
     },
     {
