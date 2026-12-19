@@ -1,0 +1,18 @@
+{
+  "id": "59a3bc9939b05d6be576fd5ba5ef2c0e",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-18T08:00:00.000Z",
+  "crawledAt": "2026-12-19T05:25:37.121Z",
+  "content": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-19T05:25:37.121Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "5f54812685c5fdbb286e581ffb944bbf7a7d0e0fd4494e908bd2053b1c203979"
+}

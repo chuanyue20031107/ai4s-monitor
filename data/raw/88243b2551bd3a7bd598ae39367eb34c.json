@@ -1,0 +1,18 @@
+{
+  "id": "88243b2551bd3a7bd598ae39367eb34c",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-18T08:00:00.000Z",
+  "crawledAt": "2026-12-19T05:25:37.121Z",
+  "content": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-19T05:25:37.121Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "b1455d66a96cce69a21252432d96aa15acbb3d51aac50039b1eeeaae707aac7e"
+}

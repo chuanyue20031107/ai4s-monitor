@@ -1,11 +1,66 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18T22:12:36.463Z",
-  "pendingCount": 1246,
-  "readyCount": 1246,
+  "updatedAt": "2026-12-19T05:28:36.018Z",
+  "pendingCount": 1255,
+  "readyCount": 1255,
   "awaitingContentCount": 0,
-  "excludedContentCount": 53,
+  "excludedContentCount": 50,
   "items": [
+    {
+      "id": "2e4bba9d1398ad0d4ebf8ac898a26e57",
+      "title": "Our Year 2026",
+      "url": "https://www.helmholtz.de/en/newsroom/annual-review-2026/",
+      "publishedAt": null,
+      "crawledAt": "2026-12-19T05:25:47.541Z",
+      "contentStatus": "ready",
+      "contentHash": "3b7c26578150343fae0a384cbf759e769c0948c2b166f6a8cd73dffcc1155a1e",
+      "rawPath": "data/raw/2e4bba9d1398ad0d4ebf8ac898a26e57.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "611b0e8e543e8eba665426695eead6d3",
+      "title": "Community Brothers on a mission: Los Alamos lineage dates back to 1800s",
+      "url": "https://www.lanl.gov/media/news/1026-vigil-brothers",
+      "publishedAt": null,
+      "crawledAt": "2026-12-19T05:25:38.776Z",
+      "contentStatus": "ready",
+      "contentHash": "0e7d43fc2f026342bdd5f65eebec275bda0a0f7ae43a1a717ca344c393d1f7d7",
+      "rawPath": "data/raw/611b0e8e543e8eba665426695eead6d3.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e77043f91b2d589e5bd17e6d22542642",
+      "title": "Mission-Focused Science, Technology, Engineering Los Alamos maps the changing sounds of the Arctic to strengthen global monitoring",
+      "url": "https://www.lanl.gov/media/news/0923-artic-soundscape",
+      "publishedAt": null,
+      "crawledAt": "2026-12-19T05:25:38.682Z",
+      "contentStatus": "ready",
+      "contentHash": "e02b3fb80dc4593ce2a6ab75f15dd941eb88c8a05962cdbd33f29483b3fe8a9e",
+      "rawPath": "data/raw/e77043f91b2d589e5bd17e6d22542642.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "8855da850128f73cc77c6b9e1e5df3bd",
+      "title": "The Lab Remember: Lab is a No-Drone Zone",
+      "url": "https://www.lanl.gov/media/news/0825-remember-lab-is-a-no-drone-zone",
+      "publishedAt": null,
+      "crawledAt": "2026-12-19T05:25:38.588Z",
+      "contentStatus": "ready",
+      "contentHash": "52b8bbdba4912cc85746bb441cc8e1defca70999784af59b41088a9edab7a095",
+      "rawPath": "data/raw/8855da850128f73cc77c6b9e1e5df3bd.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "cb6ddc0da4a98c69032f81138bb02bd5",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch",
+      "publishedAt": null,
+      "crawledAt": "2026-12-19T05:25:36.141Z",
+      "contentStatus": "ready",
+      "contentHash": "2fe58e19296acee79f04d7bd4feeea61381f9ad904a64b7ef01c39371f773d5d",
+      "rawPath": "data/raw/cb6ddc0da4a98c69032f81138bb02bd5.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "24648b8d7d1cf09d1ef2eb8b5d7a19ba",
       "title": "关于召开2026年中国药学会民族药专业委员会学术会议...",
@@ -216,6 +271,39 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "88f5bfc0a828ea1a25fbd3dade3d11c3",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "crawledAt": "2026-12-19T05:25:37.121Z",
+      "contentStatus": "ready",
+      "contentHash": "32a269daf3966f9d94464b4d60024315b5d47ebc546d7d831d8fef09304ce43d",
+      "rawPath": "data/raw/88f5bfc0a828ea1a25fbd3dade3d11c3.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "59a3bc9939b05d6be576fd5ba5ef2c0e",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "crawledAt": "2026-12-19T05:25:37.121Z",
+      "contentStatus": "ready",
+      "contentHash": "5f54812685c5fdbb286e581ffb944bbf7a7d0e0fd4494e908bd2053b1c203979",
+      "rawPath": "data/raw/59a3bc9939b05d6be576fd5ba5ef2c0e.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "88243b2551bd3a7bd598ae39367eb34c",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "crawledAt": "2026-12-19T05:25:37.121Z",
+      "contentStatus": "ready",
+      "contentHash": "b1455d66a96cce69a21252432d96aa15acbb3d51aac50039b1eeeaae707aac7e",
+      "rawPath": "data/raw/88243b2551bd3a7bd598ae39367eb34c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "ea0abe69b0ff6c8e63572c279373638b",
       "title": "December 15, 2026 People stories Dynamic by design: Engineering Lila's autonomous labs In the quest for scientific superintelligence, Lila Sciences is automating processes with flexibility rather than rigidity.",
       "url": "https://www.lila.ai/people-stories/dynamic-by-design-engineering-lilas-autonomous-labs",
@@ -257,6 +345,17 @@
       "contentStatus": "ready",
       "contentHash": "16a46163874ac363d7b9118db71a0551ce3ec6951d600b520ebc8cf852be313a",
       "rawPath": "data/raw/3f9f187a28d9f4ead5861dd1eae8dd19.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "a64be6e5b98bd2a8ab80b36831d511b9",
+      "title": "MIT Jameel Clinic research helps advance UK’s ambitious AI-driven drug discovery initiative",
+      "url": "https://jclinic.mit.edu/mit-jameel-clinic-research-helps-advance-uks-ambitious-ai-driven-drug-discovery-initiative/",
+      "publishedAt": "2026-12-17T21:22:07.000Z",
+      "crawledAt": "2026-12-19T05:25:37.411Z",
+      "contentStatus": "ready",
+      "contentHash": "467ecdc2c81948c21c681b5bb4a89598259ba49e930223683e2f29ea27912ec0",
+      "rawPath": "data/raw/a64be6e5b98bd2a8ab80b36831d511b9.json",
       "lastAnalysisStatus": "pending"
     },
     {

@@ -1,0 +1,18 @@
+{
+  "id": "88f5bfc0a828ea1a25fbd3dade3d11c3",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-18T11:30:00.000Z",
+  "crawledAt": "2026-12-19T05:25:37.121Z",
+  "content": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-19T05:25:37.121Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "32a269daf3966f9d94464b4d60024315b5d47ebc546d7d831d8fef09304ce43d"
+}

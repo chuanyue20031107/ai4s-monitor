@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T22:12:36.463Z",
-  "pending": 1246,
-  "ready": 1246,
+  "updatedAt": "2026-12-19T05:28:36.018Z",
+  "pending": 1255,
+  "ready": 1255,
   "awaitingContent": 0,
-  "excludedContent": 53,
+  "excludedContent": 50,
   "done": 178,
   "discarded": 584,
   "rejectedBatches": 6,
