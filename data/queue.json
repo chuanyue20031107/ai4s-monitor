@@ -1,11 +1,77 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T21:30:55.321Z",
-  "pendingCount": 1262,
-  "readyCount": 1262,
+  "updatedAt": "2026-12-20T05:22:20.876Z",
+  "pendingCount": 1268,
+  "readyCount": 1268,
   "awaitingContentCount": 0,
   "excludedContentCount": 50,
   "items": [
+    {
+      "id": "9ce648c70ba3ea1df11ef14771a91bbe",
+      "title": "2026/12 17 Interorgan Communication in Cachexia Development and Beyond 2026年12月17日 9:30-11:00 宋威 教授 卫光生命科学园1A座303会议室 了解详情",
+      "url": "https://www.szbl.ac.cn/info/1017/10723.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T05:18:06.882Z",
+      "contentStatus": "ready",
+      "contentHash": "0b771802198ea68c7e5c6c89730a4d73f456226e36188ce6e3a9c10d7b7ee2e3",
+      "rawPath": "data/raw/9ce648c70ba3ea1df11ef14771a91bbe.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "67af6ac64babb3dcbb2ea44404da9d3e",
+      "title": "苏州国材未来产业智库成功入选市级智库 2025-12-07",
+      "url": "https://www.gusulab.ac.cn/news/html/?1480.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T05:17:57.802Z",
+      "contentStatus": "ready",
+      "contentHash": "3c0738469c18e2f2508c34467780dbb4e8678bca9b60399a4d9503247739816f",
+      "rawPath": "data/raw/67af6ac64babb3dcbb2ea44404da9d3e.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "d3db721afe5dd9709a8cea7080462fd1",
+      "title": "AI Agent第二届青年编委招募 | 汇聚青年力量，共塑智能体未来 2026-06-26",
+      "url": "https://www.gusulab.ac.cn/news/html/?1490.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T05:17:57.307Z",
+      "contentStatus": "ready",
+      "contentHash": "e1f389fd06ee8f2cfc0dce8c62bbb945e21f96e9d13246ae654553ff9c1dfe95",
+      "rawPath": "data/raw/d3db721afe5dd9709a8cea7080462fd1.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "b7e89bc3418aa941e74dd5eb0fbf3ec3",
+      "title": "工业软件中试验证平台（苏州）正式上线 2026-11-24",
+      "url": "https://www.gusulab.ac.cn/news/html/?1504.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T05:17:56.822Z",
+      "contentStatus": "ready",
+      "contentHash": "e04f95a85cf89d6d98c3db82570dd638d6038ae382370827c004090d27c58513",
+      "rawPath": "data/raw/b7e89bc3418aa941e74dd5eb0fbf3ec3.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "741f1d4f53d1419c5594dfed4a41c7da",
+      "title": "2026学年“雏鹰基金”、“雄鹰基金”拟立项...",
+      "url": "https://www.ustc.edu.cn/info/1364/26288.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T05:16:04.438Z",
+      "contentStatus": "ready",
+      "contentHash": "eaeda7efd39ca685813dc594076e7c368ada9370612e1b8104a8259a51ac1ba2",
+      "rawPath": "data/raw/741f1d4f53d1419c5594dfed4a41c7da.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "fe4466bca11a7a529c6afb06548d31fb",
+      "title": "学校开展2026年全国交通安全日主题宣教活动",
+      "url": "http://news.ustc.edu.cn/info/1055/97295.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T05:16:02.715Z",
+      "contentStatus": "ready",
+      "contentHash": "a9eb26283f48f0f18f621d386bbaca1c20d347e49a2e99bd909c138c1e125744",
+      "rawPath": "data/raw/fe4466bca11a7a529c6afb06548d31fb.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "309d952d903bd6a83c50d982ed371396",
       "title": "RWPQC 2025 Brings Together Industry Leaders to Advance Cybersecurity and Quantum Innovation | SandboxAQ",
