@@ -1,0 +1,18 @@
+{
+  "id": "748de639a103283e9871bcb1ff19b65e",
+  "title": "Programmatic inference: compiling requests into self-verifying programs",
+  "url": "https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs",
+  "sourceKey": "s01-11",
+  "sourceName": "IBM Research",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": null,
+  "crawledAt": "2026-12-20T21:44:58.707Z",
+  "content": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Technical note Abraham Daniels, Kate Soule, and Luis Lastras 17 Dec 2026 AI AI Models Granite",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-20T21:44:58.707Z",
+  "contentTruncated": true,
+  "contentError": "",
+  "contentHash": "358244a2ac48f035a38a855ee1bf94aa0bdfa07c791a98708ff885b3c6f79f30"
+}

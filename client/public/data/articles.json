@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "id": "5285537a450302209b105f12b5889bd7",
+      "title": "Event Report: Sydney - RIKEN AIP Joint AI Workshop (Dec. 5, 2026)",
+      "sourceKey": "s01-22",
+      "sourceName": "RIKEN Center for Advanced Intelligence Project",
+      "sourceType": "国家研究机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T21:45:03.670Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://aip.riken.jp/news/sydney-riken-aip-joint-ai-workshop/",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "5bd559d3620895a8d14f1b8d6d49da25",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "sourceKey": "s01-14",
+      "sourceName": "OpenAI",
+      "sourceType": "科技大厂研究机构",
+      "category": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "crawledAt": "2026-12-20T21:44:59.172Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "cafa28babd98a68fd2cb6f83841fc1d7",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "sourceKey": "s01-14",
+      "sourceName": "OpenAI",
+      "sourceType": "科技大厂研究机构",
+      "category": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "crawledAt": "2026-12-20T21:44:59.172Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "d83a856607b58afde171dc2794f487a0",
+      "title": "Market beyond your means",
+      "sourceKey": "s01-14",
+      "sourceName": "OpenAI",
+      "sourceType": "科技大厂研究机构",
+      "category": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "crawledAt": "2026-12-20T21:44:59.172Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "748de639a103283e9871bcb1ff19b65e",
+      "title": "Programmatic inference: compiling requests into self-verifying programs",
+      "sourceKey": "s01-11",
+      "sourceName": "IBM Research",
+      "sourceType": "科技大厂研究机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T21:44:58.707Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "ed274a41c7eaeb3e3a38c96706de03ec",
       "title": "25吨级熔盐堆用GH3535镍基高温合金自耗锭通过验收",
       "sourceKey": "s08-06",
@@ -28497,5 +28587,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-20T12:38:51.893Z"
+  "updatedAt": "2026-12-20T21:45:12.276Z"
 }

@@ -1,11 +1,33 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20T12:38:51.893Z",
-  "pendingCount": 1272,
-  "readyCount": 1272,
+  "updatedAt": "2026-12-20T21:45:12.276Z",
+  "pendingCount": 1277,
+  "readyCount": 1277,
   "awaitingContentCount": 0,
   "excludedContentCount": 50,
   "items": [
+    {
+      "id": "5285537a450302209b105f12b5889bd7",
+      "title": "Event Report: Sydney - RIKEN AIP Joint AI Workshop (Dec. 5, 2026)",
+      "url": "https://aip.riken.jp/news/sydney-riken-aip-joint-ai-workshop/",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T21:45:03.670Z",
+      "contentStatus": "ready",
+      "contentHash": "1b9a2921464215903f8c4ef132923cfeb66489c5a3119efa9c4278ef0cdd8304",
+      "rawPath": "data/raw/5285537a450302209b105f12b5889bd7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "748de639a103283e9871bcb1ff19b65e",
+      "title": "Programmatic inference: compiling requests into self-verifying programs",
+      "url": "https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T21:44:58.707Z",
+      "contentStatus": "ready",
+      "contentHash": "358244a2ac48f035a38a855ee1bf94aa0bdfa07c791a98708ff885b3c6f79f30",
+      "rawPath": "data/raw/748de639a103283e9871bcb1ff19b65e.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "ed274a41c7eaeb3e3a38c96706de03ec",
       "title": "25吨级熔盐堆用GH3535镍基高温合金自耗锭通过验收",
@@ -477,6 +499,39 @@
       "contentStatus": "ready",
       "contentHash": "a20ed7e45eedaf5a868c19bddb1d421e1ad5002ff63cd27bb905178d6356eed8",
       "rawPath": "data/raw/ea0abe69b0ff6c8e63572c279373638b.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "5bd559d3620895a8d14f1b8d6d49da25",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "crawledAt": "2026-12-20T21:44:59.172Z",
+      "contentStatus": "ready",
+      "contentHash": "91c332cdd220da501e02373a33040a2eb345abe404d1634d9bd53308dd069bc0",
+      "rawPath": "data/raw/5bd559d3620895a8d14f1b8d6d49da25.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "cafa28babd98a68fd2cb6f83841fc1d7",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "crawledAt": "2026-12-20T21:44:59.172Z",
+      "contentStatus": "ready",
+      "contentHash": "b18a768aeecc31f1a7ea7bb2e0772ea90482f949da37d5de2f8be51c9d12bfb9",
+      "rawPath": "data/raw/cafa28babd98a68fd2cb6f83841fc1d7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "d83a856607b58afde171dc2794f487a0",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "crawledAt": "2026-12-20T21:44:59.172Z",
+      "contentStatus": "ready",
+      "contentHash": "cc28b7ad0ea17ea05cc61a40103e19feec0186f2cddc0abe5464576220490e08",
+      "rawPath": "data/raw/d83a856607b58afde171dc2794f487a0.json",
       "lastAnalysisStatus": "pending"
     },
     {

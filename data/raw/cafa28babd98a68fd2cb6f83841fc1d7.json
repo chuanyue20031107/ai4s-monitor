@@ -1,0 +1,18 @@
+{
+  "id": "cafa28babd98a68fd2cb6f83841fc1d7",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-18T00:00:00.000Z",
+  "crawledAt": "2026-12-20T21:44:59.172Z",
+  "content": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-20T21:44:59.172Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "b18a768aeecc31f1a7ea7bb2e0772ea90482f949da37d5de2f8be51c9d12bfb9"
+}

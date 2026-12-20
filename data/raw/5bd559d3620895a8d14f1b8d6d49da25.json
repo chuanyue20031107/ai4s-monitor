@@ -1,0 +1,18 @@
+{
+  "id": "5bd559d3620895a8d14f1b8d6d49da25",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-18T00:00:00.000Z",
+  "crawledAt": "2026-12-20T21:44:59.172Z",
+  "content": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-20T21:44:59.172Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "91c332cdd220da501e02373a33040a2eb345abe404d1634d9bd53308dd069bc0"
+}

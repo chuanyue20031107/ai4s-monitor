@@ -1,0 +1,18 @@
+{
+  "id": "5285537a450302209b105f12b5889bd7",
+  "title": "Event Report: Sydney - RIKEN AIP Joint AI Workshop (Dec. 5, 2026)",
+  "url": "https://aip.riken.jp/news/sydney-riken-aip-joint-ai-workshop/",
+  "sourceKey": "s01-22",
+  "sourceName": "RIKEN Center for Advanced Intelligence Project",
+  "sourceType": "国家研究机构",
+  "publishedAt": null,
+  "crawledAt": "2026-12-20T21:45:03.670Z",
+  "content": "On December 5, 2026, the RIKEN Center for Advanced Intelligence Project (AIP), in collaboration with the University of Sydney, held the “Sydney – RIKEN AIP Joint AI Workshop” at the University of Sydney. The workshop was organized in conjunction with NeurIPS 2026, aiming to bring together AI researchers from both institutions to facilitate communication. The workshop showcased a variety of recent research advances presented by participants and featured lively discussions focusing on exchanging ideas, inspiring junior researchers to pursue high-quality research, and exploring opportunities for future collaboration. Event URL： https://aip.riken.jp/events/event_200753/ Nihonbashi 1-chome Mitsui Building, 15th floor, e-mail: aip-koho [at]riken.jp *Please replace \"[at]\" with \"@\".",
+  "contentStatus": "ready",
+  "extractionMethod": "paragraph-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-20T21:45:03.670Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "1b9a2921464215903f8c4ef132923cfeb66489c5a3119efa9c4278ef0cdd8304"
+}
