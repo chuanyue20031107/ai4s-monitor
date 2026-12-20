@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "ed274a41c7eaeb3e3a38c96706de03ec",
+      "title": "25吨级熔盐堆用GH3535镍基高温合金自耗锭通过验收",
+      "sourceKey": "s08-06",
+      "sourceName": "中国科学院",
+      "sourceType": "国家科研机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T12:35:47.280Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cas.cn/cg/zh/202612/t20261215_5126557.shtml",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "320edf48fa94e06c4f0953d74377d086",
+      "title": "“季鏻催化剂制备技术及在聚碳酸酯工业中的应用”通过科技成果鉴定",
+      "sourceKey": "s08-06",
+      "sourceName": "中国科学院",
+      "sourceType": "国家科研机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T12:35:47.036Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cas.cn/cg/zh/202612/t20261215_5126556.shtml",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "069b8455632c243b3fe98f22b3a7ec2f",
+      "title": "研究揭示橡胶草天然橡胶高积累的调控基础",
+      "sourceKey": "s08-06",
+      "sourceName": "中国科学院",
+      "sourceType": "国家科研机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T12:35:46.480Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.cas.cn/syky/202612/t20261208_5125879.shtml",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "c6d484bb4ef62d2e0f33bee8a07f9eb5",
+      "title": "Season's Greetings from the RCSB PDB",
+      "sourceKey": "s07-13",
+      "sourceName": "RCSB Protein Data Bank",
+      "sourceType": "科学数据库与平台",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T12:35:40.034Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.rcsb.org/news/feature/6b10322d6bee099700f7464c",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "9ce648c70ba3ea1df11ef14771a91bbe",
       "title": "2026/12 17 Interorgan Communication in Cachexia Development and Beyond 2026年12月17日 9:30-11:00 宋威 教授 卫光生命科学园1A座303会议室 了解详情",
       "sourceKey": "s05-14",
@@ -28425,5 +28497,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-20T05:22:20.876Z"
+  "updatedAt": "2026-12-20T12:38:51.893Z"
 }

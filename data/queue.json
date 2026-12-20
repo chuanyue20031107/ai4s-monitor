@@ -1,11 +1,55 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20T05:22:20.876Z",
-  "pendingCount": 1268,
-  "readyCount": 1268,
+  "updatedAt": "2026-12-20T12:38:51.893Z",
+  "pendingCount": 1272,
+  "readyCount": 1272,
   "awaitingContentCount": 0,
   "excludedContentCount": 50,
   "items": [
+    {
+      "id": "ed274a41c7eaeb3e3a38c96706de03ec",
+      "title": "25吨级熔盐堆用GH3535镍基高温合金自耗锭通过验收",
+      "url": "https://www.cas.cn/cg/zh/202612/t20261215_5126557.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T12:35:47.280Z",
+      "contentStatus": "ready",
+      "contentHash": "6dfe6d51d3bbf3d7d15d06e9ce24d1bdb04031a212f869afe6cfac79c19f1687",
+      "rawPath": "data/raw/ed274a41c7eaeb3e3a38c96706de03ec.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "320edf48fa94e06c4f0953d74377d086",
+      "title": "“季鏻催化剂制备技术及在聚碳酸酯工业中的应用”通过科技成果鉴定",
+      "url": "https://www.cas.cn/cg/zh/202612/t20261215_5126556.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T12:35:47.036Z",
+      "contentStatus": "ready",
+      "contentHash": "e6734fe388cc5dad32943f82ed7a606284f70ec6dc021ee56595d3b36b0c9dd3",
+      "rawPath": "data/raw/320edf48fa94e06c4f0953d74377d086.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "069b8455632c243b3fe98f22b3a7ec2f",
+      "title": "研究揭示橡胶草天然橡胶高积累的调控基础",
+      "url": "https://www.cas.cn/syky/202612/t20261208_5125879.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T12:35:46.480Z",
+      "contentStatus": "ready",
+      "contentHash": "d6292424a30545a47f4dcda15542b7507682bd744b1dc5df19ca77e113521ebf",
+      "rawPath": "data/raw/069b8455632c243b3fe98f22b3a7ec2f.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c6d484bb4ef62d2e0f33bee8a07f9eb5",
+      "title": "Season's Greetings from the RCSB PDB",
+      "url": "https://www.rcsb.org/news/feature/6b10322d6bee099700f7464c",
+      "publishedAt": null,
+      "crawledAt": "2026-12-20T12:35:40.034Z",
+      "contentStatus": "ready",
+      "contentHash": "de90dff4e84f49165e25693045f20f5dcbca088e712bed0aa8cfae3dee965e4e",
+      "rawPath": "data/raw/c6d484bb4ef62d2e0f33bee8a07f9eb5.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "9ce648c70ba3ea1df11ef14771a91bbe",
       "title": "2026/12 17 Interorgan Communication in Cachexia Development and Beyond 2026年12月17日 9:30-11:00 宋威 教授 卫光生命科学园1A座303会议室 了解详情",

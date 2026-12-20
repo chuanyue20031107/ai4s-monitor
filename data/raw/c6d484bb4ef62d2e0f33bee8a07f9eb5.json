@@ -1,0 +1,18 @@
+{
+  "id": "c6d484bb4ef62d2e0f33bee8a07f9eb5",
+  "title": "Season's Greetings from the RCSB PDB",
+  "url": "https://www.rcsb.org/news/feature/6b10322d6bee099700f7464c",
+  "sourceKey": "s07-13",
+  "sourceName": "RCSB Protein Data Bank",
+  "sourceType": "科学数据库与平台",
+  "publishedAt": null,
+  "crawledAt": "2026-12-20T12:35:40.034Z",
+  "content": "Features and Highlights 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 &nbspPrevious Article Next Article Season's Greetings from the RCSB PDB 12/20 Want to be on Santa's \"Nice\" list? Start using extended PDB IDs. The wwPDB will officially switch to the &ldquo;extended&rdquo; PDB ID format on July 21, 2027 , but users can start using extended IDs today to get on Santa's nice list. Wreath\" structure: pdb_00008ekw High-resolution structural-omics of human liver enzymes. Su, C.C., Lyu, M., Zhang, Z., Miyagi, M., Huang, W., Taylor, D.J., Yu, E.W. (2023) Cell Rep 42: 112609-112609 doi: 10.1016/j.celrep.2023.112609 Transition Resources PDB ID Extension FAQ PDB Beta Archive Overview: includes beta archive access, scripts, shortlink URLs, and other resources PDBx/mmCIF software resources Understanding PDBx/mmCIF format PDBx/mmCIF User Guide PDBx/mmCIF Dictionary PDB -> PDBx/mmCIF correspondences An online PDBx/mmCIF Editor Features and Highlights Index 12/20 Season's Greetings from the RCSB PDB 11/26 December 1: World AIDS Day 11/17 Nov 18-24: World Antimicrobial Awareness Week 11/10 November 14 is World Diabetes Day 10/19 wwPDB News: PDB's Emerald Anniversary 10/05 wwPDB News: Fifty-five years of collaborative open-access structural biology 08/24 wwPDB News: Remediation of Metal-containing PDB Entries and CCDs 08/17 wwPDB News: Paper Published about the PDB Beta Archive 08/15 wwPDB News: Use Shortlinks to Transition to the PDB Beta Archive 08/06 wwPDB News: New tools support deposition of structures to the wwPDB PDB and 3DEM Core Archives directly from structure determination software packages 07/28 wwPDB News: Reuse Metadata from Previous PDB Depositions 07/20 wwPDB News: Big PDB Changes Are One Year Away: Extended PDB IDs, the PDB Beta Archive, and PDBx/mmCIF 06/28 wwPDB News: Improved OneDep Support for 3D ED/MicroED 06/16 RCSB.org Help and Documentation 06/08 Join our DevOps Team at Rutgers 05/25 Computed Structure Models (CSMs) at RCSB.org Updated from AlphaFold, ModelArchive 05/18 Subscribe to API News 05/18 wwPDB News: Updated rsync information for PDB Versioned and NextGen archives 04/28 wwPDB News: New Syntax for PDB DOIs for Entries Deposited After July 20, 2027 04/26 wwPDB News: July 21, 2027: PDB Beta Archive Will Replace Current Archive 04/21 wwPDB News: Updated Validation Reports for Released PDB and EMDB Entries 04/14 Explore PDB Structures in AR/VR 04/06 Build Tabular Reports of PDB Data 04/03 Call for Targets: CASP17 (2026) 03/20 Use the AI-Powered 3D Structure Similarity Search 03/18 Take the RCSB PDB Survey and Win 03/11 Remembering Philip E. Bourne 03/03 Join Our Team as a Biocurator 02/17 Take the PDB-101 User Survey and Win 02/10 wwPDB News: New PDB Beta Archive Available for Testing 01/22 Advanced Search Redesigned to Drive 3D Structure Discovery 01/20 Announcement: Ligand Expo To Be Retired February 13, 2026 01/12 wwPDB News: wwPDB Shared Responsibilities on Data Processing 01/06 Learn to Use Mol* for 3D Visualization",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-20T12:35:40.034Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "de90dff4e84f49165e25693045f20f5dcbca088e712bed0aa8cfae3dee965e4e"
+}
