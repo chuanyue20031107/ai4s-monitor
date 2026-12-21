@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20T21:45:12.276Z",
-  "pendingCount": 1277,
-  "readyCount": 1277,
+  "updatedAt": "2026-12-21T05:51:53.509Z",
+  "pendingCount": 1281,
+  "readyCount": 1281,
   "awaitingContentCount": 0,
   "excludedContentCount": 50,
   "items": [
+    {
+      "id": "5af1dbd96977343f71fd95fbb78d9165",
+      "title": "SandboxAQ Contributes to OpenFold Consortium’s Newly Released OpenFold3 Model | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-contributes-to-openfold-consortiums-newly-released-openfold3-model",
+      "publishedAt": null,
+      "crawledAt": "2026-12-21T05:51:20.470Z",
+      "contentStatus": "ready",
+      "contentHash": "0a5e5a9b7c4fda240faac310a61d0df975b4877caba06446c7a2ad3d150aac71",
+      "rawPath": "data/raw/5af1dbd96977343f71fd95fbb78d9165.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "ceb49fb43ff08d115ca3b422490fa519",
+      "title": "SandboxAQ Closes $450M Series E Round with Expanded Investor Base | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-closes-450m-series-e-round-with-expanded-investor-base",
+      "publishedAt": null,
+      "crawledAt": "2026-12-21T05:51:20.448Z",
+      "contentStatus": "ready",
+      "contentHash": "6c14d7da6c7430d599cbecfa19a5c216a659304ae671c20c39b047b8ffbafeac",
+      "rawPath": "data/raw/ceb49fb43ff08d115ca3b422490fa519.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "d2276db4ab158a57dd7fa13104e7e7d0",
+      "title": "SandboxAQ Announces More Than $300 Million of Funding to Drive Next Era of AI | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-announces-more-than-300-million-of-funding-to-drive-next-era-of-ai",
+      "publishedAt": null,
+      "crawledAt": "2026-12-21T05:51:20.429Z",
+      "contentStatus": "ready",
+      "contentHash": "0c727786a5b9689ffb6feb6863c53ba2fa37c91409d69a2e833ab6b612c83334",
+      "rawPath": "data/raw/d2276db4ab158a57dd7fa13104e7e7d0.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "5285537a450302209b105f12b5889bd7",
       "title": "Event Report: Sydney - RIKEN AIP Joint AI Workshop (Dec. 5, 2026)",
@@ -653,6 +686,17 @@
       "contentStatus": "ready",
       "contentHash": "b992d3868c7496d211c8136371204c3ac01c3d0d0cf9b5d1e6341ee41f3cb7e5",
       "rawPath": "data/raw/4e01a230785247f6f1e4ba6a6c8f518c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "9e4b974396dd0193c0db1a48c4d4c31f",
+      "title": "17 12 月 GLP-1之后，环肽接棒？ 一、 环肽药物 GLP-1类药物把多肽药物推向了前所未有的高度。但当司美格鲁肽和替尔泊肽的产能竞赛逐 [&hellip;] 阅读更多",
+      "url": "https://www.hanbon.com.cn/glp-1%e4%b9%8b%e5%90%8e%ef%bc%8c%e7%8e%af%e8%82%bd%e6%8e%a5%e6%a3%92%ef%bc%9f/",
+      "publishedAt": "2026-12-17T06:39:27.000Z",
+      "crawledAt": "2026-12-21T05:51:45.793Z",
+      "contentStatus": "ready",
+      "contentHash": "41dcebbc2077d517b0d51e347514c4e78a0adb7bd1e2783195648b1570ab3b78",
+      "rawPath": "data/raw/9e4b974396dd0193c0db1a48c4d4c31f.json",
       "lastAnalysisStatus": "pending"
     },
     {

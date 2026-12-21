@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "9e4b974396dd0193c0db1a48c4d4c31f",
+      "title": "17 12 月 GLP-1之后，环肽接棒？ 一、 环肽药物 GLP-1类药物把多肽药物推向了前所未有的高度。但当司美格鲁肽和替尔泊肽的产能竞赛逐 [&hellip;] 阅读更多",
+      "sourceKey": "s04-11",
+      "sourceName": "汉邦科技 Hanbon",
+      "sourceType": "制药仪器企业",
+      "category": "",
+      "publishedAt": "2026-12-17T06:39:27.000Z",
+      "crawledAt": "2026-12-21T05:51:45.793Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.hanbon.com.cn/glp-1%e4%b9%8b%e5%90%8e%ef%bc%8c%e7%8e%af%e8%82%bd%e6%8e%a5%e6%a3%92%ef%bc%9f/",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "5af1dbd96977343f71fd95fbb78d9165",
+      "title": "SandboxAQ Contributes to OpenFold Consortium’s Newly Released OpenFold3 Model | SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-21T05:51:20.470Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/press/sandboxaq-contributes-to-openfold-consortiums-newly-released-openfold3-model",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "ceb49fb43ff08d115ca3b422490fa519",
+      "title": "SandboxAQ Closes $450M Series E Round with Expanded Investor Base | SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-21T05:51:20.448Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/press/sandboxaq-closes-450m-series-e-round-with-expanded-investor-base",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "d2276db4ab158a57dd7fa13104e7e7d0",
+      "title": "SandboxAQ Announces More Than $300 Million of Funding to Drive Next Era of AI | SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-21T05:51:20.429Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/press/sandboxaq-announces-more-than-300-million-of-funding-to-drive-next-era-of-ai",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "5285537a450302209b105f12b5889bd7",
       "title": "Event Report: Sydney - RIKEN AIP Joint AI Workshop (Dec. 5, 2026)",
       "sourceKey": "s01-22",
@@ -28587,5 +28659,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-20T21:45:12.276Z"
+  "updatedAt": "2026-12-21T05:51:53.509Z"
 }
