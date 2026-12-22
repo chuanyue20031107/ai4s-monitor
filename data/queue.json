@@ -1,11 +1,99 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T15:44:55.303Z",
-  "pendingCount": 1281,
-  "readyCount": 1281,
+  "updatedAt": "2026-12-22T00:49:49.033Z",
+  "pendingCount": 1289,
+  "readyCount": 1289,
   "awaitingContentCount": 0,
   "excludedContentCount": 50,
   "items": [
+    {
+      "id": "d4647e4fcd597165785d6125bb0f6d44",
+      "title": "我所发现植物蛋白O-葡萄糖基化修饰现象并鉴定其关键糖基转移酶",
+      "url": "https://www.dicp.ac.cn/xwdt/kyjz/202612/t20261221_8327533.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-22T00:47:11.284Z",
+      "contentStatus": "ready",
+      "contentHash": "f64b1a30f88129ace34a1da796974791920ea2371c60a73434989478286f4058",
+      "rawPath": "data/raw/d4647e4fcd597165785d6125bb0f6d44.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "4934578b2deda114d70b21d0fa426d7f",
+      "title": "了 解 更 多",
+      "url": "https://www.shlab.org.cn/science-community",
+      "publishedAt": null,
+      "crawledAt": "2026-12-22T00:47:01.015Z",
+      "contentStatus": "ready",
+      "contentHash": "0eb3a6d87212fcf2294d6e0793ac5efc36c25010a62d76fa12cc5687a62bfd71",
+      "rawPath": "data/raw/4934578b2deda114d70b21d0fa426d7f.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c87f071fb6d618ed4f1ecae4d8127fba",
+      "title": "心理健康与智能识别联合实验室签约——AI赋能心灵健康服务升级 2025-07-11",
+      "url": "https://www.gusulab.ac.cn/news/html/?1471.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-22T00:46:57.307Z",
+      "contentStatus": "ready",
+      "contentHash": "53cfc10f4cfec13e317e84bcfd1765f0ee25da212a15165593d34d0a772b7560",
+      "rawPath": "data/raw/c87f071fb6d618ed4f1ecae4d8127fba.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "eb0062163390cb09955bc801f6cafaaf",
+      "title": "亮相世界人工智能大会 | 姑苏实验室与上智院签署战略合作协议 2025-07-29",
+      "url": "https://www.gusulab.ac.cn/news/html/?1473.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-22T00:46:56.779Z",
+      "contentStatus": "ready",
+      "contentHash": "caee721d08bbce2ee8b38ee6bb30f51b1484fc85f9b6834cb07787d3c975e2ef",
+      "rawPath": "data/raw/eb0062163390cb09955bc801f6cafaaf.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "84b87760cb0e5e68d1116b9e8ca16a27",
+      "title": "四方携手构建“医工融合智慧医疗”创新生态——开启AI医疗融合发展新篇章 2025-09-19",
+      "url": "https://www.gusulab.ac.cn/news/html/?1477.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-22T00:46:56.255Z",
+      "contentStatus": "ready",
+      "contentHash": "19b81b5de7db39a0702dcaff1ab59cd10db2d18bf12f20f6ebe9ac607034c743",
+      "rawPath": "data/raw/84b87760cb0e5e68d1116b9e8ca16a27.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "f7c110a10963dfd464c08ad56c965c45",
+      "title": "关于做好2026年度教职工考核工作的通知",
+      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1363&wbnewsid=26306",
+      "publishedAt": null,
+      "crawledAt": "2026-12-22T00:46:40.153Z",
+      "contentStatus": "ready",
+      "contentHash": "6867fb1caaacb00a1b8a0a1d41c54d7b9741736fd93422a0fd275d0763e2c27d",
+      "rawPath": "data/raw/f7c110a10963dfd464c08ad56c965c45.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "a20b2b866c924dcf8fee285c32577462",
+      "title": "关于2026级本科生“科学与社会”研讨课之万...",
+      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26311",
+      "publishedAt": null,
+      "crawledAt": "2026-12-22T00:46:34.357Z",
+      "contentStatus": "ready",
+      "contentHash": "791074ffe73a5973bdfb39520373c9ad12f8756191995404d11b04929141af09",
+      "rawPath": "data/raw/a20b2b866c924dcf8fee285c32577462.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "dd3ae6751402b4bce0a9b600796cd85a",
+      "title": "中国科大考点2027年全国硕士研究生招生考试顺利举行",
+      "url": "http://news.ustc.edu.cn/info/1055/97320.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-22T00:46:33.206Z",
+      "contentStatus": "ready",
+      "contentHash": "1a576ba0dce07cb93d93610ae0f5ea635f5ba3ab9e370b8acdf9bf4dc082e242",
+      "rawPath": "data/raw/dd3ae6751402b4bce0a9b600796cd85a.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "5af1dbd96977343f71fd95fbb78d9165",
       "title": "SandboxAQ Contributes to OpenFold Consortium’s Newly Released OpenFold3 Model | SandboxAQ",

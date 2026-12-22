@@ -1,0 +1,18 @@
+{
+  "id": "d4647e4fcd597165785d6125bb0f6d44",
+  "title": "我所发现植物蛋白O-葡萄糖基化修饰现象并鉴定其关键糖基转移酶",
+  "url": "https://www.dicp.ac.cn/xwdt/kyjz/202612/t20261221_8327533.html",
+  "sourceKey": "s05-19",
+  "sourceName": "中科院大连化物所高通量实验与催化平台",
+  "sourceType": "自主实验室与平台",
+  "publishedAt": null,
+  "crawledAt": "2026-12-22T00:47:11.284Z",
+  "content": "发布时间：2026-12-21 | 供稿部门：1805组 | 【 放大 】 【 缩小 】 | 【 打印 】 【 关闭 】 近日，我所天然产物与糖工程研究组（ 1805 组）尹恒研究员团队在植物糖生物学领域取得新进展，在植物中发现了蛋白 O- 葡萄糖基化修饰现象，鉴定了其关键糖基转移酶 At PoGluT1 ，并揭示了其修饰底物蛋白。 近年来，尹恒团队就植物蛋白糖基化基础科学问题开展系列研究，明确了蛋白糖基化在植物免疫诱抗过程中的重要功能（ Carbohydrate Polymers ， 2020 ），揭示了蛋白 O-GlcNAc 糖基化调控植物生长的分子机制（ The Plant journal ， 2023 ），并归纳了植物蛋白 O- 糖基化研究进展及未来方向（ Glycoscience & Therapy ， 2026 ）。 蛋白 O- 葡萄糖基化是将葡萄糖以 O- 糖苷键连接到蛋白质的翻译后修饰方式，此前在植物中尚未发现。该工作从拟南芥基因组中挖掘到多个蛋白 O- 葡萄糖基转移酶候选基因，在肽段和蛋白水平验证了候选基因 At PoGluT1 的体外催化活性，并在植株体内证实其蛋白 O- 葡萄糖基转移酶活性，从而鉴定了植物中蛋白 O- 葡萄糖基转移酶 At PoGluT1 。进一步，团队采用 At PoGluT1 化学酶法标记与 EndoCC-N180H 酶法富集两种策略，对拟南芥 O- 葡萄糖基化修饰蛋白进行富集和检测。该工作基于其修饰蛋白组数据，结合所构建 At PoGluT1 突变株的表型及转录组分析，不仅揭示 O- 葡萄糖基化蛋白广泛参与拟南芥生长、发育和胁迫响应过程，也为后续该修饰的生物学功能研究及分子机制解析奠定了基础。 相关工作以“ Protein O-Glucosylation in Plants: Identification of At PoGluT1 and Chemoproteomic Profiling Its O-Glucoproteins in Arabidopsis ” 为题，发表在 The Plant Cell 上。该工作的第一作者是我所 1805 组贾晓晨副研究员。该工作的标记组学检测得到了中国科学院过程工程研究所杨刚龙研究员的支持，所用 EndoCC-N180H 菌株由中国科学院上海药物研究所文留青研究员提供。上述工作得到国家重点研发计划、国家自然科学基金、辽宁省自然科学基金、我所创新基金等项目的资助。（文 / 图 贾晓晨）",
+  "contentStatus": "ready",
+  "extractionMethod": "paragraph-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-22T00:47:11.284Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "f64b1a30f88129ace34a1da796974791920ea2371c60a73434989478286f4058"
+}
