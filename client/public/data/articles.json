@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "id": "82ab3f976461cc39bc5929a7ecd74fc1",
+      "title": "Peer-reviewed Boltz-1 strengthens the case for open-source AI in life sciences",
+      "sourceKey": "s01-16",
+      "sourceName": "MIT Jameel Clinic",
+      "sourceType": "高校研究机构",
+      "category": "",
+      "publishedAt": "2026-12-21T16:57:36.000Z",
+      "crawledAt": "2026-12-22T23:16:49.047Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://jclinic.mit.edu/peer-reviewed-boltz-1-strengthens-the-case-for-open-source-ai-in-life-sciences/",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "485b3725f878d0a2ea3e616c21dc54c9",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "sourceKey": "s01-14",
+      "sourceName": "OpenAI",
+      "sourceType": "科技大厂研究机构",
+      "category": "",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "crawledAt": "2026-12-22T23:16:48.635Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "bcb138e2775990be6991134609da10ff",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "sourceKey": "s01-14",
+      "sourceName": "OpenAI",
+      "sourceType": "科技大厂研究机构",
+      "category": "",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "crawledAt": "2026-12-22T23:16:48.635Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "f0d10c2831494cc6f6aca0519122e5f3",
+      "title": "Opening an OpenAI Office in Canada",
+      "sourceKey": "s01-14",
+      "sourceName": "OpenAI",
+      "sourceType": "科技大厂研究机构",
+      "category": "",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "crawledAt": "2026-12-22T23:16:48.635Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "acf62585f4c99b60f48f2942d20403dd",
+      "title": "How a new hypernetwork enables LLMs to get answers by voting",
+      "sourceKey": "s01-11",
+      "sourceName": "IBM Research",
+      "sourceType": "科技大厂研究机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-22T23:16:47.404Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "da8c4fe65863712c4fa2fa4d1d2022f7",
       "title": "12-15 2026 关于开展第十九届中国青年科学家奖候选人推荐（提名）工作的通知",
       "sourceKey": "s10-05",
@@ -28983,5 +29073,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-22T14:17:52.370Z"
+  "updatedAt": "2026-12-22T23:19:09.115Z"
 }

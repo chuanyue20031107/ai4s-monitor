@@ -1,0 +1,18 @@
+{
+  "id": "bcb138e2775990be6991134609da10ff",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "crawledAt": "2026-12-22T23:16:48.635Z",
+  "content": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-22T23:16:48.635Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "7bb00484bb43c6a2e903b819cb052ede489617e1d97251a4070d452e5dba9939"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "f0d10c2831494cc6f6aca0519122e5f3",
+  "title": "Opening an OpenAI Office in Canada",
+  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-22T00:00:00.000Z",
+  "crawledAt": "2026-12-22T23:16:48.635Z",
+  "content": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-22T23:16:48.635Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "cea652730f1292653dfa110ff8a7bf39c97a03d911a62b35a782f45978716246"
+}

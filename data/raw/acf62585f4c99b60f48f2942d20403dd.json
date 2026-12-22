@@ -1,0 +1,18 @@
+{
+  "id": "acf62585f4c99b60f48f2942d20403dd",
+  "title": "How a new hypernetwork enables LLMs to get answers by voting",
+  "url": "https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting",
+  "sourceKey": "s01-11",
+  "sourceName": "IBM Research",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": null,
+  "crawledAt": "2026-12-22T23:16:47.404Z",
+  "content": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Technical note Abraham Daniels, Kate Soule, and Luis Lastras 17 Dec 2026 AI AI Models Granite",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-22T23:16:47.404Z",
+  "contentTruncated": true,
+  "contentError": "",
+  "contentHash": "358244a2ac48f035a38a855ee1bf94aa0bdfa07c791a98708ff885b3c6f79f30"
+}

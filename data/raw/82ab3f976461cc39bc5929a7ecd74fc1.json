@@ -1,0 +1,18 @@
+{
+  "id": "82ab3f976461cc39bc5929a7ecd74fc1",
+  "title": "Peer-reviewed Boltz-1 strengthens the case for open-source AI in life sciences",
+  "url": "https://jclinic.mit.edu/peer-reviewed-boltz-1-strengthens-the-case-for-open-source-ai-in-life-sciences/",
+  "sourceKey": "s01-16",
+  "sourceName": "MIT Jameel Clinic",
+  "sourceType": "高校研究机构",
+  "publishedAt": "2026-12-21T16:57:36.000Z",
+  "crawledAt": "2026-12-22T23:16:49.047Z",
+  "content": "Monday, Dec. 21, 2026 — Two years ago, the release of Google DeepMind’s AlphaFold3 prompted an outcry in the scientific community when it was published without its code, prompting an official response from Nature . But it also ignited a global race to see who could build the first open-source AlphaFold3 equivalent. Six months later, a team of researchers at the MIT Jameel Clinic released Boltz-1 , a fully open-source biomolecular structure prediction model. The model was initially published on bioarxiv in 2024, but today the paper was published in Nature Methods after undergoing peer review. While the pace of the traditional peer review process has been orders of magnitude slower than actual progress made in computer science, researchers still view peer review as a critical step for establishing trust with clinical and pharmaceutical teams that could use the technology. Since Boltz-1’s release, two more fully open-source models have been released: Boltz-2 in June 2025 and BoltzGen in October 2025. Jameel Clinic researchers Gabriele Corso , Jeremy Wohlwend , and Saro Passaro went on to found Boltz, a public benefit company. Currently, Boltz-2 is being used by MIT researchers in Cancer Grand Challenges’ Team MATCHMAKERS in an attempt to accurately predict T-cell receptor (TCR) antigen specificity, which is critical for understanding which tumor antigens T cells recognize, how these interactions occur, and why responses to immunotherapy differ between patients. “Affinity is integral to any drug design problem. It has been an open problem for decades, but it really required novel machine learning approaches to address,” said Jameel Clinic AI faculty lead Regina Barzilay and senior author of the open-source Boltz model series. “This is not only a life sciences advance, but also an important advance in core machine learning and computer science.” Last week, the UK Government announced that its prime minister would be backing UK’s Mission One goal to cut pre-clinical drug discovery to just 100 days by 2030. The Mission One council includes Boltz CEO and co-founder Corso. A commitment of £34.5 million will support the development of open datasets, AI models, and tools that any scientist can use to rapidly find and test promising drug candidates. “When we started working on Boltz at MIT, a small group of us could build on decades of experimental work thanks to thousands of scientists who had made their data publicly available,” wrote Corso in a LinkedIn post acknowledging the UK government’s announcement. “I believe investing in open scientific data is one of the highest-impact things governments can do to accelerate progress in AI for science.”",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-22T23:16:49.047Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "295f0990e273288e731e5305dc0d2d62fc4e91821f846d5d316199fcff298c9c"
+}
