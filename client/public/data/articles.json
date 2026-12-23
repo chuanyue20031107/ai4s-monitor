@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "a3cc4f3ebecd3eb4838d7ec75802b504",
+      "title": "December 18, 2026 ASEE's Prism magazine Lila's AI platform featured in ASEE's Prism magazine https://www.lila.ai/docs/research-partner",
+      "sourceKey": "s02-09",
+      "sourceName": "Lila Sciences",
+      "sourceType": "自主科学实验公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-23T13:59:59.689Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.lila.ai/docs/research-partner",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "69ea7d3cb627b6e2ee0b3738b04192e6",
+      "title": "A NIST Carol",
+      "sourceKey": "s01-08",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceType": "国家计量标准机构",
+      "category": "",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "crawledAt": "2026-12-23T13:59:56.343Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.nist.gov/blogs/taking-measure/nist-carol",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "448f4db0dafa9d622b4c96cb95f2a657",
+      "title": "2026 AIChE ASC Student Awards Ceremony Recap",
+      "sourceKey": "s11-17",
+      "sourceName": "AIChE Annual Meeting",
+      "sourceType": "国际学术会议",
+      "category": "",
+      "publishedAt": "2026-12-21T23:03:04.000Z",
+      "crawledAt": "2026-12-23T13:59:50.217Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.aiche.org/2026-aiche-asc-student-awards-ceremony-recap",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "d8fb86ba918f93f816d477b2844f8b75",
       "title": "迈向芯片设计智能化，MiniMax 与四家 EDA 龙头企业达成战略合作",
       "sourceKey": "s03-10",
@@ -29181,5 +29235,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-23T06:17:56.695Z"
+  "updatedAt": "2026-12-23T14:02:25.695Z"
 }

@@ -1,0 +1,18 @@
+{
+  "id": "69ea7d3cb627b6e2ee0b3738b04192e6",
+  "title": "A NIST Carol",
+  "url": "https://www.nist.gov/blogs/taking-measure/nist-carol",
+  "sourceKey": "s01-08",
+  "sourceName": "National Institute of Standards and Technology",
+  "sourceType": "国家计量标准机构",
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "crawledAt": "2026-12-23T13:59:56.343Z",
+  "content": "Robin Materese is the director of digital content & multimedia design at NIST. An aspiring journalist in college, she fell into science communications when she took a job promoting general interest science books at the National Academy of Sciences. She has also worked for a literary agency, a small PR firm, Choice Hotels, Johns Hopkins University and the National Institutes of Health. She has published three short stories in literary journals and anthologies and had a 10-minute play she wrote performed at the Source Theater in Washington, D.C. She lives in Maryland along with her husband, daughter, three dogs and two lizards.",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-23T13:59:56.343Z",
+  "contentTruncated": true,
+  "contentError": "",
+  "contentHash": "48644898b330be3d91b09b8f6b04ab19a5569bf1618c25a79bef48eddbbc89c5"
+}

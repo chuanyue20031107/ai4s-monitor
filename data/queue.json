@@ -1,11 +1,22 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T06:17:56.695Z",
-  "pendingCount": 1310,
-  "readyCount": 1310,
+  "updatedAt": "2026-12-23T14:02:25.695Z",
+  "pendingCount": 1313,
+  "readyCount": 1313,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "a3cc4f3ebecd3eb4838d7ec75802b504",
+      "title": "December 18, 2026 ASEE's Prism magazine Lila's AI platform featured in ASEE's Prism magazine https://www.lila.ai/docs/research-partner",
+      "url": "https://www.lila.ai/docs/research-partner",
+      "publishedAt": null,
+      "crawledAt": "2026-12-23T13:59:59.689Z",
+      "contentStatus": "ready",
+      "contentHash": "8a6a5a7c6a89fc7fc1f1629bcc68ab736dc14bab424a960fe87988b2cd0cd22b",
+      "rawPath": "data/raw/a3cc4f3ebecd3eb4838d7ec75802b504.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "d8fb86ba918f93f816d477b2844f8b75",
       "title": "迈向芯片设计智能化，MiniMax 与四家 EDA 龙头企业达成战略合作",
@@ -205,6 +216,17 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "69ea7d3cb627b6e2ee0b3738b04192e6",
+      "title": "A NIST Carol",
+      "url": "https://www.nist.gov/blogs/taking-measure/nist-carol",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "crawledAt": "2026-12-23T13:59:56.343Z",
+      "contentStatus": "ready",
+      "contentHash": "48644898b330be3d91b09b8f6b04ab19a5569bf1618c25a79bef48eddbbc89c5",
+      "rawPath": "data/raw/69ea7d3cb627b6e2ee0b3738b04192e6.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "bcb138e2775990be6991134609da10ff",
       "title": "An update on OpenAI’s approach to safety cases",
       "url": "https://openai.com/index/openai-safety-cases-update",
@@ -312,6 +334,17 @@
       "contentStatus": "ready",
       "contentHash": "cea652730f1292653dfa110ff8a7bf39c97a03d911a62b35a782f45978716246",
       "rawPath": "data/raw/f0d10c2831494cc6f6aca0519122e5f3.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "448f4db0dafa9d622b4c96cb95f2a657",
+      "title": "2026 AIChE ASC Student Awards Ceremony Recap",
+      "url": "https://www.aiche.org/2026-aiche-asc-student-awards-ceremony-recap",
+      "publishedAt": "2026-12-21T23:03:04.000Z",
+      "crawledAt": "2026-12-23T13:59:50.217Z",
+      "contentStatus": "ready",
+      "contentHash": "7de7076f57c4ac8220a51f041dc8767a15e509b141a3eb3f816a493a95604c0d",
+      "rawPath": "data/raw/448f4db0dafa9d622b4c96cb95f2a657.json",
       "lastAnalysisStatus": "pending"
     },
     {
