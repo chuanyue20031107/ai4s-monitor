@@ -1,11 +1,77 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T23:19:09.115Z",
-  "pendingCount": 1304,
-  "readyCount": 1304,
+  "updatedAt": "2026-12-23T06:17:56.695Z",
+  "pendingCount": 1310,
+  "readyCount": 1310,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "d8fb86ba918f93f816d477b2844f8b75",
+      "title": "迈向芯片设计智能化，MiniMax 与四家 EDA 龙头企业达成战略合作",
+      "url": "https://www.minimax.cn/blog/eda-chip-design",
+      "publishedAt": null,
+      "crawledAt": "2026-12-23T06:13:23.186Z",
+      "contentStatus": "ready",
+      "contentHash": "c4805144391361dbfba63cd6e51369270414ceaa0dd821c31b33e8b84168dc89",
+      "rawPath": "data/raw/d8fb86ba918f93f816d477b2844f8b75.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "4ac98b366e39cf1a414f641421e93acf",
+      "title": "VOCs环保税倒计时：同一个密封点，排放量为何算出23倍差距？ 2026-12-23",
+      "url": "https://www.fpi-inc.com/news_cont_48467.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-23T06:12:40.232Z",
+      "contentStatus": "ready",
+      "contentHash": "5a858e01b9a28298cea77e22ba13100997d0fafb0efc805018a3b6a0db8058a0",
+      "rawPath": "data/raw/4ac98b366e39cf1a414f641421e93acf.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "5b78181b14182fac2fafdf528f9330d7",
+      "title": "ITEEC 2026：睿科AI智慧实验室实力精彩亮相",
+      "url": "https://www.raykol.com/shows/20/544.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-23T06:12:37.984Z",
+      "contentStatus": "ready",
+      "contentHash": "c2a0835278a2559c5c52acd9675f9fa5e4fff9d3fd3f471ac662ff79a4717f0f",
+      "rawPath": "data/raw/5b78181b14182fac2fafdf528f9330d7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "02c250905fc76bb4b9f687659c2acca5",
+      "title": "SandboxAQ Partners with DoW’s Defense Innovation Unit to Advance Development of Magnetic Navigation Systems | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-partners-with-dows-defense-innovation-unit-to-advance-development-of-magnetic-navigation-systems",
+      "publishedAt": null,
+      "crawledAt": "2026-12-23T06:12:31.953Z",
+      "contentStatus": "ready",
+      "contentHash": "4801b699d0f6a2964516aa927808f3c24e954277635ff768393fbf24b44db030",
+      "rawPath": "data/raw/02c250905fc76bb4b9f687659c2acca5.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "29ad00d7082f45cc637da77c5185fbba",
+      "title": "GPCR Virtual Screening for Faster Drug Discovery | SandboxAQ | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-launches-virtual-screening-solution-for-gpcr-drug-discovery-accelerated-by-nvidia-bionemo",
+      "publishedAt": null,
+      "crawledAt": "2026-12-23T06:12:31.926Z",
+      "contentStatus": "ready",
+      "contentHash": "75b703c4288ff3af593679e2718cb03f456c7f2d44f98de115b64a0a042bcdd3",
+      "rawPath": "data/raw/29ad00d7082f45cc637da77c5185fbba.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "564577551ada01815f1cd21b9fa02981",
+      "title": "SandboxAQ Launches Quantitative AI Model to Accelerate Catalysis Breakthroughs | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-launches-quantitative-ai-model-to-accelerate-catalysis-breakthroughs",
+      "publishedAt": null,
+      "crawledAt": "2026-12-23T06:12:31.899Z",
+      "contentStatus": "ready",
+      "contentHash": "e1caff047ab3b9686d5c12dc13845c0c8705e410fd4608a66ef8d4e083cd2aa1",
+      "rawPath": "data/raw/564577551ada01815f1cd21b9fa02981.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "acf62585f4c99b60f48f2942d20403dd",
       "title": "How a new hypernetwork enables LLMs to get answers by voting",
