@@ -1,11 +1,77 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T23:17:37.677Z",
-  "pendingCount": 1321,
-  "readyCount": 1321,
+  "updatedAt": "2026-12-24T06:27:43.244Z",
+  "pendingCount": 1327,
+  "readyCount": 1327,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "6fbb40a30a2d12e2c298e3cf7b02a981",
+      "title": "科研团队提出基于二值神经网络高保真神经声码器",
+      "url": "https://www.cas.cn/syky/202612/t20261223_5127066.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-24T06:25:24.733Z",
+      "contentStatus": "ready",
+      "contentHash": "99865cfc1b310844aa780f94c37b07487c4b132fab9b550b15d6141405ac2b03",
+      "rawPath": "data/raw/6fbb40a30a2d12e2c298e3cf7b02a981.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "3106594e441b6356ad75de9ae9cc54fc",
+      "title": "研究揭示气候变暖驱动湖泊磷物候与藻华提前机制",
+      "url": "https://www.cas.cn/syky/202612/t20261214_5126410.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-24T06:25:24.308Z",
+      "contentStatus": "ready",
+      "contentHash": "8556779ed7f4372bf6cc88222c587c3ccb68f79441971f561bcf36da61300ba8",
+      "rawPath": "data/raw/3106594e441b6356ad75de9ae9cc54fc.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "11dc95595df99e465a12948b0c4ce145",
+      "title": "研究解析非人灵长类视觉概念学习边界",
+      "url": "https://www.cas.cn/syky/202612/t20261223_5127102.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-24T06:25:23.498Z",
+      "contentStatus": "ready",
+      "contentHash": "631011822e502cafc21ae8c0b9511bbcbbe13c2012122d0ce94ff84b2687105b",
+      "rawPath": "data/raw/11dc95595df99e465a12948b0c4ce145.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "5e46d8095c945f1ad180b613daed5ea1",
+      "title": "Seeing the Invisible",
+      "url": "https://www.rcsb.org/news/6b2c12b4345a0d7f6379c21c",
+      "publishedAt": null,
+      "crawledAt": "2026-12-24T06:24:44.342Z",
+      "contentStatus": "ready",
+      "contentHash": "1f04c7423ac8c77902f50195fbba3c9ea9a0e84263dfb0f7c3cd34ef36fc42ca",
+      "rawPath": "data/raw/5e46d8095c945f1ad180b613daed5ea1.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c30c6fabf5c6a46010a8464ceb379f79",
+      "title": "我所“离场电催化己二酸合成技术”通过科技成果评价",
+      "url": "https://www.dicp.ac.cn/xwdt/kyjz/202612/t20261224_8328989.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-24T06:19:30.770Z",
+      "contentStatus": "ready",
+      "contentHash": "b63a75b803befa04a1fe425c5f01cea5b8d3a2a5c5cea914dd6aed3420649a43",
+      "rawPath": "data/raw/c30c6fabf5c6a46010a8464ceb379f79.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "cbab50af39d3caccff30c89073a21f8f",
+      "title": "我所“离场电催化己二酸合成技术”通过科技成果评价",
+      "url": "https://www.dicp.ac.cn/xwdt/ttxw/202612/t20261224_8328990.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-24T06:19:30.155Z",
+      "contentStatus": "ready",
+      "contentHash": "b63a75b803befa04a1fe425c5f01cea5b8d3a2a5c5cea914dd6aed3420649a43",
+      "rawPath": "data/raw/cbab50af39d3caccff30c89073a21f8f.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "995e61b82fbfa6ff126168af715c5cdd",
       "title": "松山湖材料实验室创新样板工厂发展部关于采购2027年度科技成果转化专项法律服务的询比价邀约",
