@@ -1,0 +1,18 @@
+{
+  "id": "4fab33da78714cc20d4d123fce384cd7",
+  "title": "A Sonnet for Another Machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-23T00:00:00.000Z",
+  "crawledAt": "2026-12-24T18:54:32.394Z",
+  "content": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-24T18:54:32.394Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "b69a200bdc28ce38088d1a35840106981d7a22e60c43123282d16a7f90982b83"
+}
