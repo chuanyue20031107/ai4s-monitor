@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T06:21:11.437Z",
-  "pendingCount": 1340,
-  "readyCount": 1340,
+  "updatedAt": "2026-12-25T18:49:20.504Z",
+  "pendingCount": 1344,
+  "readyCount": 1344,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "65cfd0b3ee83faecc30af987c6b2c7b2",
+      "title": "瀚海新酶荣获2026胡润亚欧生命科学新势力奖",
+      "url": "https://www.caclp.com/article/?detail_14464.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-25T18:49:08.893Z",
+      "contentStatus": "ready",
+      "contentHash": "9eb8e7996fdf8cb3d2534fddf66f165f357b018980dccf2e29b005be20321960",
+      "rawPath": "data/raw/65cfd0b3ee83faecc30af987c6b2c7b2.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "6213ae15f222b0efbc39a34e980d4754",
+      "title": "CACLP 2027亮点①｜绿色展装助力低碳办展，提升观展体验",
+      "url": "https://www.caclp.com/article/?detail_14465.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-25T18:49:07.743Z",
+      "contentStatus": "ready",
+      "contentHash": "2c78e60bb0ecb539f9b27ed988395d2a24546760f2f6b50e054d65460c942972",
+      "rawPath": "data/raw/6213ae15f222b0efbc39a34e980d4754.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "f42d47e56ebfccc737acde7208a39ba1",
+      "title": "CACLP 2027亮点②｜出海服务专区全新亮相，与全球买家面对面！",
+      "url": "https://www.caclp.com/article/?detail_14466.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-25T18:49:06.792Z",
+      "contentStatus": "ready",
+      "contentHash": "92f50c8df9474866ba3f903e09ae855a7132153b62dd9554a16c13371d627e22",
+      "rawPath": "data/raw/f42d47e56ebfccc737acde7208a39ba1.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "6ccbff410650c1938f320548668d56af",
       "title": "制造业单项冠军｜激光气体分析仪如何助力PVC生产降本 2026-12-25",
@@ -114,6 +147,17 @@
       "contentStatus": "ready",
       "contentHash": "c6ff41ce5cd998357d30c2324dd0d4cbc0708b7f8ba80db16c89a5973aa0b625",
       "rawPath": "data/raw/43a198a82eb72a5939251fcb9c7a7a6c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "2af8230218e8ee6ace4f231965579285",
+      "title": "Kenneth Hanley Is AIChE’s 2026 Industry Leadership Award Recipient",
+      "url": "https://www.aiche.org/kenneth-hanley-aiches-2026-industry-leadership-award-recipient",
+      "publishedAt": "2026-12-24T18:03:12.000Z",
+      "crawledAt": "2026-12-25T18:49:11.281Z",
+      "contentStatus": "ready",
+      "contentHash": "b1b622abd90700545ce1d30ad82273d7ef8f7c55e30f920f31909f0881dfbd58",
+      "rawPath": "data/raw/2af8230218e8ee6ace4f231965579285.json",
       "lastAnalysisStatus": "pending"
     },
     {

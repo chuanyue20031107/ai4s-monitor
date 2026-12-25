@@ -25,10 +25,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "no_content",
-      "lastCrawlAt": "2026-12-23T13:59:52.818Z",
-      "lastSuccessAt": "2026-12-23T13:59:53.279Z",
+      "lastCrawlAt": "2026-12-25T18:49:13.843Z",
+      "lastSuccessAt": "2026-12-25T18:49:14.648Z",
       "lastDiagnostic": "发现 0 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:52.818Z",
+      "lastCheckAt": "2026-12-25T18:49:13.843Z",
       "lastError": ""
     },
     {
@@ -56,10 +56,10 @@
       "crawlStrategy": "rss",
       "discoveredFeedUrl": "https://www.microsoft.com/en-us/research/feed/",
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:53.242Z",
-      "lastSuccessAt": "2026-12-23T13:59:53.832Z",
+      "lastCrawlAt": "2026-12-25T18:49:14.648Z",
+      "lastSuccessAt": "2026-12-25T18:49:15.204Z",
       "lastDiagnostic": "发现 10 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:53.242Z",
+      "lastCheckAt": "2026-12-25T18:49:14.648Z",
       "lastError": ""
     },
     {
@@ -87,10 +87,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:53.279Z",
-      "lastSuccessAt": "2026-12-23T13:59:56.040Z",
+      "lastCrawlAt": "2026-12-25T18:49:14.664Z",
+      "lastSuccessAt": "2026-12-25T18:49:17.379Z",
       "lastDiagnostic": "发现 8 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:53.279Z",
+      "lastCheckAt": "2026-12-25T18:49:14.664Z",
       "lastError": ""
     },
     {
@@ -109,20 +109,20 @@
       "feedUrl": "https://www.anl.gov/research",
       "priority": "高",
       "notes": "自动化实验重要参访对象",
-      "failureType": "cloudflare_blocked",
-      "repairSuggestion": "diagnose_again",
+      "failureType": "",
+      "repairSuggestion": "",
       "autoRepairAvailable": false,
       "sourceKey": "s01-04",
       "groupName": "海外大厂与研究机构",
       "enabled": true,
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
-      "crawlStatus": "network_error",
-      "lastCrawlAt": "2026-12-23T13:59:53.832Z",
-      "lastSuccessAt": "2026-12-21T15:41:56.503Z",
-      "lastDiagnostic": "采集失败：cloudflare_blocked；网络/超时已按 30 秒、2 分钟重试，HTTP/robots 限制不重试；已进入失败来源队列。",
-      "lastCheckAt": "2026-12-23T13:59:53.832Z",
-      "lastError": "cloudflare_blocked"
+      "crawlStatus": "ok",
+      "lastCrawlAt": "2026-12-25T18:49:15.204Z",
+      "lastSuccessAt": "2026-12-25T18:49:15.229Z",
+      "lastDiagnostic": "发现 1 条候选；本次处理上限 3；正文与分析状态分别记录",
+      "lastCheckAt": "2026-12-25T18:49:15.204Z",
+      "lastError": ""
     },
     {
       "id": "s01-05",
@@ -140,20 +140,20 @@
       "feedUrl": "https://materialsproject.org/",
       "priority": "高",
       "notes": "材料数据与实验平台",
-      "failureType": "cloudflare_blocked",
-      "repairSuggestion": "diagnose_again",
+      "failureType": "",
+      "repairSuggestion": "",
       "autoRepairAvailable": false,
       "sourceKey": "s01-05",
       "groupName": "海外大厂与研究机构",
       "enabled": true,
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
-      "crawlStatus": "network_error",
-      "lastCrawlAt": "2026-12-23T13:59:53.923Z",
-      "lastSuccessAt": "2026-12-21T15:41:56.509Z",
-      "lastDiagnostic": "采集失败：cloudflare_blocked；网络/超时已按 30 秒、2 分钟重试，HTTP/robots 限制不重试；已进入失败来源队列。",
-      "lastCheckAt": "2026-12-23T13:59:53.923Z",
-      "lastError": "cloudflare_blocked"
+      "crawlStatus": "ok",
+      "lastCrawlAt": "2026-12-25T18:49:15.229Z",
+      "lastSuccessAt": "2026-12-25T18:49:15.236Z",
+      "lastDiagnostic": "发现 1 条候选；本次处理上限 3；正文与分析状态分别记录",
+      "lastCheckAt": "2026-12-25T18:49:15.229Z",
+      "lastError": ""
     },
     {
       "id": "s01-06",
@@ -180,10 +180,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:54.090Z",
-      "lastSuccessAt": "2026-12-23T13:59:56.200Z",
+      "lastCrawlAt": "2026-12-25T18:49:15.236Z",
+      "lastSuccessAt": "2026-12-25T18:49:17.031Z",
       "lastDiagnostic": "发现 12 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:54.090Z",
+      "lastCheckAt": "2026-12-25T18:49:15.236Z",
       "lastError": ""
     },
     {
@@ -202,20 +202,20 @@
       "feedUrl": "",
       "priority": "高",
       "notes": "能源材料与高通量实验",
-      "failureType": "dns_error",
-      "repairSuggestion": "diagnose_again",
+      "failureType": "",
+      "repairSuggestion": "",
       "autoRepairAvailable": false,
       "sourceKey": "s01-07",
       "groupName": "海外大厂与研究机构",
       "enabled": true,
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
-      "crawlStatus": "network_error",
-      "lastCrawlAt": "2026-12-23T13:59:55.299Z",
-      "lastSuccessAt": "2026-12-21T15:41:57.124Z",
-      "lastDiagnostic": "采集失败：dns_error；网络/超时已按 30 秒、2 分钟重试，HTTP/robots 限制不重试；已进入失败来源队列。",
-      "lastCheckAt": "2026-12-23T13:59:55.299Z",
-      "lastError": "dns_error"
+      "crawlStatus": "ok",
+      "lastCrawlAt": "2026-12-25T18:49:15.246Z",
+      "lastSuccessAt": "2026-12-25T18:49:15.254Z",
+      "lastDiagnostic": "发现 1 条候选；本次处理上限 3；正文与分析状态分别记录",
+      "lastCheckAt": "2026-12-25T18:49:15.246Z",
+      "lastError": ""
     },
     {
       "id": "s01-08",
@@ -242,10 +242,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:55.800Z",
-      "lastSuccessAt": "2026-12-23T13:59:57.343Z",
+      "lastCrawlAt": "2026-12-25T18:49:15.254Z",
+      "lastSuccessAt": "2026-12-25T18:49:15.464Z",
       "lastDiagnostic": "发现 12 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:55.800Z",
+      "lastCheckAt": "2026-12-25T18:49:15.254Z",
       "lastError": ""
     },
     {
@@ -273,10 +273,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:56.040Z",
-      "lastSuccessAt": "2026-12-23T13:59:58.103Z",
+      "lastCrawlAt": "2026-12-25T18:49:15.464Z",
+      "lastSuccessAt": "2026-12-25T18:49:17.792Z",
       "lastDiagnostic": "发现 12 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:56.040Z",
+      "lastCheckAt": "2026-12-25T18:49:15.464Z",
       "lastError": ""
     },
     {
@@ -304,10 +304,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:56.200Z",
-      "lastSuccessAt": "2026-12-23T13:59:56.615Z",
+      "lastCrawlAt": "2026-12-25T18:49:17.031Z",
+      "lastSuccessAt": "2026-12-25T18:49:17.274Z",
       "lastDiagnostic": "发现 4 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:56.200Z",
+      "lastCheckAt": "2026-12-25T18:49:17.031Z",
       "lastError": ""
     },
     {
@@ -800,10 +800,10 @@
       "crawlStrategy": "sitemap",
       "discoveredFeedUrl": "https://www.isomorphiclabs.com/sitemap.xml",
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:56.615Z",
-      "lastSuccessAt": "2026-12-23T13:59:56.741Z",
+      "lastCrawlAt": "2026-12-25T18:49:17.274Z",
+      "lastSuccessAt": "2026-12-25T18:49:17.428Z",
       "lastDiagnostic": "发现 41 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:56.615Z",
+      "lastCheckAt": "2026-12-25T18:49:17.274Z",
       "lastError": ""
     },
     {
@@ -831,10 +831,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:56.741Z",
-      "lastSuccessAt": "2026-12-23T13:59:57.851Z",
+      "lastCrawlAt": "2026-12-25T18:49:17.379Z",
+      "lastSuccessAt": "2026-12-25T18:49:18.497Z",
       "lastDiagnostic": "发现 12 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:56.741Z",
+      "lastCheckAt": "2026-12-25T18:49:17.379Z",
       "lastError": ""
     },
     {
@@ -862,10 +862,10 @@
       "crawlStrategy": "sitemap",
       "discoveredFeedUrl": "https://insilico.com/sitemap.xml",
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:57.343Z",
-      "lastSuccessAt": "2026-12-23T14:00:00.123Z",
+      "lastCrawlAt": "2026-12-25T18:49:17.428Z",
+      "lastSuccessAt": "2026-12-25T18:49:20.323Z",
       "lastDiagnostic": "发现 57 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:57.343Z",
+      "lastCheckAt": "2026-12-25T18:49:17.428Z",
       "lastError": ""
     },
     {
@@ -893,10 +893,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:57.851Z",
-      "lastSuccessAt": "2026-12-23T13:59:58.730Z",
+      "lastCrawlAt": "2026-12-25T18:49:17.792Z",
+      "lastSuccessAt": "2026-12-25T18:49:18.980Z",
       "lastDiagnostic": "发现 12 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:57.851Z",
+      "lastCheckAt": "2026-12-25T18:49:17.792Z",
       "lastError": ""
     },
     {
@@ -924,10 +924,10 @@
       "crawlStrategy": "sitemap",
       "discoveredFeedUrl": "https://generatebiomedicines.com/sitemap_index.xml",
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:58.103Z",
-      "lastSuccessAt": "2026-12-23T13:59:59.262Z",
+      "lastCrawlAt": "2026-12-25T18:49:18.072Z",
+      "lastSuccessAt": "2026-12-25T18:49:19.221Z",
       "lastDiagnostic": "发现 39 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:58.103Z",
+      "lastCheckAt": "2026-12-25T18:49:18.072Z",
       "lastError": ""
     },
     {
@@ -955,10 +955,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:58.730Z",
-      "lastSuccessAt": "2026-12-23T13:59:58.842Z",
+      "lastCrawlAt": "2026-12-25T18:49:18.497Z",
+      "lastSuccessAt": "2026-12-25T18:49:18.700Z",
       "lastDiagnostic": "发现 2 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:58.730Z",
+      "lastCheckAt": "2026-12-25T18:49:18.497Z",
       "lastError": ""
     },
     {
@@ -1947,10 +1947,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "no_content",
-      "lastCrawlAt": "2026-12-23T13:59:51.722Z",
-      "lastSuccessAt": "2026-12-23T13:59:55.299Z",
+      "lastCrawlAt": "2026-12-25T18:49:12.930Z",
+      "lastSuccessAt": "2026-12-25T18:49:18.072Z",
       "lastDiagnostic": "发现 0 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:51.722Z",
+      "lastCheckAt": "2026-12-25T18:49:12.930Z",
       "lastError": ""
     },
     {
@@ -4303,10 +4303,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "no_content",
-      "lastCrawlAt": "2026-12-23T06:15:17.034Z",
-      "lastSuccessAt": "2026-12-23T06:15:25.437Z",
+      "lastCrawlAt": "2026-12-25T18:49:04.848Z",
+      "lastSuccessAt": "2026-12-25T18:49:10.291Z",
       "lastDiagnostic": "发现 0 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T06:15:17.034Z",
+      "lastCheckAt": "2026-12-25T18:49:04.848Z",
       "lastError": ""
     },
     {
@@ -4325,20 +4325,20 @@
       "feedUrl": "https://www.nmpa.gov.cn/xxgk/ggtg/index.html",
       "priority": "中",
       "notes": "主管层级：国家；采购入口：https://www.ccgp.gov.cn/；监管科学及数据合规",
-      "failureType": "timeout",
-      "repairSuggestion": "diagnose_again",
+      "failureType": "",
+      "repairSuggestion": "",
       "autoRepairAvailable": false,
       "sourceKey": "s08-12",
       "groupName": "政策项目与采购",
       "enabled": true,
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
-      "crawlStatus": "timeout",
-      "lastCrawlAt": "2026-12-23T06:15:25.298Z",
-      "lastSuccessAt": "2026-12-21T05:51:39.394Z",
-      "lastDiagnostic": "采集失败：timeout；网络/超时已按 30 秒、2 分钟重试，HTTP/robots 限制不重试；已进入失败来源队列。",
-      "lastCheckAt": "2026-12-23T06:15:25.298Z",
-      "lastError": "timeout"
+      "crawlStatus": "ok",
+      "lastCrawlAt": "2026-12-25T18:49:04.854Z",
+      "lastSuccessAt": "2026-12-25T18:49:05.803Z",
+      "lastDiagnostic": "发现 1 条候选；本次处理上限 3；正文与分析状态分别记录",
+      "lastCheckAt": "2026-12-25T18:49:04.854Z",
+      "lastError": ""
     },
     {
       "id": "s10-01",
@@ -4768,10 +4768,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "no_content",
-      "lastCrawlAt": "2026-12-23T06:15:25.437Z",
-      "lastSuccessAt": "2026-12-23T06:15:29.699Z",
+      "lastCrawlAt": "2026-12-25T18:49:04.855Z",
+      "lastSuccessAt": "2026-12-25T18:49:08.419Z",
       "lastDiagnostic": "发现 0 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T06:15:25.437Z",
+      "lastCheckAt": "2026-12-25T18:49:04.855Z",
       "lastError": ""
     },
     {
@@ -4799,10 +4799,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T06:15:29.699Z",
-      "lastSuccessAt": "2026-12-23T06:15:32.783Z",
+      "lastCrawlAt": "2026-12-25T18:49:04.855Z",
+      "lastSuccessAt": "2026-12-25T18:49:09.795Z",
       "lastDiagnostic": "发现 12 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T06:15:29.699Z",
+      "lastCheckAt": "2026-12-25T18:49:04.855Z",
       "lastError": ""
     },
     {
@@ -4830,10 +4830,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:46.101Z",
-      "lastSuccessAt": "2026-12-23T13:59:49.963Z",
+      "lastCrawlAt": "2026-12-25T18:49:05.803Z",
+      "lastSuccessAt": "2026-12-25T18:49:09.219Z",
       "lastDiagnostic": "发现 6 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:46.101Z",
+      "lastCheckAt": "2026-12-25T18:49:05.803Z",
       "lastError": ""
     },
     {
@@ -4861,10 +4861,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "no_content",
-      "lastCrawlAt": "2026-12-23T13:59:46.109Z",
-      "lastSuccessAt": "2026-12-23T13:59:47.213Z",
+      "lastCrawlAt": "2026-12-25T18:49:08.419Z",
+      "lastSuccessAt": "2026-12-25T18:49:09.074Z",
       "lastDiagnostic": "发现 0 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:46.109Z",
+      "lastCheckAt": "2026-12-25T18:49:08.419Z",
       "lastError": ""
     },
     {
@@ -4892,10 +4892,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:46.109Z",
-      "lastSuccessAt": "2026-12-23T13:59:50.025Z",
+      "lastCrawlAt": "2026-12-25T18:49:09.074Z",
+      "lastSuccessAt": "2026-12-25T18:49:12.708Z",
       "lastDiagnostic": "发现 12 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:46.109Z",
+      "lastCheckAt": "2026-12-25T18:49:09.074Z",
       "lastError": ""
     },
     {
@@ -4923,10 +4923,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "no_content",
-      "lastCrawlAt": "2026-12-23T13:59:46.109Z",
-      "lastSuccessAt": "2026-12-23T13:59:48.186Z",
+      "lastCrawlAt": "2026-12-25T18:49:09.219Z",
+      "lastSuccessAt": "2026-12-25T18:49:10.895Z",
       "lastDiagnostic": "发现 0 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:46.109Z",
+      "lastCheckAt": "2026-12-25T18:49:09.219Z",
       "lastError": ""
     },
     {
@@ -4945,20 +4945,20 @@
       "feedUrl": "https://www.zgcforum.com.cn/",
       "priority": "中",
       "notes": "政策、科研和产业合作",
-      "failureType": "network_error",
-      "repairSuggestion": "diagnose_again",
+      "failureType": "",
+      "repairSuggestion": "",
       "autoRepairAvailable": false,
       "sourceKey": "s10-20",
       "groupName": "国内学会与学术活动",
       "enabled": true,
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
-      "crawlStatus": "network_error",
-      "lastCrawlAt": "2026-12-23T13:59:47.213Z",
-      "lastSuccessAt": "2026-12-21T15:41:53.218Z",
-      "lastDiagnostic": "采集失败：network_error；网络/超时已按 30 秒、2 分钟重试，HTTP/robots 限制不重试；已进入失败来源队列。",
-      "lastCheckAt": "2026-12-23T13:59:47.213Z",
-      "lastError": "network_error"
+      "crawlStatus": "ok",
+      "lastCrawlAt": "2026-12-25T18:49:09.795Z",
+      "lastSuccessAt": "2026-12-25T18:49:09.886Z",
+      "lastDiagnostic": "发现 1 条候选；本次处理上限 3；正文与分析状态分别记录",
+      "lastCheckAt": "2026-12-25T18:49:09.795Z",
+      "lastError": ""
     },
     {
       "id": "s10-21",
@@ -4985,10 +4985,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:48.186Z",
-      "lastSuccessAt": "2026-12-23T13:59:49.607Z",
+      "lastCrawlAt": "2026-12-25T18:49:09.886Z",
+      "lastSuccessAt": "2026-12-25T18:49:11.371Z",
       "lastDiagnostic": "发现 1 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:48.186Z",
+      "lastCheckAt": "2026-12-25T18:49:09.886Z",
       "lastError": ""
     },
     {
@@ -5450,10 +5450,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:49.607Z",
-      "lastSuccessAt": "2026-12-23T13:59:49.857Z",
+      "lastCrawlAt": "2026-12-25T18:49:10.291Z",
+      "lastSuccessAt": "2026-12-25T18:49:10.558Z",
       "lastDiagnostic": "发现 12 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:49.607Z",
+      "lastCheckAt": "2026-12-25T18:49:10.291Z",
       "lastError": ""
     },
     {
@@ -5481,10 +5481,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:49.857Z",
-      "lastSuccessAt": "2026-12-23T13:59:50.345Z",
+      "lastCrawlAt": "2026-12-25T18:49:10.558Z",
+      "lastSuccessAt": "2026-12-25T18:49:10.980Z",
       "lastDiagnostic": "发现 2 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:49.857Z",
+      "lastCheckAt": "2026-12-25T18:49:10.558Z",
       "lastError": ""
     },
     {
@@ -5512,10 +5512,10 @@
       "crawlStrategy": "rss",
       "discoveredFeedUrl": "https://www.aiche.org/rss.xml",
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:49.963Z",
-      "lastSuccessAt": "2026-12-23T13:59:50.218Z",
+      "lastCrawlAt": "2026-12-25T18:49:10.895Z",
+      "lastSuccessAt": "2026-12-25T18:49:11.282Z",
       "lastDiagnostic": "发现 10 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:49.963Z",
+      "lastCheckAt": "2026-12-25T18:49:10.895Z",
       "lastError": ""
     },
     {
@@ -5543,10 +5543,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:50.025Z",
-      "lastSuccessAt": "2026-12-23T13:59:50.579Z",
+      "lastCrawlAt": "2026-12-25T18:49:10.980Z",
+      "lastSuccessAt": "2026-12-25T18:49:11.503Z",
       "lastDiagnostic": "发现 3 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:50.025Z",
+      "lastCheckAt": "2026-12-25T18:49:10.980Z",
       "lastError": ""
     },
     {
@@ -5574,10 +5574,10 @@
       "crawlStrategy": "sitemap",
       "discoveredFeedUrl": "https://analytica.de/sitemap.xml",
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:50.218Z",
-      "lastSuccessAt": "2026-12-23T13:59:52.818Z",
+      "lastCrawlAt": "2026-12-25T18:49:11.282Z",
+      "lastSuccessAt": "2026-12-25T18:49:13.843Z",
       "lastDiagnostic": "发现 7 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:50.218Z",
+      "lastCheckAt": "2026-12-25T18:49:11.282Z",
       "lastError": ""
     },
     {
@@ -5605,10 +5605,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:50.345Z",
-      "lastSuccessAt": "2026-12-23T13:59:50.559Z",
+      "lastCrawlAt": "2026-12-25T18:49:11.371Z",
+      "lastSuccessAt": "2026-12-25T18:49:11.598Z",
       "lastDiagnostic": "发现 3 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:50.345Z",
+      "lastCheckAt": "2026-12-25T18:49:11.371Z",
       "lastError": ""
     },
     {
@@ -5636,10 +5636,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:50.559Z",
-      "lastSuccessAt": "2026-12-23T13:59:51.722Z",
+      "lastCrawlAt": "2026-12-25T18:49:11.503Z",
+      "lastSuccessAt": "2026-12-25T18:49:12.930Z",
       "lastDiagnostic": "发现 12 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:50.559Z",
+      "lastCheckAt": "2026-12-25T18:49:11.503Z",
       "lastError": ""
     },
     {
@@ -5667,10 +5667,10 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:50.579Z",
-      "lastSuccessAt": "2026-12-23T13:59:50.833Z",
-      "lastDiagnostic": "发现 1 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:50.579Z",
+      "lastCrawlAt": "2026-12-25T18:49:11.598Z",
+      "lastSuccessAt": "2026-12-25T18:49:14.664Z",
+      "lastDiagnostic": "发现 12 条候选；本次处理上限 3；正文与分析状态分别记录",
+      "lastCheckAt": "2026-12-25T18:49:11.598Z",
       "lastError": ""
     },
     {
@@ -5698,12 +5698,12 @@
       "crawlStrategy": "auto",
       "discoveredFeedUrl": null,
       "crawlStatus": "ok",
-      "lastCrawlAt": "2026-12-23T13:59:50.833Z",
-      "lastSuccessAt": "2026-12-23T13:59:53.242Z",
+      "lastCrawlAt": "2026-12-25T18:49:12.708Z",
+      "lastSuccessAt": "2026-12-25T18:49:15.246Z",
       "lastDiagnostic": "发现 1 条候选；本次处理上限 3；正文与分析状态分别记录",
-      "lastCheckAt": "2026-12-23T13:59:50.833Z",
+      "lastCheckAt": "2026-12-25T18:49:12.708Z",
       "lastError": ""
     }
   ],
-  "updatedAt": "2026-12-25T06:21:11.228Z"
+  "updatedAt": "2026-12-25T18:49:20.323Z"
 }

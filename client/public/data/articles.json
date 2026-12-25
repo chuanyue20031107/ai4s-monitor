@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "2af8230218e8ee6ace4f231965579285",
+      "title": "Kenneth Hanley Is AIChE’s 2026 Industry Leadership Award Recipient",
+      "sourceKey": "s11-17",
+      "sourceName": "AIChE Annual Meeting",
+      "sourceType": "国际学术会议",
+      "category": "",
+      "publishedAt": "2026-12-24T18:03:12.000Z",
+      "crawledAt": "2026-12-25T18:49:11.281Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.aiche.org/kenneth-hanley-aiches-2026-industry-leadership-award-recipient",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "65cfd0b3ee83faecc30af987c6b2c7b2",
+      "title": "瀚海新酶荣获2026胡润亚欧生命科学新势力奖",
+      "sourceKey": "s10-15",
+      "sourceName": "CACLP中国国际检验医学暨输血仪器试剂博览会",
+      "sourceType": "行业展会/会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-25T18:49:08.893Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.caclp.com/article/?detail_14464.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "6213ae15f222b0efbc39a34e980d4754",
+      "title": "CACLP 2027亮点①｜绿色展装助力低碳办展，提升观展体验",
+      "sourceKey": "s10-15",
+      "sourceName": "CACLP中国国际检验医学暨输血仪器试剂博览会",
+      "sourceType": "行业展会/会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-25T18:49:07.743Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.caclp.com/article/?detail_14465.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "f42d47e56ebfccc737acde7208a39ba1",
+      "title": "CACLP 2027亮点②｜出海服务专区全新亮相，与全球买家面对面！",
+      "sourceKey": "s10-15",
+      "sourceName": "CACLP中国国际检验医学暨输血仪器试剂博览会",
+      "sourceType": "行业展会/会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-25T18:49:06.792Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.caclp.com/article/?detail_14466.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "6ccbff410650c1938f320548668d56af",
       "title": "制造业单项冠军｜激光气体分析仪如何助力PVC生产降本 2026-12-25",
       "sourceKey": "s04-09",
@@ -29721,5 +29793,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-25T06:21:11.437Z"
+  "updatedAt": "2026-12-25T18:49:20.504Z"
 }
