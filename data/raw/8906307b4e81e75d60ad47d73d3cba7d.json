@@ -1,0 +1,18 @@
+{
+  "id": "8906307b4e81e75d60ad47d73d3cba7d",
+  "title": "| SandboxAQ",
+  "url": "https://www.sandboxaq.com/press/sandboxaq-coo-says-ai-is-fast-tracking-post-quantum-cryptography",
+  "sourceKey": "s02-25",
+  "sourceName": "SandboxAQ",
+  "sourceType": "AI/量子技术公司",
+  "publishedAt": null,
+  "crawledAt": "2026-12-25T06:20:47.954Z",
+  "content": "AI models grounded in physics and chemistry that simulate molecules, materials and markets before anything is made or traded. Quantum sensors and AI that read magnetic fields, from the Earth’s crust to the human heart. Software for running AI agents from any vendor alongside the people they work with. Find and replace the cryptography that quantum computers will break, before the deadlines. SandboxAQ builds AI for the physical world, grounded in physics, chemistry and biology.",
+  "contentStatus": "ready",
+  "extractionMethod": "paragraph-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-25T06:20:47.954Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "2413930ca4482f937e4954c2704f561f1ef2fd6e9009b24d1eac4cd17373e6f2"
+}

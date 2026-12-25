@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "id": "6ccbff410650c1938f320548668d56af",
+      "title": "制造业单项冠军｜激光气体分析仪如何助力PVC生产降本 2026-12-25",
+      "sourceKey": "s04-09",
+      "sourceName": "聚光科技 FPI",
+      "sourceType": "科学仪器企业",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-25T06:21:04.211Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.fpi-inc.com/news_cont_48473.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "37fd3eca6ed6c613eee281d80f6ccc27",
+      "title": "SandboxAQ Publishes Scientific and Technical Milestones for Quantitative Methods | SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-25T06:20:48.003Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/press/sandboxaq-publishes-scientific-and-technical-milestones-for-quantitative-methods",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "db24310e02b82fc3e09357a805b0745c",
+      "title": "| SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-25T06:20:47.981Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/press/bitcoin-plummets-as-experts-warn-window-is-closing-to-adopt-post-quantum-standards",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "8906307b4e81e75d60ad47d73d3cba7d",
+      "title": "| SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-25T06:20:47.954Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/press/sandboxaq-coo-says-ai-is-fast-tracking-post-quantum-cryptography",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "d0e51ff6399fb4c4ab9bcbaca43cf0d8",
+      "title": "Event Report: AI Security and Privacy Team Seminar (December 9, 2026)",
+      "sourceKey": "s01-22",
+      "sourceName": "RIKEN Center for Advanced Intelligence Project",
+      "sourceType": "国家研究机构",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-25T06:20:45.987Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://aip.riken.jp/news/ai-security-and-privacy-team-seminar-2026-12-9/",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "1d4b613bc9b3eb712dad43a1f779742e",
       "title": "Read more",
       "sourceKey": "s01-20",
@@ -29631,5 +29721,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-24T18:57:04.000Z"
+  "updatedAt": "2026-12-25T06:21:11.437Z"
 }
