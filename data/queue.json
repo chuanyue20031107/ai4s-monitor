@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T13:22:16.961Z",
-  "pendingCount": 1349,
-  "readyCount": 1349,
+  "updatedAt": "2026-12-26T22:03:29.049Z",
+  "pendingCount": 1355,
+  "readyCount": 1355,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "6fd2f4903e46615b89d82bfb9a023f10",
+      "title": "• 中国人工智能学会神经网络与计算智能专业委员会2026年度学术论坛在武汉举行 2026-12-23",
+      "url": "https://www.caai.cn/site/content/11796.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-26T22:00:51.810Z",
+      "contentStatus": "ready",
+      "contentHash": "4d60d3e57e04ca1918b5329b41a4ab9fe0232ce3cb1176a0873e7331cfd79996",
+      "rawPath": "data/raw/6fd2f4903e46615b89d82bfb9a023f10.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "6394f353ce1a86e1713dad95af59d7e3",
+      "title": "• 2026中国人工智能教育教学大会暨中国人工智能院长与名师论坛在杭州举办 2026-12-23",
+      "url": "https://www.caai.cn/site/content/11797.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-26T22:00:51.500Z",
+      "contentStatus": "ready",
+      "contentHash": "d0f9dae02247d41b07cc9da75073bacf0c72debf56bf3fadc912295ae2f10e6b",
+      "rawPath": "data/raw/6394f353ce1a86e1713dad95af59d7e3.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "663a88431a146f193090388a552e69fd",
+      "title": "• 2026中国人工智能教育教学大会暨中国人工智能院长与名师论坛在杭州举办 2026-12-23",
+      "url": "https://www.caai.cn/site/content/11799.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-26T22:00:51.189Z",
+      "contentStatus": "ready",
+      "contentHash": "d0f9dae02247d41b07cc9da75073bacf0c72debf56bf3fadc912295ae2f10e6b",
+      "rawPath": "data/raw/663a88431a146f193090388a552e69fd.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "a2496a99a94a2afd45eeaa44beecc5e7",
       "title": "研究揭示呼肠孤病毒通过降解应激颗粒进行免疫逃逸新机制",
@@ -755,6 +788,17 @@
       "lastAnalysisStatus": "pending"
     },
     {
+      "id": "446ffdd3202a17c57ae8693bda3e6d6d",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "crawledAt": "2026-12-26T22:01:24.623Z",
+      "contentStatus": "ready",
+      "contentHash": "aaa4dadc28b8bca1fea49911d36c1a64d72282eb951ec54a2b85419e2c49693a",
+      "rawPath": "data/raw/446ffdd3202a17c57ae8693bda3e6d6d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
       "id": "5af1dbd96977343f71fd95fbb78d9165",
       "title": "SandboxAQ Contributes to OpenFold Consortium’s Newly Released OpenFold3 Model | SandboxAQ",
       "url": "https://www.sandboxaq.com/press/sandboxaq-contributes-to-openfold-consortiums-newly-released-openfold3-model",
@@ -785,6 +829,28 @@
       "contentStatus": "ready",
       "contentHash": "0c727786a5b9689ffb6feb6863c53ba2fa37c91409d69a2e833ab6b612c83334",
       "rawPath": "data/raw/d2276db4ab158a57dd7fa13104e7e7d0.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "7686e777aa8296aa1571d7e93b061b4f",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "crawledAt": "2026-12-26T22:01:24.623Z",
+      "contentStatus": "ready",
+      "contentHash": "d246e9fa7c15cf79a27706a21fc2284a9a54096614f2184131f3b29a278101bc",
+      "rawPath": "data/raw/7686e777aa8296aa1571d7e93b061b4f.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "8d12fe1fc95325c9ac779a82c7bd648a",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "crawledAt": "2026-12-26T22:01:24.623Z",
+      "contentStatus": "ready",
+      "contentHash": "9d6f1195b34805c45cbb98dadce2bc1973b00d3642b3ee4e39747de92d8caa29",
+      "rawPath": "data/raw/8d12fe1fc95325c9ac779a82c7bd648a.json",
       "lastAnalysisStatus": "pending"
     },
     {

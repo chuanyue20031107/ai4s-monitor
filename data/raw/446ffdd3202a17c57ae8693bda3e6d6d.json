@@ -1,0 +1,18 @@
+{
+  "id": "446ffdd3202a17c57ae8693bda3e6d6d",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "sourceKey": "s01-14",
+  "sourceName": "OpenAI",
+  "sourceType": "科技大厂研究机构",
+  "publishedAt": "2026-12-21T06:00:00.000Z",
+  "crawledAt": "2026-12-26T22:01:24.623Z",
+  "content": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+  "contentStatus": "ready",
+  "extractionMethod": "feed-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-26T22:01:24.623Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "aaa4dadc28b8bca1fea49911d36c1a64d72282eb951ec54a2b85419e2c49693a"
+}
