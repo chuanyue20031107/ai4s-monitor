@@ -1,11 +1,33 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T18:49:20.504Z",
-  "pendingCount": 1344,
-  "readyCount": 1344,
+  "updatedAt": "2026-12-26T06:11:43.332Z",
+  "pendingCount": 1346,
+  "readyCount": 1346,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "7a2d5fb566e75e6def178bbc49857e92",
+      "title": "关于召开“2027年度国家自然科学基金申报工...",
+      "url": "https://www.ustc.edu.cn/info/1362/26331.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-26T06:08:40.420Z",
+      "contentStatus": "ready",
+      "contentHash": "db11251acdc6c1507bf6fc33d5a26ccc0532ab2b2a3b1be31069f51407553dc6",
+      "rawPath": "data/raw/7a2d5fb566e75e6def178bbc49857e92.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e0c3a77d13bc3a2b71959ad07b79607f",
+      "title": "关于开展2027年新春“写春联，送祝福”活动...",
+      "url": "https://www.ustc.edu.cn/info/1366/26332.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-26T06:08:40.170Z",
+      "contentStatus": "ready",
+      "contentHash": "0497ea0e403b27d12cf418aef81b2f16247410366adcc08e309ddee90cefda33",
+      "rawPath": "data/raw/e0c3a77d13bc3a2b71959ad07b79607f.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "65cfd0b3ee83faecc30af987c6b2c7b2",
       "title": "瀚海新酶荣获2026胡润亚欧生命科学新势力奖",

@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "7a2d5fb566e75e6def178bbc49857e92",
+      "title": "关于召开“2027年度国家自然科学基金申报工...",
+      "sourceKey": "s05-02",
+      "sourceName": "中国科大机器人化学家实验室",
+      "sourceType": "自主实验室与平台",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-26T06:08:40.420Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.ustc.edu.cn/info/1362/26331.htm",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "e0c3a77d13bc3a2b71959ad07b79607f",
+      "title": "关于开展2027年新春“写春联，送祝福”活动...",
+      "sourceKey": "s05-02",
+      "sourceName": "中国科大机器人化学家实验室",
+      "sourceType": "自主实验室与平台",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-26T06:08:40.170Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.ustc.edu.cn/info/1366/26332.htm",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "2af8230218e8ee6ace4f231965579285",
       "title": "Kenneth Hanley Is AIChE’s 2026 Industry Leadership Award Recipient",
       "sourceKey": "s11-17",
@@ -29793,5 +29829,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-25T18:49:20.504Z"
+  "updatedAt": "2026-12-26T06:11:43.332Z"
 }
