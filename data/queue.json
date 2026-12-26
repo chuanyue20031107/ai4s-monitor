@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T06:11:43.332Z",
-  "pendingCount": 1346,
-  "readyCount": 1346,
+  "updatedAt": "2026-12-26T13:22:16.961Z",
+  "pendingCount": 1349,
+  "readyCount": 1349,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "a2496a99a94a2afd45eeaa44beecc5e7",
+      "title": "研究揭示呼肠孤病毒通过降解应激颗粒进行免疫逃逸新机制",
+      "url": "https://www.cas.cn/syky/202612/t20261214_5126409.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-26T13:22:15.675Z",
+      "contentStatus": "ready",
+      "contentHash": "561877faa9eaef3f3fdada4c3f4f0c48f473e468f118c6888d9d68f0cde42f94",
+      "rawPath": "data/raw/a2496a99a94a2afd45eeaa44beecc5e7.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "fa1ab9ab30b85ac5c78ec46ec037788a",
+      "title": "科研人员提出多模态表征泛化学习方法",
+      "url": "https://www.cas.cn/syky/202612/t20261225_5127397.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-26T13:22:15.168Z",
+      "contentStatus": "ready",
+      "contentHash": "dbb3e22f9ec5f1cd52da2909658cdda2b17e94d9bb6332088d37461a0ae6557e",
+      "rawPath": "data/raw/fa1ab9ab30b85ac5c78ec46ec037788a.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "fe77100cc0852d5eb2c0aad0762bda12",
+      "title": "电介质电容器研究获进展",
+      "url": "https://www.cas.cn/syky/202612/t20261224_5127264.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-26T13:22:14.656Z",
+      "contentStatus": "ready",
+      "contentHash": "2732d34499fe256b9d2a6b0ac7d2bc34094f6630c0a877d76ba39ecb8689aae4",
+      "rawPath": "data/raw/fe77100cc0852d5eb2c0aad0762bda12.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "7a2d5fb566e75e6def178bbc49857e92",
       "title": "关于召开“2027年度国家自然科学基金申报工...",
