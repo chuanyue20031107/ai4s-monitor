@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T22:03:29.049Z",
-  "pendingCount": 1355,
-  "readyCount": 1355,
+  "updatedAt": "2026-12-27T13:36:18.288Z",
+  "pendingCount": 1358,
+  "readyCount": 1358,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "0ec240abd41fde9b1730d8749ad25f99",
+      "title": "White House PQC Executive Order Signals New Security Era | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-supports-white-house-executive-order-as-post-quantum-cryptography-moves-to-implementation-for-national-security",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T13:32:07.289Z",
+      "contentStatus": "ready",
+      "contentHash": "5ff56d2c00a103c614a2901f8bae3582283da2a36dd0f6a16e6899fcd5a17c48",
+      "rawPath": "data/raw/0ec240abd41fde9b1730d8749ad25f99.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "f03c70e8a24c2c5aaed6c0081ce8f6ec",
+      "title": "SandboxAQ Launches AQAffinity for OpenFold3 Drug Discovery | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-supercharges-openfold3-with-aqaffinity-high-speed-structure-free-drug-potency-prediction",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T13:32:07.265Z",
+      "contentStatus": "ready",
+      "contentHash": "bdcd38dcb7b3c272978aa484b5059d2c5822261a66e1b442f07f4a04c6b1ce1b",
+      "rawPath": "data/raw/f03c70e8a24c2c5aaed6c0081ce8f6ec.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e3ef32c4654022c8b697333d3fea3faa",
+      "title": "SandboxAQ Releases AQCat25 Dataset, Accelerating Next-Generation Catalysis and Materials Discovery with AI | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-releases-aqcat25-dataset-accelerating-next-generation-catalysis-and-materials-discovery-with-ai",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T13:32:07.232Z",
+      "contentStatus": "ready",
+      "contentHash": "bdf55db187ba7992d5b7677a2de381b81b43308d8e4a8517c5c97bae574a052e",
+      "rawPath": "data/raw/e3ef32c4654022c8b697333d3fea3faa.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "6fd2f4903e46615b89d82bfb9a023f10",
       "title": "• 中国人工智能学会神经网络与计算智能专业委员会2026年度学术论坛在武汉举行 2026-12-23",

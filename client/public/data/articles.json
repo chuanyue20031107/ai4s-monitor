@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "0ec240abd41fde9b1730d8749ad25f99",
+      "title": "White House PQC Executive Order Signals New Security Era | SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T13:32:07.289Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/press/sandboxaq-supports-white-house-executive-order-as-post-quantum-cryptography-moves-to-implementation-for-national-security",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "f03c70e8a24c2c5aaed6c0081ce8f6ec",
+      "title": "SandboxAQ Launches AQAffinity for OpenFold3 Drug Discovery | SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T13:32:07.265Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/press/sandboxaq-supercharges-openfold3-with-aqaffinity-high-speed-structure-free-drug-potency-prediction",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "e3ef32c4654022c8b697333d3fea3faa",
+      "title": "SandboxAQ Releases AQCat25 Dataset, Accelerating Next-Generation Catalysis and Materials Discovery with AI | SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T13:32:07.232Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/press/sandboxaq-releases-aqcat25-dataset-accelerating-next-generation-catalysis-and-materials-discovery-with-ai",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "446ffdd3202a17c57ae8693bda3e6d6d",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "sourceKey": "s01-14",
@@ -29991,5 +30045,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-26T22:03:29.049Z"
+  "updatedAt": "2026-12-27T13:36:18.288Z"
 }
