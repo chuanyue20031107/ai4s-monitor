@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T13:36:18.288Z",
-  "pendingCount": 1358,
-  "readyCount": 1358,
+  "updatedAt": "2026-12-27T22:29:21.508Z",
+  "pendingCount": 1361,
+  "readyCount": 1361,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "ae4fa149bd43c1d682bcb579cb4c7f64",
+      "title": "迪瑞全自动生化分析仪荣获金桥奖项目二等奖",
+      "url": "https://www.caclp.com/article/?detail_14461.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T22:26:46.013Z",
+      "contentStatus": "ready",
+      "contentHash": "9bd49f43713b9390fc25ef35be57b0420a5849ca6e735a47231e947a3bfbafd4",
+      "rawPath": "data/raw/ae4fa149bd43c1d682bcb579cb4c7f64.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "47ab9f599a415f13f77083aec38ad8e8",
+      "title": "亚辉龙神经疾病领域又添一证",
+      "url": "https://www.caclp.com/article/?detail_14462.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T22:26:45.066Z",
+      "contentStatus": "ready",
+      "contentHash": "c87a0a726dbbb9295371f24c88334b907da42e269595a771cb9ec08b8b6a75fe",
+      "rawPath": "data/raw/47ab9f599a415f13f77083aec38ad8e8.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "4ba86d610fd563e5453dcde56349937e",
+      "title": "美康生物IVD智能工厂，入选工信部卓越级名单！",
+      "url": "https://www.caclp.com/article/?detail_14463.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T22:26:43.981Z",
+      "contentStatus": "ready",
+      "contentHash": "65c1b392459872988f1f0acc261c2a57a2651fe033632f2cf77732d601733def",
+      "rawPath": "data/raw/4ba86d610fd563e5453dcde56349937e.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "0ec240abd41fde9b1730d8749ad25f99",
       "title": "White House PQC Executive Order Signals New Security Era | SandboxAQ",

@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "ae4fa149bd43c1d682bcb579cb4c7f64",
+      "title": "迪瑞全自动生化分析仪荣获金桥奖项目二等奖",
+      "sourceKey": "s10-15",
+      "sourceName": "CACLP中国国际检验医学暨输血仪器试剂博览会",
+      "sourceType": "行业展会/会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T22:26:46.013Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.caclp.com/article/?detail_14461.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "47ab9f599a415f13f77083aec38ad8e8",
+      "title": "亚辉龙神经疾病领域又添一证",
+      "sourceKey": "s10-15",
+      "sourceName": "CACLP中国国际检验医学暨输血仪器试剂博览会",
+      "sourceType": "行业展会/会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T22:26:45.066Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.caclp.com/article/?detail_14462.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "4ba86d610fd563e5453dcde56349937e",
+      "title": "美康生物IVD智能工厂，入选工信部卓越级名单！",
+      "sourceKey": "s10-15",
+      "sourceName": "CACLP中国国际检验医学暨输血仪器试剂博览会",
+      "sourceType": "行业展会/会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-27T22:26:43.981Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.caclp.com/article/?detail_14463.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "0ec240abd41fde9b1730d8749ad25f99",
       "title": "White House PQC Executive Order Signals New Security Era | SandboxAQ",
       "sourceKey": "s02-25",
@@ -30045,5 +30099,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-27T13:36:18.288Z"
+  "updatedAt": "2026-12-27T22:29:21.508Z"
 }
