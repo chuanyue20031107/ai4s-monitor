@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "cba6c4b7-41bd-4f79-aa6d-5996efc06039",
+      "taskType": "来源抓取",
+      "status": "failed",
+      "processed": 36,
+      "succeeded": 31,
+      "failed": 5,
+      "inserted": 1,
+      "enriched": 0,
+      "detail": "来源 36：成功 31，失败 5；新增 1，补正文 0；未进行 AI 分析",
+      "failureReason": "部分来源失败，已保留其他成功结果",
+      "startedAt": "2026-12-28T06:52:12.416Z",
+      "finishedAt": "2026-12-28T06:56:01.861Z"
+    },
+    {
       "id": "7f911162-3573-4698-b26a-e5802d90983b",
       "taskType": "来源抓取",
       "status": "failed",
@@ -4125,19 +4139,7 @@
       "failureReason": "",
       "startedAt": "2026-09-18T01:28:26.283Z",
       "finishedAt": "2026-09-18T01:28:26.283Z"
-    },
-    {
-      "id": "analysis:2026-09-18T01-27-41-641Z-full-007-df6006c4.json",
-      "taskType": "AI 分析",
-      "status": "success",
-      "processed": 20,
-      "succeeded": 4,
-      "failed": 1,
-      "detail": "ChatGPT 提交，结构及来源摘录校验通过；不等于自动核实全部语义",
-      "failureReason": "",
-      "startedAt": "2026-09-18T01:27:41.641Z",
-      "finishedAt": "2026-09-18T01:27:41.641Z"
     }
   ],
-  "updatedAt": "2026-12-27T22:29:21.508Z"
+  "updatedAt": "2026-12-28T06:56:02.069Z"
 }

@@ -1,11 +1,22 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T22:29:21.508Z",
-  "pendingCount": 1361,
-  "readyCount": 1361,
+  "updatedAt": "2026-12-28T06:56:02.069Z",
+  "pendingCount": 1362,
+  "readyCount": 1362,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "3fcf30bf3611a08cec3e34a4c146a2f0",
+      "title": "关于2027年寒假放假和做好寒假春节期间有关...",
+      "url": "https://www.ustc.edu.cn/info/1364/26338.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-28T06:52:32.293Z",
+      "contentStatus": "ready",
+      "contentHash": "6516ecfad8335a61148b6a612ae75158e702963a13c5c7ff14386067ff4d2cf4",
+      "rawPath": "data/raw/3fcf30bf3611a08cec3e34a4c146a2f0.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "ae4fa149bd43c1d682bcb579cb4c7f64",
       "title": "迪瑞全自动生化分析仪荣获金桥奖项目二等奖",
