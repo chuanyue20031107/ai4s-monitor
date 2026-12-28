@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "e572245c2fc9b95d92c4f75680197300",
+      "title": "我所发展氢化物催化剂用于腈选择性加氢反应",
+      "sourceKey": "s05-19",
+      "sourceName": "中科院大连化物所高通量实验与催化平台",
+      "sourceType": "自主实验室与平台",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-28T22:38:49.427Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.dicp.ac.cn/xwdt/kyjz/202612/t20261228_8330477.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "3fcf30bf3611a08cec3e34a4c146a2f0",
       "title": "关于2027年寒假放假和做好寒假春节期间有关...",
       "sourceKey": "s05-02",
@@ -30117,5 +30135,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-28T06:56:02.069Z"
+  "updatedAt": "2026-12-28T22:47:11.010Z"
 }

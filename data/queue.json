@@ -1,11 +1,22 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T06:56:02.069Z",
-  "pendingCount": 1362,
-  "readyCount": 1362,
+  "updatedAt": "2026-12-28T22:47:11.010Z",
+  "pendingCount": 1363,
+  "readyCount": 1363,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "e572245c2fc9b95d92c4f75680197300",
+      "title": "我所发展氢化物催化剂用于腈选择性加氢反应",
+      "url": "https://www.dicp.ac.cn/xwdt/kyjz/202612/t20261228_8330477.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-28T22:38:49.427Z",
+      "contentStatus": "ready",
+      "contentHash": "87e61cf5e17125305bf678e5b4e906762409ae97ef7cb197245b10056c74a129",
+      "rawPath": "data/raw/e572245c2fc9b95d92c4f75680197300.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "3fcf30bf3611a08cec3e34a4c146a2f0",
       "title": "关于2027年寒假放假和做好寒假春节期间有关...",
