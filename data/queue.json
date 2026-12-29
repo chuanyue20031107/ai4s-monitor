@@ -1,11 +1,77 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T22:47:11.010Z",
-  "pendingCount": 1363,
-  "readyCount": 1363,
+  "updatedAt": "2026-12-29T07:26:26.017Z",
+  "pendingCount": 1369,
+  "readyCount": 1369,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "0068b7bdda564d8cc1b23613b0739f2c",
+      "title": "• 中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议 2026-12-22",
+      "url": "https://www.caai.cn/site/content/11794.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T07:20:41.508Z",
+      "contentStatus": "ready",
+      "contentHash": "a7178a96d476064fc35399e5b5e7db7f9766b197786e897173c7907e96f87b3e",
+      "rawPath": "data/raw/0068b7bdda564d8cc1b23613b0739f2c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "4a819207e93ed6cfcd689f1e931b7fda",
+      "title": "习近平对全国老干部工作作出重要指示 习近平对全国老干部工作作出重要指示强调 强化政治引领管理监督激励关怀 努力让广大老干部生活幸福老有所为 蔡奇出席全国老干部工作先进集体和先进个人表彰大会并讲话 新华社北京12月23日电 全国老干部工作先进集体和先进个人表彰大会23日在京召开。中共中央总书记、国家主席、中央",
+      "url": "https://www.caai.cn/site/content/11793.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T07:20:41.238Z",
+      "contentStatus": "ready",
+      "contentHash": "e6fc4d7923022afdc8e814af5e6b801d65e6c4266955b883d8d4e90f3de988cc",
+      "rawPath": "data/raw/4a819207e93ed6cfcd689f1e931b7fda.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "06605547ad03f0e27965142e5c9a58d9",
+      "title": "• 中国人工智能学会第十三期清源论坛在天津财经大学成功举办 2026-12-17",
+      "url": "https://www.caai.cn/site/content/11741.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T07:20:40.957Z",
+      "contentStatus": "ready",
+      "contentHash": "c383cacb971369aab7afb088177de16a49e0c675661542e85cc2116d48d6fd21",
+      "rawPath": "data/raw/06605547ad03f0e27965142e5c9a58d9.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "3358dd9c9bcaf2e7067d5a7edb229c40",
+      "title": "研究揭示学龄儿童读写能力的脑功能连接模式",
+      "url": "https://www.cas.cn/syky/202612/t20261225_5127391.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T07:20:36.883Z",
+      "contentStatus": "ready",
+      "contentHash": "1ee0c060b8dc85bb77a743ad899d94362c3f54d6e0225268acddcb27f11d7baf",
+      "rawPath": "data/raw/3358dd9c9bcaf2e7067d5a7edb229c40.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e51308d599413e531588681042ce75ac",
+      "title": "大口径光栅衍射波前波长调谐干涉测量研究获进展",
+      "url": "https://www.cas.cn/syky/202612/t20261228_5127473.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T07:20:36.571Z",
+      "contentStatus": "ready",
+      "contentHash": "4a515ba51c1a525925084037dffef1ce1c413bcb9bb8ba6212dfff25ce2dc35c",
+      "rawPath": "data/raw/e51308d599413e531588681042ce75ac.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "27e917a440ccfc18fce0e290966c448e",
+      "title": "强脉冲光退火实现钙钛矿模组低损耗扩面",
+      "url": "https://www.cas.cn/syky/202612/t20261228_5127470.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T07:20:36.256Z",
+      "contentStatus": "ready",
+      "contentHash": "33039f3a085d15f060aa237ff85117be2a3d033032f6c2890e6fa83654a23117",
+      "rawPath": "data/raw/27e917a440ccfc18fce0e290966c448e.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "e572245c2fc9b95d92c4f75680197300",
       "title": "我所发展氢化物催化剂用于腈选择性加氢反应",
