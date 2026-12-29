@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "1159fdd702c299f6004a408ab17b9c90",
+      "title": "SandboxAQ and Jack Hidary warn “quantum attacks” are coming: why post-quantum security is urgent now",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T20:06:42.791Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/sandboxaq-insights/sandboxaq-and-jack-hidary-warn",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "e585f9b3df7d1c4b69efb428ea9c4886",
+      "title": "SandboxAQ Secures $500M CHIPS Award from U.S. Commerce | SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T20:06:42.734Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/press/sandboxaq-us-department-of-commerce-500-million-chips-award",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "41602092f7e631f145c9a8e4274b16fd",
+      "title": "SandboxAQ Unlocks New Capabilities for Scientific Discovery and Enterprise Innovation with NVIDIA DGX Cloud | SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T20:06:42.642Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/press/sandboxaq-unlocks-new-capabilities-for-scientific-discovery-and-enterprise-innovation-with-nvidia-dgx-cloud",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "7bcfd617ed679f324479c874c8106c8f",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "sourceKey": "s01-14",
+      "sourceName": "OpenAI",
+      "sourceType": "科技大厂研究机构",
+      "category": "",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "crawledAt": "2026-12-29T20:06:37.471Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "0068b7bdda564d8cc1b23613b0739f2c",
       "title": "• 中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议 2026-12-22",
       "sourceKey": "s10-05",
@@ -30243,5 +30315,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-29T07:26:26.017Z"
+  "updatedAt": "2026-12-29T20:07:00.730Z"
 }

@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T07:26:26.017Z",
-  "pendingCount": 1369,
-  "readyCount": 1369,
+  "updatedAt": "2026-12-29T20:07:00.730Z",
+  "pendingCount": 1373,
+  "readyCount": 1373,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "1159fdd702c299f6004a408ab17b9c90",
+      "title": "SandboxAQ and Jack Hidary warn “quantum attacks” are coming: why post-quantum security is urgent now",
+      "url": "https://www.sandboxaq.com/sandboxaq-insights/sandboxaq-and-jack-hidary-warn",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T20:06:42.791Z",
+      "contentStatus": "ready",
+      "contentHash": "291a0c1657143aa58474d775d5b56865bf44cfe43177703925fbb024969124da",
+      "rawPath": "data/raw/1159fdd702c299f6004a408ab17b9c90.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "e585f9b3df7d1c4b69efb428ea9c4886",
+      "title": "SandboxAQ Secures $500M CHIPS Award from U.S. Commerce | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-us-department-of-commerce-500-million-chips-award",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T20:06:42.734Z",
+      "contentStatus": "ready",
+      "contentHash": "a720ad433fff4363f0639f688ab49c14d74ffb2c4c5705254e0d3f3da09647a4",
+      "rawPath": "data/raw/e585f9b3df7d1c4b69efb428ea9c4886.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "41602092f7e631f145c9a8e4274b16fd",
+      "title": "SandboxAQ Unlocks New Capabilities for Scientific Discovery and Enterprise Innovation with NVIDIA DGX Cloud | SandboxAQ",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-unlocks-new-capabilities-for-scientific-discovery-and-enterprise-innovation-with-nvidia-dgx-cloud",
+      "publishedAt": null,
+      "crawledAt": "2026-12-29T20:06:42.642Z",
+      "contentStatus": "ready",
+      "contentHash": "445a3c519b544586d23ec9657aa4e77f50e5af39f021d00c19ac3522edf651e8",
+      "rawPath": "data/raw/41602092f7e631f145c9a8e4274b16fd.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "0068b7bdda564d8cc1b23613b0739f2c",
       "title": "• 中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议 2026-12-22",
@@ -994,6 +1027,17 @@
       "contentStatus": "ready",
       "contentHash": "d246e9fa7c15cf79a27706a21fc2284a9a54096614f2184131f3b29a278101bc",
       "rawPath": "data/raw/7686e777aa8296aa1571d7e93b061b4f.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "7bcfd617ed679f324479c874c8106c8f",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "crawledAt": "2026-12-29T20:06:37.471Z",
+      "contentStatus": "ready",
+      "contentHash": "9232a59c129927a669de4a25e35e717599444de6586b78e1cf7c1e508a8583d2",
+      "rawPath": "data/raw/7bcfd617ed679f324479c874c8106c8f.json",
       "lastAnalysisStatus": "pending"
     },
     {
