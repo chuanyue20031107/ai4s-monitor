@@ -1,0 +1,18 @@
+{
+  "id": "89d47689afda5f6c755674ee0241f861",
+  "title": "科学成果与进展",
+  "url": "https://www.dp.tech/blog",
+  "sourceKey": "s04-07",
+  "sourceName": "深势科技实验自动化",
+  "sourceType": "科研软件与实验OS",
+  "publishedAt": null,
+  "crawledAt": "2026-12-30T19:42:40.132Z",
+  "content": "封面加载中 参赛实践｜大模型推理部署 提效 3 倍不降智：我们在深势的大模型部署实践 同样的 8 张卡，模型权重不变。团队如何守住延迟和模型能力要求，把长会话并发档位从 N10–N14 提到 N42？ 作者 深势科技 技术团队 2026.12.10",
+  "contentStatus": "ready",
+  "extractionMethod": "article-or-main-excerpt",
+  "discardReason": "",
+  "lastFetchAt": "2026-12-30T19:42:40.133Z",
+  "contentTruncated": false,
+  "contentError": "",
+  "contentHash": "9f89298b08042299812c7f4fb9a18bf20ff70b19466b93ccd349d7bfe32d21a4"
+}

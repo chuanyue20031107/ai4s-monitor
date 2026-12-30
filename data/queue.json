@@ -1,11 +1,66 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T06:45:46.645Z",
-  "pendingCount": 1377,
-  "readyCount": 1377,
+  "updatedAt": "2026-12-30T19:49:55.792Z",
+  "pendingCount": 1383,
+  "readyCount": 1383,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "c8e8ae398667727129b1ff5b8f8cfd4d",
+      "title": "2026人工智能基础设施与互联技术国际会议（AI³T 2026）在合肥成功举办",
+      "url": "http://news.ustc.edu.cn/info/1055/97428.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T19:42:43.011Z",
+      "contentStatus": "ready",
+      "contentHash": "98434740dabe5be3e2247d8ff0441667a7569fb6a638dc1cea21a36ffbadfbc5",
+      "rawPath": "data/raw/c8e8ae398667727129b1ff5b8f8cfd4d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "a18f450038a018a4141bc12973a1e189",
+      "title": "学校召开科教融合单位2026年研究生教育总结交流会",
+      "url": "http://news.ustc.edu.cn/info/1055/97426.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T19:42:42.869Z",
+      "contentStatus": "ready",
+      "contentHash": "fe92ae64ad5214f86c75eadc8cb17c0f2c7ab64bdb22bf94eb2cd57543b5a0ed",
+      "rawPath": "data/raw/a18f450038a018a4141bc12973a1e189.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "a1e49904a996c214d28b0b7cdee979ca",
+      "title": "学校召开2026年第四季度书记调度会暨机关部处长联席会",
+      "url": "http://news.ustc.edu.cn/info/1055/97416.htm",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T19:42:41.967Z",
+      "contentStatus": "ready",
+      "contentHash": "612ac140177a818a5ed4509348b2ef064ba46f7294436d1e1ccb9597c2743c51",
+      "rawPath": "data/raw/a1e49904a996c214d28b0b7cdee979ca.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "89d47689afda5f6c755674ee0241f861",
+      "title": "科学成果与进展",
+      "url": "https://www.dp.tech/blog",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T19:42:40.132Z",
+      "contentStatus": "ready",
+      "contentHash": "9f89298b08042299812c7f4fb9a18bf20ff70b19466b93ccd349d7bfe32d21a4",
+      "rawPath": "data/raw/89d47689afda5f6c755674ee0241f861.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "9019113f31a20f696bbeac00a1ee00c8",
+      "title": "喜报 | 创材深造获评省级“专精特新”中小企业称号 日前，创材深造成功获评“2026年度天津市专精特新中小企业”，再次彰显了创材深造在AI金属材料领域的领先实力。 2026.12.25",
+      "url": "https://www.deep-material.com/qiyexinwen/101",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T19:42:40.097Z",
+      "contentStatus": "ready",
+      "contentHash": "56601016b9c90f3f26a2b2824f1f4f850f4b57b45b33fc9d5c3327670e2a3f6f",
+      "rawPath": "data/raw/9019113f31a20f696bbeac00a1ee00c8.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "1a1ef65fe3ad3d454c2920bbb7958254",
       "title": "CACLP 2027亮点⑤｜AI智慧医疗专区，从智慧实验室到未来医疗",
@@ -147,6 +202,17 @@
       "contentStatus": "ready",
       "contentHash": "33039f3a085d15f060aa237ff85117be2a3d033032f6c2890e6fa83654a23117",
       "rawPath": "data/raw/27e917a440ccfc18fce0e290966c448e.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "2461b00c76f8ae6c2ade83d0f2504569",
+      "title": "两条核心管线 临床新突破，AI+类器官迎来密集进展",
+      "url": "https://www.xtalpi.com/%e8%bf%91%e6%97%a5%ef%bc%8c%e6%99%b6%e6%b3%b0%e7%a7%91%e6%8a%80%ef%bc%882228-hk%ef%bc%89%e5%ad%b5%e5%8c%96%e4%bc%81%e4%b8%9a%e5%b8%8c%e6%a0%bc%e7%94%9f%e7%a7%91%e6%8e%a5%e8%bf%9e%e8%bf%8e%e6%9d%a5/",
+      "publishedAt": "2026-12-29T05:27:45.000Z",
+      "crawledAt": "2026-12-30T19:42:38.264Z",
+      "contentStatus": "ready",
+      "contentHash": "75b4c97175af8d616f8f4ab76532b5bcc514aa10df56ad1b6ae5f441d0e536d5",
+      "rawPath": "data/raw/2461b00c76f8ae6c2ade83d0f2504569.json",
       "lastAnalysisStatus": "pending"
     },
     {
