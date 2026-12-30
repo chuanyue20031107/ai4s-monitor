@@ -1,11 +1,55 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T20:07:00.730Z",
-  "pendingCount": 1373,
-  "readyCount": 1373,
+  "updatedAt": "2026-12-30T06:45:46.645Z",
+  "pendingCount": 1377,
+  "readyCount": 1377,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "1a1ef65fe3ad3d454c2920bbb7958254",
+      "title": "CACLP 2027亮点⑤｜AI智慧医疗专区，从智慧实验室到未来医疗",
+      "url": "https://www.caclp.com/article/?detail_14469.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T06:45:03.100Z",
+      "contentStatus": "ready",
+      "contentHash": "b915690fedc66e7eb7af84377de2416e6220c1f282f76df4f2a82192f086a76b",
+      "rawPath": "data/raw/1a1ef65fe3ad3d454c2920bbb7958254.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "2047195b07a242f664a5e989f1374a08",
+      "title": "CACLP 2027亮点⑥｜2000㎡新消费医疗专区，抢占家庭健康管理新赛道！",
+      "url": "https://www.caclp.com/article/?detail_14470.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T06:45:02.162Z",
+      "contentStatus": "ready",
+      "contentHash": "855cb5defda385971cdbf8a8ba724ae1c9ecc7949b6f3c4f8225547bd23a8387",
+      "rawPath": "data/raw/2047195b07a242f664a5e989f1374a08.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "59b855d85bc1917d182d8ea304aa2656",
+      "title": "赛陆完成近3亿元B轮融资，凯普生物、艾德生物联合领投",
+      "url": "https://www.caclp.com/article/?detail_14471.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T06:45:01.206Z",
+      "contentStatus": "ready",
+      "contentHash": "f1156598494302dd83ce18d749a32950028358a078c9ffeba41d397209730832",
+      "rawPath": "data/raw/59b855d85bc1917d182d8ea304aa2656.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "b6990664ebf31fce92343f987c5367c8",
+      "title": "坚持价值创造 国轩高科发布2027五大战略 2026-12-25 2026-12-25",
+      "url": "https://www.gotion.com.cn/newsInfo/1016",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T06:44:56.358Z",
+      "contentStatus": "ready",
+      "contentHash": "8aa93a6d7d99d82408f4380ec1cb3299dfb5784a1b3d865524f27c8ee3b729e0",
+      "rawPath": "data/raw/b6990664ebf31fce92343f987c5367c8.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "1159fdd702c299f6004a408ab17b9c90",
       "title": "SandboxAQ and Jack Hidary warn “quantum attacks” are coming: why post-quantum security is urgent now",

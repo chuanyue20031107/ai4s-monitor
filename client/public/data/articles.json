@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "1a1ef65fe3ad3d454c2920bbb7958254",
+      "title": "CACLP 2027亮点⑤｜AI智慧医疗专区，从智慧实验室到未来医疗",
+      "sourceKey": "s10-15",
+      "sourceName": "CACLP中国国际检验医学暨输血仪器试剂博览会",
+      "sourceType": "行业展会/会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T06:45:03.100Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.caclp.com/article/?detail_14469.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "2047195b07a242f664a5e989f1374a08",
+      "title": "CACLP 2027亮点⑥｜2000㎡新消费医疗专区，抢占家庭健康管理新赛道！",
+      "sourceKey": "s10-15",
+      "sourceName": "CACLP中国国际检验医学暨输血仪器试剂博览会",
+      "sourceType": "行业展会/会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T06:45:02.162Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.caclp.com/article/?detail_14470.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "59b855d85bc1917d182d8ea304aa2656",
+      "title": "赛陆完成近3亿元B轮融资，凯普生物、艾德生物联合领投",
+      "sourceKey": "s10-15",
+      "sourceName": "CACLP中国国际检验医学暨输血仪器试剂博览会",
+      "sourceType": "行业展会/会议",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T06:45:01.206Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.caclp.com/article/?detail_14471.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "b6990664ebf31fce92343f987c5367c8",
+      "title": "坚持价值创造 国轩高科发布2027五大战略 2026-12-25 2026-12-25",
+      "sourceKey": "s06-10",
+      "sourceName": "国轩高科",
+      "sourceType": "研发型企业",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-30T06:44:56.358Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.gotion.com.cn/newsInfo/1016",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "1159fdd702c299f6004a408ab17b9c90",
       "title": "SandboxAQ and Jack Hidary warn “quantum attacks” are coming: why post-quantum security is urgent now",
       "sourceKey": "s02-25",
@@ -30315,5 +30387,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-29T20:07:00.730Z"
+  "updatedAt": "2026-12-30T06:45:46.645Z"
 }
