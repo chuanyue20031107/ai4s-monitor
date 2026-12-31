@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "id": "4572d899686cc877998d21e45f4df8bd",
+      "title": "Season's Greetings from the RCSB PDB",
+      "sourceKey": "s07-13",
+      "sourceName": "RCSB Protein Data Bank",
+      "sourceType": "科学数据库与平台",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T06:42:24.812Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.rcsb.org/news/6b13063f6bee099700f7464e",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "cdbf184648517da44ed4098c39de001d",
+      "title": "Molecular Explorations for 2027",
+      "sourceKey": "s07-13",
+      "sourceName": "RCSB Protein Data Bank",
+      "sourceType": "科学数据库与平台",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T06:42:24.723Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.rcsb.org/news/feature/6afdfafe1968c1dfea9f08a5",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "729d9da8996012812c54b15ec88b4f7f",
+      "title": "2026-12-25 宁德时代副总裁孟祥峰获首都生态文明奖先进个人 了解更多",
+      "sourceKey": "s06-05",
+      "sourceName": "宁德时代",
+      "sourceType": "研发型企业",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T06:42:21.230Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.catl.com/news/10481.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "9c219a7aa9313464ee5ea4f637001356",
+      "title": "2026-12-28 Entech与宁德时代签署钠电合作备忘录 了解更多",
+      "sourceKey": "s06-05",
+      "sourceName": "宁德时代",
+      "sourceType": "研发型企业",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T06:42:20.190Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.catl.com/news/10483.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "1fc6013f37a06ae1f07b17bdcbc1b444",
+      "title": "2026-12-29 宁家服务24城同步开业，累计完成180城签约 了解更多",
+      "sourceKey": "s06-05",
+      "sourceName": "宁德时代",
+      "sourceType": "研发型企业",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T06:42:19.006Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.catl.com/news/10484.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "c8e8ae398667727129b1ff5b8f8cfd4d",
       "title": "2026人工智能基础设施与互联技术国际会议（AI³T 2026）在合肥成功举办",
       "sourceKey": "s05-02",
@@ -30495,5 +30585,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-30T19:49:55.792Z"
+  "updatedAt": "2026-12-31T06:42:25.863Z"
 }

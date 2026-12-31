@@ -1,11 +1,66 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T19:49:55.792Z",
-  "pendingCount": 1383,
-  "readyCount": 1383,
+  "updatedAt": "2026-12-31T06:42:25.863Z",
+  "pendingCount": 1388,
+  "readyCount": 1388,
   "awaitingContentCount": 0,
   "excludedContentCount": 47,
   "items": [
+    {
+      "id": "4572d899686cc877998d21e45f4df8bd",
+      "title": "Season's Greetings from the RCSB PDB",
+      "url": "https://www.rcsb.org/news/6b13063f6bee099700f7464e",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T06:42:24.812Z",
+      "contentStatus": "ready",
+      "contentHash": "b3c0ced917a684fa5623fec597bd0120bd1488e42356d4e7053e4c0ca70ac4c6",
+      "rawPath": "data/raw/4572d899686cc877998d21e45f4df8bd.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "cdbf184648517da44ed4098c39de001d",
+      "title": "Molecular Explorations for 2027",
+      "url": "https://www.rcsb.org/news/feature/6afdfafe1968c1dfea9f08a5",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T06:42:24.723Z",
+      "contentStatus": "ready",
+      "contentHash": "5c710db294c15d7359d37de3e138863e803876f972feb3fcc8465feb85117a69",
+      "rawPath": "data/raw/cdbf184648517da44ed4098c39de001d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "729d9da8996012812c54b15ec88b4f7f",
+      "title": "2026-12-25 宁德时代副总裁孟祥峰获首都生态文明奖先进个人 了解更多",
+      "url": "https://www.catl.com/news/10481.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T06:42:21.230Z",
+      "contentStatus": "ready",
+      "contentHash": "89bcf050b53636a272b54aff72c1096bc4fe9300b3e8fba44c819a7c76a0ff5f",
+      "rawPath": "data/raw/729d9da8996012812c54b15ec88b4f7f.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "9c219a7aa9313464ee5ea4f637001356",
+      "title": "2026-12-28 Entech与宁德时代签署钠电合作备忘录 了解更多",
+      "url": "https://www.catl.com/news/10483.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T06:42:20.190Z",
+      "contentStatus": "ready",
+      "contentHash": "e6f088092512fa8468c595d3e7feaeec738e12cccd3c5226316e504bae197c22",
+      "rawPath": "data/raw/9c219a7aa9313464ee5ea4f637001356.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "1fc6013f37a06ae1f07b17bdcbc1b444",
+      "title": "2026-12-29 宁家服务24城同步开业，累计完成180城签约 了解更多",
+      "url": "https://www.catl.com/news/10484.html",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T06:42:19.006Z",
+      "contentStatus": "ready",
+      "contentHash": "d459a6c32a8ea4c8a1c0a420bad524879917ebbf49a7100193c92c3d93148a69",
+      "rawPath": "data/raw/1fc6013f37a06ae1f07b17bdcbc1b444.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "c8e8ae398667727129b1ff5b8f8cfd4d",
       "title": "2026人工智能基础设施与互联技术国际会议（AI³T 2026）在合肥成功举办",
