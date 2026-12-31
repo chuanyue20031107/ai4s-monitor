@@ -1,11 +1,44 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T06:42:25.863Z",
-  "pendingCount": 1388,
-  "readyCount": 1388,
+  "updatedAt": "2026-12-31T20:01:53.029Z",
+  "pendingCount": 1391,
+  "readyCount": 1391,
   "awaitingContentCount": 0,
-  "excludedContentCount": 47,
+  "excludedContentCount": 44,
   "items": [
+    {
+      "id": "07abbe65dcda6f46489dd6f7b1fb639d",
+      "title": "研究发现SM1自然变异提升大豆种子蛋白品质",
+      "url": "https://www.cas.cn/syky/202612/t20261216_5126589.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T19:59:02.329Z",
+      "contentStatus": "ready",
+      "contentHash": "2133a717ea5a53fe4b9271fca4fa61e210fd52aadbe771eb91e33b6da827d3d2",
+      "rawPath": "data/raw/07abbe65dcda6f46489dd6f7b1fb639d.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "9e8049c0c6796eef87ecf29beb3b6269",
+      "title": "多源国产卫星海面风场融合研究取得进展",
+      "url": "https://www.cas.cn/syky/202612/t20261223_5127063.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T19:59:02.004Z",
+      "contentStatus": "ready",
+      "contentHash": "af239937c66932f461ab3706c112442927dd42c79626c7928e1cd1a7785ccd3f",
+      "rawPath": "data/raw/9e8049c0c6796eef87ecf29beb3b6269.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c1594a62ca30e0147be2a87fefd909c7",
+      "title": "研究揭示植物病原真菌药物耐受新机制",
+      "url": "https://www.cas.cn/syky/202612/t20261230_5127627.shtml",
+      "publishedAt": null,
+      "crawledAt": "2026-12-31T19:59:01.473Z",
+      "contentStatus": "ready",
+      "contentHash": "2f412670be4e7e5f3598d207aac18e704a0c31bf70385ef39d826f96b46441ca",
+      "rawPath": "data/raw/c1594a62ca30e0147be2a87fefd909c7.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "4572d899686cc877998d21e45f4df8bd",
       "title": "Season's Greetings from the RCSB PDB",
