@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "074a09ada99647e8a289cfbdb6bda5d7",
+      "title": "聚光科技2026年度大事记 2026-12-30",
+      "sourceKey": "s04-09",
+      "sourceName": "聚光科技 FPI",
+      "sourceType": "科学仪器企业",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2027-01-01T07:09:30.103Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.fpi-inc.com/news_cont_48480.html",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "cd4adfe0a03c70599a97572633c393b6",
+      "title": "SandboxAQ Showcases Global Solutions at WEF | SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2027-01-01T07:09:12.124Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/post/sandboxaq-presents-global-solutions-at-the-world-economic-forum-annual-meeting",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "5d7704cfd71ecac9080ee99b7ac77233",
+      "title": "Webinar: Post-Quantum Cryptography | SandboxAQ",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2027-01-01T07:09:12.038Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/post/webinar-recording-transitioning-organizations-to-post-quantum-cryptography",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
+      "id": "b06d33b8de434a84c7701c22e654e992",
+      "title": "SandboxAQ and Jack Hidary on 'AI or Die' and India's AI Path",
+      "sourceKey": "s02-25",
+      "sourceName": "SandboxAQ",
+      "sourceType": "AI/量子技术公司",
+      "category": "",
+      "publishedAt": null,
+      "crawledAt": "2027-01-01T07:09:12.010Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.sandboxaq.com/sandboxaq-insights/sandboxaq-and-jack-hidary-the-ai-or-die-moment-for-companies-and-governments-and-why-india-is-positioned-to-benefit",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "07abbe65dcda6f46489dd6f7b1fb639d",
       "title": "研究发现SM1自然变异提升大豆种子蛋白品质",
       "sourceKey": "s08-06",
@@ -30639,5 +30711,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2026-12-31T20:01:53.029Z"
+  "updatedAt": "2027-01-01T07:12:13.057Z"
 }
