@@ -1,11 +1,66 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T07:12:13.057Z",
-  "pendingCount": 1395,
-  "readyCount": 1395,
+  "updatedAt": "2027-01-01T20:03:08.757Z",
+  "pendingCount": 1401,
+  "readyCount": 1401,
   "awaitingContentCount": 0,
   "excludedContentCount": 44,
   "items": [
+    {
+      "id": "e788f4c3a479300fa11d771cb43a0004",
+      "title": "CACLP 2027亮点③｜医疗科研成果转化展区首次亮相",
+      "url": "https://www.caclp.com/article/?detail_14467.html",
+      "publishedAt": null,
+      "crawledAt": "2027-01-01T20:01:27.808Z",
+      "contentStatus": "ready",
+      "contentHash": "1f413c7fdbbc0781a90270ece1bc1a126ddb30d7ee05d4e58f325c108c1b801c",
+      "rawPath": "data/raw/e788f4c3a479300fa11d771cb43a0004.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "fb84a08a0fd59f3db0ce910a3a325c98",
+      "title": "CACLP 2027亮点④｜展会体验升级，打造更具温度的行业交流空间",
+      "url": "https://www.caclp.com/article/?detail_14468.html",
+      "publishedAt": null,
+      "crawledAt": "2027-01-01T20:01:26.582Z",
+      "contentStatus": "ready",
+      "contentHash": "7e4f57eb72403a4337509d04459a20d4bd6cc50e87dc28cb933411a0daa7a6ab",
+      "rawPath": "data/raw/fb84a08a0fd59f3db0ce910a3a325c98.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "248d4a4747c5b465e9db55bfaa8c5faa",
+      "title": "中国人民大学医院全自动生化分析仪采购项目（二次）公开招标公告",
+      "url": "https://www.caclp.com/article/?detail_14472.html",
+      "publishedAt": null,
+      "crawledAt": "2027-01-01T20:01:24.594Z",
+      "contentStatus": "ready",
+      "contentHash": "6abe8b70146caab19551fbe2cabe89dd5de6960952ca65c8a7da98b95c383e66",
+      "rawPath": "data/raw/248d4a4747c5b465e9db55bfaa8c5faa.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "2c7c67506575bd6ac813fecb242853a4",
+      "title": "安徽省固态电池产业联盟成立大会举办 国轩高科当选轮值执行秘书长单位 2026-12-30 2026-12-30",
+      "url": "https://www.gotion.com.cn/newsInfo/1017",
+      "publishedAt": null,
+      "crawledAt": "2027-01-01T20:00:12.509Z",
+      "contentStatus": "ready",
+      "contentHash": "d8ea52abbcda9de447a4ef6be1e0bb338e42ce5934f4664de291c86e6ada6dbc",
+      "rawPath": "data/raw/2c7c67506575bd6ac813fecb242853a4.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "439789522dc6e4d2047cd7e9d6fae19c",
+      "title": "国轩高科向零跑汽车交付第一亿支电芯，再签三年战略合作 2026-12-31 2026-12-31",
+      "url": "https://www.gotion.com.cn/newsInfo/1018",
+      "publishedAt": null,
+      "crawledAt": "2027-01-01T20:00:12.265Z",
+      "contentStatus": "ready",
+      "contentHash": "364b5a120f919922f4ff1ed323c65bd4867d22e79b43d006845fcd517d65b2f5",
+      "rawPath": "data/raw/439789522dc6e4d2047cd7e9d6fae19c.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "074a09ada99647e8a289cfbdb6bda5d7",
       "title": "聚光科技2026年度大事记 2026-12-30",
@@ -136,6 +191,17 @@
       "contentStatus": "ready",
       "contentHash": "d459a6c32a8ea4c8a1c0a420bad524879917ebbf49a7100193c92c3d93148a69",
       "rawPath": "data/raw/1fc6013f37a06ae1f07b17bdcbc1b444.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "cb01691bb9478c287ffb93ea3b8b93d0",
+      "title": "Dr. Vemuri Balakotaiah Is AIChE's 2026 R.H. Wilhelm Award Recipient",
+      "url": "https://www.aiche.org/dr-vemuri-balakotaiah-aiches-2026-rh-wilhelm-award-recipient",
+      "publishedAt": "2026-12-30T22:03:13.000Z",
+      "crawledAt": "2027-01-01T20:01:45.022Z",
+      "contentStatus": "ready",
+      "contentHash": "82a0f12632bd8ee06263c1e007f5f5a779bd9d37f4dffa66eed4dbff76ce444b",
+      "rawPath": "data/raw/cb01691bb9478c287ffb93ea3b8b93d0.json",
       "lastAnalysisStatus": "pending"
     },
     {
