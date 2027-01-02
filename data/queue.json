@@ -1,11 +1,99 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-02T06:47:27.770Z",
-  "pendingCount": 1402,
-  "readyCount": 1402,
+  "updatedAt": "2027-01-02T18:41:16.012Z",
+  "pendingCount": 1410,
+  "readyCount": 1410,
   "awaitingContentCount": 0,
   "excludedContentCount": 44,
   "items": [
+    {
+      "id": "01b825ff9df770e0732b5cf036bf1420",
+      "title": "高层次人才招聘",
+      "url": "https://ripp.sinopec.com/ripp/about/develop/A038002003Gone1.shtml",
+      "publishedAt": null,
+      "crawledAt": "2027-01-02T18:38:05.386Z",
+      "contentStatus": "ready",
+      "contentHash": "563418ab88f066586260c1139805286d0a31c3fcfdcec54a70972d82175860b1",
+      "rawPath": "data/raw/01b825ff9df770e0732b5cf036bf1420.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "a53553351303d3585b5e1db45e0c8399",
+      "title": "人才招聘联系信息",
+      "url": "https://ripp.sinopec.com/ripp/about/leader/A038002002Gone1.shtml",
+      "publishedAt": null,
+      "crawledAt": "2027-01-02T18:38:05.209Z",
+      "contentStatus": "ready",
+      "contentHash": "5658b6d1ba017b74bb420dbb768d07f51d24526a0d818259c1ccb14f3732554c",
+      "rawPath": "data/raw/a53553351303d3585b5e1db45e0c8399.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "4503451495a5583be3a8309dbd670a1c",
+      "title": "石科院简介",
+      "url": "https://ripp.sinopec.com/ripp/about/companyprofile/A038002001Gone1.shtml",
+      "publishedAt": null,
+      "crawledAt": "2027-01-02T18:38:05.010Z",
+      "contentStatus": "ready",
+      "contentHash": "44aa72f342ea21ea595b4a640d5c59fff48239ef359d6a96604d1d013ef5e5da",
+      "rawPath": "data/raw/4503451495a5583be3a8309dbd670a1c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "fab1f618fb7f431d888f11a0bce98fb5",
+      "title": "中国共产党第二十次全国代表大会在京开幕 习近平代表第十九届中央委员会向大会作报告 2022-10-16",
+      "url": "https://www.gusulab.ac.cn/xcjy/html/?1093.html",
+      "publishedAt": null,
+      "crawledAt": "2027-01-02T18:35:12.940Z",
+      "contentStatus": "ready",
+      "contentHash": "a73e43eaf2a4b900070194dc2bc7fc288fc47d483255e5f90bf36eb180c4783f",
+      "rawPath": "data/raw/fab1f618fb7f431d888f11a0bce98fb5.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c5164fa1fc27297d82014c697ecc9f70",
+      "title": "姑苏实验室第一党支部与上海交大苏州智研院联合开展 “党建引领促业务”主题党日活动 2025-06-20",
+      "url": "https://www.gusulab.ac.cn/dqdt/html/?1468.html",
+      "publishedAt": null,
+      "crawledAt": "2027-01-02T18:35:12.410Z",
+      "contentStatus": "ready",
+      "contentHash": "6c56c189b10543ada80f0a25a12be18157ed86baf415bf6d685fc2ce650bf404",
+      "rawPath": "data/raw/c5164fa1fc27297d82014c697ecc9f70.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "1dcecbce1a69f5b0c610d4bf87ddb2d9",
+      "title": "姑苏实验室召开迎“七一”党员大会庆祝建党104周年 2025-07-01",
+      "url": "https://www.gusulab.ac.cn/dqdt/html/?1470.html",
+      "publishedAt": null,
+      "crawledAt": "2027-01-02T18:35:11.886Z",
+      "contentStatus": "ready",
+      "contentHash": "4688858ca06a8ad3db2b7879d807756460af6866dd1927e5a6d26227755f46fc",
+      "rawPath": "data/raw/1dcecbce1a69f5b0c610d4bf87ddb2d9.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "7bf1d6cc4604f50160232457d932ea8c",
+      "title": "天津工生所等在糖苷类生物活性物质超高通量精准检测技术方面取得新进展",
+      "url": "https://tib.cas.cn/xwdt/kyjz/202612/t20261223_8328367.html",
+      "publishedAt": null,
+      "crawledAt": "2027-01-02T18:32:41.974Z",
+      "contentStatus": "ready",
+      "contentHash": "9635fdbc146bb894c889c1a877227d73f70c3efeffb8945d53d921efa67f2914",
+      "rawPath": "data/raw/7bf1d6cc4604f50160232457d932ea8c.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c6ed291d45640cc4b7251412c386d810",
+      "title": "天津工生所等在非尿素水解型生物水泥研究方面取得新进展",
+      "url": "https://tib.cas.cn/xwdt/kyjz/202612/t20261224_8329988.html",
+      "publishedAt": null,
+      "crawledAt": "2027-01-02T18:32:41.442Z",
+      "contentStatus": "ready",
+      "contentHash": "e030161f87b34edcca0c9286c728e4576bdf7c79f3daf4c0b0073cf1c942f8b4",
+      "rawPath": "data/raw/c6ed291d45640cc4b7251412c386d810.json",
+      "lastAnalysisStatus": "pending"
+    },
     {
       "id": "e788f4c3a479300fa11d771cb43a0004",
       "title": "CACLP 2027亮点③｜医疗科研成果转化展区首次亮相",
