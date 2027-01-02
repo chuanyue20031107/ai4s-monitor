@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "c422f3e8f416dd0b8969c99b575affed",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "sourceKey": "s01-08",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceType": "国家计量标准机构",
+      "category": "",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "crawledAt": "2027-01-02T06:39:47.626Z",
+      "summary": "",
+      "score": 0,
+      "importanceReason": "",
+      "contentType": "",
+      "moatTags": [],
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "analysisStatus": "pending",
+      "failureReason": ""
+    },
+    {
       "id": "cb01691bb9478c287ffb93ea3b8b93d0",
       "title": "Dr. Vemuri Balakotaiah Is AIChE's 2026 R.H. Wilhelm Award Recipient",
       "sourceKey": "s11-17",
@@ -30819,5 +30837,5 @@
       "batchFile": "data/inbox/2026-09-18T02-25-00Z-full-011-3a19d2f0.json"
     }
   ],
-  "updatedAt": "2027-01-01T20:03:08.757Z"
+  "updatedAt": "2027-01-02T06:47:27.770Z"
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T20:03:08.757Z",
-  "pendingCount": 1401,
-  "readyCount": 1401,
+  "updatedAt": "2027-01-02T06:47:27.770Z",
+  "pendingCount": 1402,
+  "readyCount": 1402,
   "awaitingContentCount": 0,
   "excludedContentCount": 44,
   "items": [
@@ -257,6 +257,17 @@
       "contentStatus": "ready",
       "contentHash": "56601016b9c90f3f26a2b2824f1f4f850f4b57b45b33fc9d5c3327670e2a3f6f",
       "rawPath": "data/raw/9019113f31a20f696bbeac00a1ee00c8.json",
+      "lastAnalysisStatus": "pending"
+    },
+    {
+      "id": "c422f3e8f416dd0b8969c99b575affed",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "crawledAt": "2027-01-02T06:39:47.626Z",
+      "contentStatus": "ready",
+      "contentHash": "7fbb2de0c4a2168d43ae9164b75cf6e3b3466428ff27378c27dbfde774415777",
+      "rawPath": "data/raw/c422f3e8f416dd0b8969c99b575affed.json",
       "lastAnalysisStatus": "pending"
     },
     {
